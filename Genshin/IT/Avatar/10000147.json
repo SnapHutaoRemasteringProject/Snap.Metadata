@@ -308,7 +308,9 @@
         "Id": 11471,
         "Name": "Canone di pulizia",
         "Description": "<color=#FFD780FF>Attacco normale</color>\nSferra fino a 4 colpi consecutivi.\n\n<color=#FFD780FF>Attacco caricato</color>\nConsuma vigore nel tempo per sferrare fendenti continui.\nAl termine della sequenza, sferra un fendente più potente.\n\n<color=#FFD780FF>Attacco in picchiata</color>\nAttacca scagliandosi contro il suolo da mezz'aria, infliggendo DAN agli avversari lungo la traiettoria e DAN ad area all'impatto.",
-        "Icon": "Skill_A_04"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_04",
+        "CdTime": 0
       },
       {
         "GroupId": 14732,
@@ -618,7 +620,9 @@
         "Id": 11472,
         "Name": "Ancora purificatrice",
         "Description": "#Brandisce la catena e l'ancora per infliggere <color=#FFACFFFF>DAN da Electro ad area</color> agli avversari nelle vicinanze ed evoca un'<color=#FFD780FF>Ancora tempestosa</color>, uno strumento essenziale per qualsiasi cameriera.\nL'<color=#FFD780FF>Ancora tempestosa</color> segue il personaggio attivo e lo aiuta in diversi modi, a seconda della presenza o meno in campo di Danica.\n· Se Danica è <color=#FFD780FF>fuori campo</color>, l'<color=#FFD780FF>Ancora tempestosa</color> esegue un attacco coordinato che infligge <color=#FFACFFFF>DAN da Electro ad area</color> quando gli attacchi di <color=#FFACFFFF>Electro</color> o di <color=#99FFFFFF>Cryo</color> del personaggio attivo colpiscono un avversario. Quest'effetto può attivarsi una volta ogni 1,5{NON_BREAK_SPACE}s.\n· Se Danica è <color=#FFD780FF>in campo</color>, usa l'<color=#FFD780FF>Ancora tempestosa</color> per i suoi attacchi normali, infliggendo <color=#FFACFFFF>DAN da Electro</color> non influenzabili da altre infusioni elementali, e non può effettuare attacchi caricati o in picchiata.\n\nInoltre, mentre l'<color=#FFD780FF>Ancora tempestosa</color> è presente, Danica può accumulare la risorsa speciale {LINK#N11470001}<color=#FFD780FF>Volontà purificatrice</color>{/LINK}. Danica ottiene questa risorsa quando un altro membro attivo nel tuo gruppo colpisce un avversario con un attacco di <color=#FFACFFFF>Electro</color> o <color=#99FFFFFF>di Cryo</color> o quando lei stessa colpisce un avversario con i suoi attacchi normali usando l'<color=#FFD780FF>Ancora tempestosa</color>.\nUna volta raggiunto il limite massimo, Danica consuma tutta la sua <color=#FFD780FF>Volontà purificatrice</color> per usare un'abilità elementale speciale che cambia a seconda della sua presenza o meno in campo.\n· Se Danica è <color=#FFD780FF>fuori campo</color>, passare a lei scatena l'abilità elementale speciale {LINK#N11470002}<color=#FFD780FF>Volontà protettrice</color>{/LINK}, che le consente di creare un'Egida reale ed entrare nella modalità {LINK#N11470004}<color=#FFD780FF>Cameriera: Guardia reale</color>{/LINK}.\n· Se Danica è <color=#FFD780FF>in campo</color>, Danica può usare la sua abilità elementale {LINK#N11470003}<color=#FFD780FF>Volontà annientatrice</color>{/LINK} ed entrare nella modalità {LINK#N11470004}<color=#FFD780FF>Cameriera: Epuratrice</color>{/LINK}.\n\nUtilizzando nuovamente la sua abilità elementale, la durata dell'<color=#FFD780FF>Ancora tempestosa</color> di Danica non si ripristina.",
-        "Icon": "Skill_S_Danica_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Danica_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -896,7 +900,9 @@
       "Id": 11475,
       "Name": "Rito che purifica il mondo",
       "Description": "#Prende il comando del campo di battaglia, come si confà a una fedele servitrice della Tsaritsa, scatenando 5 attacchi consecutivi che infliggono ciascuno <color=#FFACFFFF>DAN da Electro ad area</color>.\n\nNello stato di <color=#FFD780FF>Splendore: Astroconduzione</color>, il primo e il quinto attacco infliggono <color=#FFACFFFF>DAN da Electro ad area</color> aggiuntivi, considerati DAN da reazione di Astroconduzione. Per 20{NON_BREAK_SPACE}s dopo aver usato il suo Tripudio elementale, Danica ottiene anche potenziamenti aggiuntivi mentre si trova in una delle sue {LINK#N11470004}<color=#FFD780FF>Modalità Cameriera</color>{/LINK}.\n· Se Danica è in modalità <color=#FFD780FF>Cameriera: Guardia reale</color>, aumenta l'ATT di tutti i membri del gruppo in base al suo ATT.\n· Se Danica è in modalità <color=#FFD780FF>Cameriera: Epuratrice</color>, porta la {LINK#N11470001}<color=#FFD780FF>Volontà purificatrice</color>{/LINK} al massimo e aumenta i DAN inflitti dall'abilità elementale speciale {LINK#N11470003}<color=#FFD780FF>Volontà annientatrice</color>{/LINK}.\nI potenziamenti corrispondenti vengono rimossi quando Danica esce dalle suddette <color=#FFD780FF>modalità Cameriera</color>.",
-      "Icon": "Skill_E_Danica_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Danica_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -919,6 +925,7 @@
         "Id": 1472101,
         "Name": "Inno delle onde antiche",
         "Description": "L'<color=#FFD780FF>Ancora tempestosa</color> riduce di un 15% anche la <color=#FFACFFFF>RES a Electro</color> degli avversari vicini.\nNello stato di <color=#FFD780FF>Splendore: Astroconduzione</color>, gli <color=#FFD780FF>avversari</color> vicini all'<color=#FFD780FF>Ancora tempestosa</color> subiscono un'ulteriore riduzione delle RES a <color=#FFACFFFF>Electro</color> e a <color=#99FFFFFF>Cryo</color> pari rispettivamente a un 15% e a un 30%.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_05"
       },
       {
@@ -939,6 +946,7 @@
         "Id": 1472201,
         "Name": "Giorno di pulizia",
         "Description": "Dopo aver usato {LINK#N11470003}<color=#FFD780FF>Volontà annientatrice</color>{/LINK}, la VEL d'ATT di Danica aumenta di un 20% e i suoi attacchi normali con l'<color=#FFD780FF>Ancora tempestosa</color> le conferiscono 25 punti aggiuntivi di {LINK#N11470001}<color=#FFD780FF>Volontà purificatrice</color>{/LINK} quando colpiscono un avversario. I suddetti effetti possono accumularsi fino a 3 volte.\nDopo aver usato {LINK#N11470002}<color=#FFD780FF>Volontà protettrice</color>{/LINK}, l'ATT di Danica aumenta di un 20%.\nOgnuno di questi effetti dura fino al termine della corrispondente {LINK#N11470004}<color=#FFD780FF>modalità Cameriera</color>{/LINK}.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_06"
       },
       {
@@ -959,6 +967,7 @@
         "Id": 1472301,
         "Name": "Giubileo astrale: Negligenza vietata",
         "Description": "Quando i membri del gruppo innescano una reazione di Superconduzione, questa si trasforma in Astroconduzione, e i DAN base da Astroconduzione dei membri del gruppo vengono aumentati in base all'ATT di Danica. Per ogni 100 di ATT di Danica, i suddetti DAN base aumentano di uno 0,7%, fino a un 14% massimo.\nInoltre, quando Danica si trova in un {LINK#N11330003}<color=#FFD780FF>Campo astropolare</color>{/LINK}, entra nello stato di <color=#FFD780FF>Splendore: Astroconduzione</color>.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_07"
       },
       {
@@ -979,6 +988,7 @@
         "Id": 1472501,
         "Name": "Imperterrita tra gelo e neve",
         "Description": "I membri del tuo gruppo ottengono l'effetto Piè veloce negli ambienti con freddo estremo: la VEL di movimento aumenta di un 10%, mentre il consumo di vigore diminuisce di un 10%. Non ha effetto nei domini, nei Domini della conquista o nell'Abisso a spirale. Piè veloce non è cumulabile.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_08"
       }
     ],

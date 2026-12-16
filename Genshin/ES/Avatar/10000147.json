@@ -308,7 +308,9 @@
         "Id": 11471,
         "Name": "Canon de limpieza",
         "Description": "<color=#FFD780FF>Ataque Normal</color>\nRealiza hasta 4 tajos consecutivos.\n\n<color=#FFD780FF>Ataque Cargado</color>\nConsume Aguante de manera constante para realizar golpes de mandoble continuos.\nCuando termine el Ataque Cargado, realizará un tajo aún más poderoso.\n\n<color=#FFD780FF>Ataque Descendente</color>\nSe lanza desde el aire para golpear el suelo, atacando a los enemigos que encuentre en su trayecto e infligiendo Daño en el AdE en el momento del impacto.",
-        "Icon": "Skill_A_04"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_04",
+        "CdTime": 0
       },
       {
         "GroupId": 14732,
@@ -618,7 +620,9 @@
         "Id": 11472,
         "Name": "Ancla purificadora",
         "Description": "#Blande su cadena y ancla para infligir <color=#FFACFFFF>Daño Electro en el AdE</color> a los enemigos cercanos e invoca el <color=#FFD780FF>ancla truenopreciso</color>, esencial para toda sirvienta que se precie.\nEl <color=#FFD780FF>ancla truenopreciso</color> seguirá a tus personajes del equipo y asistirá en combate de diferentes formas dependiendo de si Dánica se encuentra o no en el campo de batalla. Si Dánica:\n·<color=#FFD780FF>Está en el equipo pero no en uso</color>: el <color=#FFD780FF>ancla truenopreciso</color> realizará un ataque coordinado que inflige <color=#FFACFFFF>Daño Electro en el AdE</color> cuando el personaje en uso del equipo golpee a un enemigo con un ataque <color=#FFACFFFF>Electro</color> o <color=#99FFFFFF>Cryo</color>. Este efecto solo puede ocurrir una vez cada 1.5{NON_BREAK_SPACE}s.\n·<color=#FFD780FF>Está en uso</color>: blandirá el <color=#FFD780FF>ancla truenopreciso</color> para realizar Ataques Normales que infligirán <color=#FFACFFFF>Daño Electro</color>, el cual no puede sustituirse imbuyéndose de otro elemento. Dánica tampoco podrá realizar Ataques Cargados o Descendentes.\n\nAdemás, mientras el <color=#FFD780FF>ancla truenopreciso</color> esté activa, cuando los demás personajes en uso del equipo golpeen a un enemigo con un ataque <color=#FFACFFFF>Electro</color> o <color=#99FFFFFF>Cryo</color> o cuando Dánica blanda la propia <color=#FFD780FF>ancla truenopreciso</color> para golpear a un enemigo con un Ataque Normal, Dánica acumulará el recurso especial de {LINK#N11470001}<color=#FFD780FF>determinación purificadora</color>{/LINK}.\nCuando la <color=#FFD780FF>determinación purificadora</color> alcance el límite máximo, Dánica podrá consumirla toda para usar la Habilidad Elemental especial correspondiente dependiendo de si se encuentra o no en el campo de batalla. Si Dánica:\n·<color=#FFD780FF>Está en el equipo pero no en uso</color>: al cambiar a Dánica, esta desatará la Habilidad Elemental especial {LINK#N11470002}<color=#FFD780FF>Voluntad protectora</color>{/LINK}, con lo que creará un escudo de guardia imperial y entrará en el estado de {LINK#N11470004}<color=#FFD780FF>sirvienta: guardia imperial</color>{/LINK}.\n·<color=#FFD780FF>Está en uso</color>: podrá usar la Habilidad Elemental especial {LINK#N11470003}<color=#FFD780FF>Voluntad aniquiladora</color>{/LINK} y entrará en el estado de {LINK#N11470004}<color=#FFD780FF>sirvienta: purgadora</color>{/LINK}.\n\nMientras el <color=#FFD780FF>ancla truenopreciso</color> esté activa, su duración no se reiniciará al volver a usar la Habilidad Elemental.",
-        "Icon": "Skill_S_Danica_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Danica_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -896,7 +900,9 @@
       "Id": 11475,
       "Name": "Ceremonia purgadora",
       "Description": "#Como sierva de confianza de la Zarina, Dánica toma el control del campo de batalla, desatando 5 ataques consecutivos que infligen <color=#FFACFFFF>Daño Electro en el AdE</color>.\n\n<color=#FFD780FF>Esplendor: Superconductor Estelar</color>\n·El primer y quinto ataque infligirán <color=#FFACFFFF>Daño Electro en el AdE</color> adicional considerado como daño de Superconductor Estelar.\n·Tras usar su Habilidad Definitiva, si Dánica se encuentra en un {LINK#N11470004}<color=#FFD780FF>estado de sirvienta</color>{/LINK}, obtendrá el fortalecimiento correspondiente durante 20{NON_BREAK_SPACE}s. Si Dánica se encuentra en el:\n- Estado de <color=#FFD780FF>sirvienta: guardia imperial</color>\nEl ATQ de todos los miembros del equipo aumentará según el ATQ de Dánica.\n- Estado de <color=#FFD780FF>sirvienta: purgadora</color>\nLa {LINK#N11470001}<color=#FFD780FF>determinación purificadora</color>{/LINK} de Dánica alcanzará el máximo y su Habilidad Elemental especial {LINK#N11470003}<color=#FFD780FF>Voluntad aniquiladora</color>{/LINK} infligirá más daño.\nCuando salga de cualquier <color=#FFD780FF>estado de sirvienta</color>, perderá el fortalecimiento correspondiente.",
-      "Icon": "Skill_E_Danica_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Danica_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -919,6 +925,7 @@
         "Id": 1472101,
         "Name": "Cantar de las antiguas olas",
         "Description": "El <color=#FFD780FF>ancla truenopreciso</color> también reducirá la <color=#FFACFFFF>RES Electro</color> de los enemigos cercanos en un 15%.\n<color=#FFD780FF>Esplendor: Superconductor Estelar</color>\nLa <color=#FFACFFFF>RES Electro</color> de los enemigos cercanos al <color=#FFD780FF>ancla truenopreciso</color> se reducirá en un 15% adicional, y su <color=#99FFFFFF>RES Cryo</color> en un 30%.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_05"
       },
       {
@@ -939,6 +946,7 @@
         "Id": 1472201,
         "Name": "Día de la limpieza",
         "Description": "#Tras usar {LINK#N11470003}<color=#FFD780FF>Voluntad aniquiladora</color>{/LINK}, la Vel. de Ataque de Dánica aumentará en un 20% y, al golpear a un enemigo con un Ataque Normal usando el <color=#FFD780FF>ancla truenopreciso</color>, obtendrá 25{NON_BREAK_SPACE}pts. adicionales de {LINK#N11470001}<color=#FFD780FF>determinación purificadora</color>{/LINK}. Estos efectos pueden acumularse hasta 3 veces.\nTras usar {LINK#N11470002}<color=#FFD780FF>Voluntad protectora</color>{/LINK}, el ATQ de Dánica aumentará en un 20%.\nCada uno de estos efectos durará hasta que el {LINK#N11470004}<color=#FFD780FF>estado de sirvienta</color>{/LINK} correspondiente termine.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_06"
       },
       {
@@ -959,6 +967,7 @@
         "Id": 1472301,
         "Name": "Bendición fulgorestelar: Ni una sola mancha",
         "Description": "#Cuando un personaje del equipo cause una reacción de Superconductor, esta se transformará en una reacción de Superconductor Estelar. El daño base de las reacciones de Superconductor Estelar de los personajes del equipo aumentará en un 0.7% por cada 100{NON_BREAK_SPACE}pts. de ATQ que tenga Dánica. Como máximo, dicho daño puede aumentar en un 14% de esta manera.\nAdemás, Dánica entrará en el estado de <color=#FFD780FF>esplendor: Superconductor Estelar</color> mientras se encuentre dentro de un {LINK#N11330003}<color=#FFD780FF>campo estrellapolar</color>{/LINK}.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_07"
       },
       {
@@ -979,6 +988,7 @@
         "Id": 1472501,
         "Name": "Impasible ante el hielo y la nieve",
         "Description": "Tus personajes del equipo obtienen el efecto de “paso ligero” en las zonas de frío extremo, de manera que su Vel. Movimiento aumenta en un 10% y el Coste de Aguante se reduce en un 10%. Este efecto no se activará en dominios, Dominios de la cruzada o en la Espiral del Abismo, y no se podrá acumular con otros efectos de paso ligero.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_08"
       }
     ],

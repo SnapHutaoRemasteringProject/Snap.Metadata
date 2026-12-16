@@ -292,7 +292,9 @@
         "Id": 11491,
         "Name": "永冬の暁",
         "Description": "<color=#FFD780FF>通常攻撃</color>\n最大5段の連続射撃を行う。\n\n<color=#FFD780FF>重撃</color>\nダメージがより高く、より精確な<color=#FFD780FF>狙い撃ち</color>を発動する。\n照準時、氷元素を矢先に凝集させ、氷元素の力に満ちた矢で敵に<color=#99FFFFFF>氷元素ダメージ</color>を与える。\n\n<color=#FFD780FF>落下攻撃</color>\n空中から矢の雨を放ち、凄まじいスピードで落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
-        "Icon": "Skill_A_02"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_02",
+        "CdTime": 0
       },
       {
         "GroupId": 14932,
@@ -757,7 +759,9 @@
         "Id": 11492,
         "Name": "極星の聖裁",
         "Description": "「超越」の本質を明らかにし、<color=#99FFFFFF>氷元素範囲ダメージ</color>を与える。一回押しと長押しではそれぞれ異なる方法で力を解放し、異なる{LINK#N11490001}<color=#FFD780FF>加護</color>{/LINK}をもたらす。\n\n<color=#FFD780FF>一回押し</color>\n<color=#FFD780FF>「慈愛」</color>の加護をもたらし、王宮に伝わる<color=#FFD780FF>蒼星の聖冠</color>をかぶる。\n<color=#FFD780FF>蒼星の聖冠</color>はフィールド上キャラクターと共に移動し、2秒ごとに周囲の敵に<color=#99FFFFFF>氷元素範囲ダメージ</color>を2回与える。\n{LINK#N11500004}<color=#FFD780FF>輝映・星閃</color>{/LINK}：<color=#FFD780FF>蒼星の聖冠</color>が攻撃時に与える2回目のダメージが、対応する星反応ダメージとみなされる<color=#99FFFFFF>氷元素範囲ダメージ</color>へと変化する。\n\n<color=#FFD780FF>長押し</color>\n<color=#FFD780FF>「栄光」</color>の加護をもたらし、王宮に伝わる見事な槍術を披露する。\nこの状態の時、アナスターシャの通常攻撃は<color=#FFD780FF>聖なる槍・ドルゴメルノエ</color>による最大5段の連続攻撃に変化し、元素付与によって他の元素に変化しない<color=#99FFFFFF>氷元素範囲ダメージ</color>を与えるようになる。この間、重撃は行えない。また、アナスターシャの中断耐性がアップし、水面を移動できるようになる。\n<color=#FFD780FF>輝映・星閃</color>：<color=#FFD780FF>聖なる槍</color>による通常攻撃時、各段の攻撃で与える最後のダメージが、対応する星反応ダメージとみなされる<color=#99FFFFFF>氷元素範囲ダメージ</color>へと変化する。",
-        "Icon": "Skill_S_Anastasya_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Anastasya_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -1159,7 +1163,9 @@
       "Id": 11495,
       "Name": "新世界へ",
       "Description": "アナスターシャが受けている{LINK#N11490001}<color=#FFD780FF>加護</color>{/LINK}に応じた元素爆発を発動でき、異なる方法で{LINK#N11490002}<color=#FFD780FF>封印</color>{/LINK}の力を扱う。\n\n<color=#FFD780FF>新世界へ</color>\n<color=#FFD780FF>「慈愛」</color>の加護を受けている時に発動できる。<color=#99FFFFFF>氷元素範囲ダメージ</color>を与え、蒼星の聖冠の継続時間カウントダウンを一時停止させる。\nその間、チーム内の付近にいるキャラクターが与える星反応ダメージがアップする。さらに、蒼星の聖冠が攻撃する時、星電導反応ダメージと見なされる<color=#99FFFFFF>氷元素範囲ダメージ</color>を追加で1回与える。また、アナスターシャは待機中に切り替わる時、自身を<color=#FFD780FF>封印</color>する。<color=#FFD780FF>封印</color>終了時、特殊な解放元素スキル{LINK#N11490003}<color=#FFD780FF>蒼星の聖勅・凱旋</color>{/LINK}を発動できる。\n\n<color=#FFD780FF>明けゆく極夜</color>\n<color=#FFD780FF>「栄光」</color>の加護を受けている時に発動できる。<color=#FFD780FF>聖なる槍</color>の力を解放し、星電導反応ダメージと見なされる<color=#99FFFFFF>氷元素範囲ダメージ</color>を与え、加護の継続時間カウントダウンを一時停止させる。\nまた、アナスターシャはチーム内の最大3名の他のキャラクターを<color=#FFD780FF>封印</color>する。<color=#FFD780FF>封印</color>終了時は、特殊な解放元素スキル{LINK#N11490004}<color=#FFD780FF>蒼星の聖勅・殲滅</color>{/LINK}を発動できる。\n\n<color=#FFD780FF>輝映・星閃</color>：上記のすべての星電導反応ダメージが、対応する星反応ダメージと見なされる<color=#99FFFFFF>氷元素範囲ダメージ</color>を与えるよう変化する。",
-      "Icon": "Skill_E_Anastasya_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Anastasya_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -1182,6 +1188,7 @@
         "Id": 1492101,
         "Name": "煌夜の威厳",
         "Description": "アナスターシャが元素スキル<color=#FFD780FF>極星の聖裁</color>を発動した後、チームの全員が継続時間20秒の<color=#FFD780FF>勲功</color>を獲得し、会心ダメージ+12%。\nチーム内のキャラクターが{LINK#N11490002}<color=#FFD780FF>「封印」</color>{/LINK}された時、および「封印」終了後の8秒間、そのキャラクターが所持している<color=#FFD780FF>勲功</color>は、<color=#FFD780FF>「封印」</color>されていないキャラクターに一時的に均等に分配される。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_05"
       },
       {
@@ -1203,6 +1210,7 @@
         "Id": 1492201,
         "Name": "果たすべき追悼",
         "Description": "アナスターシャがチームにいる時、チーム内のキャラクターが起こす星反応はそれぞれ以下の効果を獲得する。\n・<color=#FFD780FF>星電導反応</color>：極星フィールドがバフ効果を与えるたびに、その効果をアップさせる。また、スターライトプリズムを生成する際にも、極星フィールドに直ちにバフ効果を1回発生させる。\n・<color=#FFD780FF>星拡散反応</color>：星の嵐と流星の嵐は生成された時点でLv.2にアップする。この効果は1秒ごとに1回のみ発動可能。また、星拡散反応の基礎反応係数が10%アップする。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_06"
       },
       {
@@ -1224,6 +1232,7 @@
         "Id": 1492301,
         "Name": "星光の祝福・無垢なる再臨",
         "Description": "{LINK#N11330003}<color=#FFD780FF>極星フィールド</color>{/LINK}内にいる時/チーム内のキャラクターが付近で星拡散反応を起こした後の8秒間、アナスターシャはそれぞれ<color=#FFD780FF>輝映・星電導</color>/<color=#FFD780FF>輝映・星拡散</color>状態に入る。\nチーム内のキャラクターが超電導/氷元素拡散反応を起こすと、超電導/氷元素拡散反応は星電導/星拡散反応へと変わり、アナスターシャの攻撃力に基づいて、チームのキャラクターが与える上記反応の基礎ダメージがアップする。攻撃力100につき、上記反応の基礎ダメージ+0.7%。この方法でアップできるダメージは最大14%まで。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_07"
       },
       {
@@ -1243,6 +1252,7 @@
         "Id": 1492501,
         "Name": "深雪の恩寵",
         "Description": "非戦闘状態の時、スネージナヤ地域（ナド・クライを除く）ではチーム内のキャラクターのHPが徐々に回復する。この効果は秘境、征討領域、深境螺旋では発動しない。\nまた、アナスターシャがチームにいる時、「グライアイの眼」のエネルギーが減少しない。エネルギーが30%未満の場合、即座に30%まで回復する。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_08"
       }
     ],

@@ -308,7 +308,9 @@
         "Id": 11471,
         "Name": "至洁典律",
         "Description": "<color=#FFD780FF>普通攻击</color>\n进行至多四段的连续挥砍。\n\n<color=#FFD780FF>重击</color>\n持续消耗体力，快速进行连续的斩击。\n重击结束时，会进行一次格外有力的挥砍。\n\n<color=#FFD780FF>下落攻击</color>\n从空中下坠冲击地面，攻击下落路径上的敌人，并在落地时造成范围伤害。",
-        "Icon": "Skill_A_04"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_04",
+        "CdTime": 0
       },
       {
         "GroupId": 14732,
@@ -618,7 +620,9 @@
         "Id": 11472,
         "Name": "涤尘准锚",
         "Description": "挥动锁链与船锚，对周围的敌人造成<color=#FFACFFFF>雷元素范围伤害</color>，并召唤出作为女仆必备的<color=#FFD780FF>准雷定锚</color>。\n<color=#FFD780FF>准雷定锚</color>将跟随队伍中自己的角色，并会依据达妮卡是否处于场上，以不同的方式协助战斗。若达妮卡处于：\n·<color=#FFD780FF>后台</color>：队伍中当前场上角色的元素类型为<color=#FFACFFFF>雷元素</color>或<color=#99FFFFFF>冰元素</color>的攻击命中敌人时，<color=#FFD780FF>准雷定锚</color>将进行协同攻击，造成<color=#FFACFFFF>雷元素范围伤害</color>，该效果每1.5秒至多触发一次；\n·<color=#FFD780FF>场上</color>：达妮卡进行普通攻击时，将转为挥舞<color=#FFD780FF>准雷定锚</color>，造成无法被附魔覆盖的<color=#FFACFFFF>雷元素伤害</color>，无法进行重击与下落攻击。\n\n此外，<color=#FFD780FF>准雷定锚</color>存在期间，队伍中当前场上其他角色的元素类型为<color=#FFACFFFF>雷元素</color>或<color=#99FFFFFF>冰元素</color>的攻击命中敌人时，或达妮卡挥舞<color=#FFD780FF>准雷定锚</color>进行的普通攻击命中敌人时，还会为达妮卡积攒特殊的{LINK#N11470001}<color=#FFD780FF>涤尘的心意</color>{/LINK}。\n<color=#FFD780FF>涤尘的心意</color>积攒至上限时，依据达妮卡是否处于场上，可以消耗所有的<color=#FFD780FF>涤尘的心意</color>，施放对应的特殊元素战技。若达妮卡处于：\n·<color=#FFD780FF>后台</color>：将达妮卡切换至场上时，将施放特殊的元素战技{LINK#N11470002}<color=#FFD780FF>护持之志</color>{/LINK}，展开御卫护盾，并使达妮卡进入{LINK#N11470004}<color=#FFD780FF>女仆·御前护卫</color>{/LINK}形态；\n·<color=#FFD780FF>场上</color>：达妮卡可以施放特殊的元素战技{LINK#N11470003}<color=#FFD780FF>荡除之志</color>{/LINK}，并进入{LINK#N11470004}<color=#FFD780FF>女仆·清扫者</color>{/LINK}形态。\n\n<color=#FFD780FF>准雷定锚</color>存在期间，再次施放元素战技时，不会刷新已有的<color=#FFD780FF>准雷定锚</color>的持续时间。",
-        "Icon": "Skill_S_Danica_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Danica_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -896,7 +900,9 @@
       "Id": 11475,
       "Name": "净世卫仪",
       "Description": "以女皇近臣之仪统御战场，连续进行五段攻击，分别造成<color=#FFACFFFF>雷元素范围伤害</color>。\n\n<color=#FFD780FF>辉映·星超导</color>：\n·第一段与第五段攻击还会额外造成视为星超导反应伤害的<color=#FFACFFFF>雷元素范围伤害</color>；\n·施放元素爆发后的20秒内，若达妮卡处于{LINK#N11470004}<color=#FFD780FF>侍者形态</color>{/LINK}，还会分别获得对应的强化效果。若达妮卡处于：\n<color=#FFD780FF>女仆·御前护卫</color>形态：队伍中所有角色的攻击力提升，提升值基于达妮卡的攻击力；\n<color=#FFD780FF>女仆·清扫者</color>形态：使达妮卡的{LINK#N11470001}<color=#FFD780FF>涤尘的心意</color>{/LINK}积攒至上限，并使特殊元素战技{LINK#N11470003}<color=#FFD780FF>荡除之志</color>{/LINK}造成更高的伤害。\n退出<color=#FFD780FF>侍者形态</color>时，移除对应的强化效果。",
-      "Icon": "Skill_E_Danica_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Danica_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -919,6 +925,7 @@
         "Id": 1472101,
         "Name": "古海浪的咏歌",
         "Description": "<color=#FFD780FF>准雷定锚</color>还会使附近敌人的<color=#FFACFFFF>雷元素抗性</color>降低15%。\n<color=#FFD780FF>辉映·星超导</color>：<color=#FFD780FF>准雷定锚</color>附近敌人的<color=#FFACFFFF>雷元素抗性</color>额外降低15%，<color=#99FFFFFF>冰元素抗性</color>降低30%。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_05"
       },
       {
@@ -939,6 +946,7 @@
         "Id": 1472201,
         "Name": "应是扫除之日",
         "Description": "施放{LINK#N11470003}<color=#FFD780FF>荡除之志</color>{/LINK}后，达妮卡的攻击速度提升20%，且挥舞<color=#FFD780FF>准雷定锚</color>进行普通攻击命中敌人时，还会额外获得25点{LINK#N11470001}<color=#FFD780FF>涤尘的心意</color>{/LINK}；上述效果至多叠加3层。\n施放{LINK#N11470002}<color=#FFD780FF>护持之志</color>{/LINK}后，达妮卡的攻击力提升20%。\n上述每种效果分别持续至对应的{LINK#N11470004}<color=#FFD780FF>侍者形态</color>{/LINK}结束。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_06"
       },
       {
@@ -959,6 +967,7 @@
         "Id": 1472301,
         "Name": "星耀祝礼·纤毫不遗",
         "Description": "队伍中的角色触发超导反应时，将转为触发星超导反应，且基于达妮卡的攻击力，提升队伍中角色造成的星超导反应的基础伤害：每100点攻击力都将提升0.7%星超导反应的基础伤害，至多通过这种方式提升14%伤害。\n此外，处于{LINK#N11330003}<color=#FFD780FF>极星辉域</color>{/LINK}中时，达妮卡将会进入<color=#FFD780FF>辉映·星超导</color>状态。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_07"
       },
       {
@@ -979,6 +988,7 @@
         "Id": 1472501,
         "Name": "霜雪无犯之姿",
         "Description": "在严寒环境下，队伍中自己的角色获得迅行效果：移动速度提高10%；同时，体力消耗降低10%。该效果在秘境、征讨领域、深境螺旋中无效，迅行效果无法叠加。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_08"
       }
     ],

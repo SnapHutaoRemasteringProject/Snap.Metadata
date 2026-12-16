@@ -292,7 +292,9 @@
         "Id": 11491,
         "Name": "Alba del largo invierno",
         "Description": "<color=#FFD780FF>Ataque Normal</color>\nRealiza hasta 5 disparos consecutivos con arco.\n\n<color=#FFD780FF>Ataque Cargado</color>\nRealiza un <color=#FFD780FF>Disparo Preciso</color> que inflige mayor daño y tiene mayor precisión.\nAl apuntar, el elemento Cryo se acumulará en la punta de la flecha, que al estar totalmente cargada con la fuerza del hielo, infligirá <color=#99FFFFFF>Daño Cryo</color>.\n\n<color=#FFD780FF>Ataque Descendente</color>\nDispara una lluvia de flechas desde el aire y desciende rápidamente mientras ataca a los enemigos a su paso, infligiendo Daño en el AdE al impactar contra el suelo.",
-        "Icon": "Skill_A_02"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_02",
+        "CdTime": 0
       },
       {
         "GroupId": 14932,
@@ -757,7 +759,9 @@
         "Id": 11492,
         "Name": "Juicio sagrado de la estrella polar",
         "Description": "#Revela la esencia de la trascendencia para infligir <color=#99FFFFFF>Daño Cryo en el AdE</color>, liberar su autoridad de distintas formas dependiendo de si se {LAYOUT_MOBILE#toca una vez}{LAYOUT_PC#pulsa una vez}{LAYOUT_PS#pulsa una vez} o se mantiene pulsado, y obtener diferentes {LINK#N11490001}<color=#FFD780FF>bendiciones</color>{/LINK}.\n\n<color=#FFD780FF>{LAYOUT_MOBILE#Un toque}{LAYOUT_PC#Pulsar una vez}{LAYOUT_PS#Pulsar una vez}</color>\nObtiene la bendición del <color=#FFD780FF>amor</color> e invoca la <color=#FFD780FF>sacrocorona de la Estrella Albina</color>, un legado de la corte real.\nLa <color=#FFD780FF>sacrocorona de la Estrella Albina</color> seguirá al personaje en uso e infligirá dos veces <color=#99FFFFFF>Daño Cryo en el AdE</color> a los enemigos cercanos cada 2{NON_BREAK_SPACE}s.\n{LINK#N11500004}<color=#FFD780FF>Esplendor: Destello Estelar</color>{/LINK}\nCada vez que la <color=#FFD780FF>sacrocorona de la Estrella Albina</color> realice un ataque, el segundo golpe de daño que inflija pasará a ser <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de la reacción de Destello Estelar correspondiente.\n\n<color=#FFD780FF>Mantener pulsado</color>\nObtiene la bendición de la <color=#FFD780FF>gloria</color> y hace uso de la sofisticada técnica de lanza heredada por la corte real.\nMientras esté en este modo, los Ataques Normales de Anastasia se convertirán en hasta 5 ataques consecutivos que realizará con la <color=#FFD780FF>Lanza Bendita: Dolgomernoye</color>, y que infligen <color=#99FFFFFF>Daño Cryo en el AdE</color>, el cual no puede sustituirse imbuyéndose de otro elemento. En este modo, no será posible realizar Ataques Cargados. Además, la RES a interrupción de Anastasia aumentará y podrá moverse sobre el agua.\n<color=#FFD780FF>Esplendor: Destello Estelar</color>\nAl realizar Ataques Normales con la <color=#FFD780FF>Lanza Bendita</color>, el último daño de cada golpe pasará a ser <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de la reacción de Destello Estelar correspondiente.",
-        "Icon": "Skill_S_Anastasya_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Anastasya_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -1159,7 +1163,9 @@
       "Id": 11495,
       "Name": "Para el nuevo mundo",
       "Description": "Dependiendo de la {LINK#N11490001}<color=#FFD780FF>bendición</color>{/LINK} que posea Anastasia, podrá usar la Habilidad Definitiva correspondiente y utilizar de distintas formas la autoridad del {LINK#N11490002}<color=#FFD780FF>sellado</color>{/LINK}.\n\n<color=#FFD780FF>Para el nuevo mundo</color>\nSe puede usar cuando Anastasia posee la bendición del <color=#FFD780FF>amor</color>. Inflige <color=#99FFFFFF>Daño Cryo en el AdE</color> y detiene el contador de la duración de la sacrocorona de la Estrella Albina.\nDurante ese tiempo, aumentará el daño de las reacciones de Destello Estelar infligido por todos los personajes cercanos del equipo, y cuando la sacrocorona de la Estrella Albina ataque, infligirá una vez adicional <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de Superconductor Estelar. Cuando Anastasia salga del campo de batalla, se <color=#FFD780FF>sellará</color> a sí misma y, al terminar el <color=#FFD780FF>sello</color>, podrá usar la Habilidad Elemental especial de desellado {LINK#N11490003}<color=#FFD780FF>Edicto Estrellalbina: Triunfo</color>{/LINK}.\n\n<color=#FFD780FF>Amanecer de la noche eterna</color>\nSe puede usar cuando Anastasia posee la bendición de la <color=#FFD780FF>gloria</color>. Libera el poder de la <color=#FFD780FF>Lanza Bendita</color> para infligir <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de Superconductor Estelar y detener el contador de la duración de la bendición.\nAdemás, Anastasia <color=#FFD780FF>sellará</color> a los demás personajes del equipo, hasta un máximo de 3 personajes, y al terminar el <color=#FFD780FF>sello</color>, podrá usar la Habilidad Elemental especial de desellado {LINK#N11490004}<color=#FFD780FF>Edicto Estrellalbina: Condena</color>{/LINK}.\n\n<color=#FFD780FF>Esplendor: Destello Estelar</color>\nTodo el daño de Superconductor Estelar mencionado anteriormente pasará a ser <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de la reacción de Destello Estelar correspondiente.",
-      "Icon": "Skill_E_Anastasya_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Anastasya_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -1182,6 +1188,7 @@
         "Id": 1492101,
         "Name": "Majestuosidad de la noche radiante",
         "Description": "#Después de que Anastasia use su Habilidad Elemental, <color=#FFD780FF>Juicio sagrado de la estrella polar</color>, todos los miembros del equipo obtienen durante 20{NON_BREAK_SPACE}s el efecto de <color=#FFD780FF>condecoración</color>, el cual aumenta en un 12% el Daño CRIT.\nCuando un personaje del equipo sea {LINK#N11490002}<color=#FFD780FF>sellado</color>{/LINK}, hasta 8{NON_BREAK_SPACE}s después de que finalice el sello, la <color=#FFD780FF>condecoración</color> que posee se repartirá temporalmente a partes iguales entre los personajes que no estén <color=#FFD780FF>sellados</color>.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_05"
       },
       {
@@ -1203,6 +1210,7 @@
         "Id": 1492201,
         "Name": "Duelo por los caídos",
         "Description": "#Cuando Anastasia esté en el equipo, las reacciones de Destello Estelar causadas por todos los miembros del equipo obtendrán respectivamente los siguientes efectos:\n·<color=#FFD780FF>Superconductor Estelar</color>: cada vez que el campo estrellapolar otorgue una bonificación, esta se potenciará aún más y, al crear un prisma brilloestelar, el campo estrellapolar también otorgará de inmediato una bonificación.\n·<color=#FFD780FF>Torbellino Estelar</color>: los vórtices brilloestelares y los vórtices errantes subirán a nivel{NON_BREAK_SPACE}2 en cuanto sean creados. Este efecto solo puede activarse una vez por segundo. Además, aumenta en un 10% el coeficiente base de la reacción de Torbellino Estelar.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_06"
       },
       {
@@ -1224,6 +1232,7 @@
         "Id": 1492301,
         "Name": "Bendición fulgorestelar: Retorno inmaculado",
         "Description": "#Al estar dentro de un {LINK#N11330003}<color=#FFD780FF>campo estrellapolar</color>{/LINK} o durante 8{NON_BREAK_SPACE}s después de que un personaje del equipo cause una reacción de Torbellino Estelar en las cercanías, Anastasia entrará en el estado de <color=#FFD780FF>esplendor: Superconductor Estelar</color> o el de <color=#FFD780FF>esplendor: Torbellino Estelar</color>, respectivamente.\nCuando un personaje del equipo cause una reacción de Superconductor o Torbellino Cryo, esta se transformará respectivamente en una reacción de Superconductor Estelar o Torbellino Estelar. El daño base de estas reacciones de los personajes del equipo aumentará en un 0.7% por cada 100{NON_BREAK_SPACE}pts. de ATQ que tenga Anastasia. Como máximo, dicho daño puede aumentar en un 14% de esta manera.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_07"
       },
       {
@@ -1243,6 +1252,7 @@
         "Id": 1492501,
         "Name": "Gracia de las nieves",
         "Description": "Al encontrarse en Snezhnaya (excluyendo Nod Krai), los personajes del equipo recuperarán Vida progresivamente cuando no estén en combate. Este efecto no se activará en dominios, Dominios de la cruzada o en la Espiral del Abismo.\nAdemás, mientras Anastasia esté en el equipo, la energía del Ojo de las Grayas no disminuirá. Si su energía es inferior al 30%, se restaurará de inmediato hasta el 30%.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_08"
       }
     ],

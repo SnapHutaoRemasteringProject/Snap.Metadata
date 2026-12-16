@@ -292,7 +292,9 @@
         "Id": 11491,
         "Name": "L'alba dopo l'inverno eterno",
         "Description": "<color=#FFD780FF>Attacco normale</color>\nScocca fino a 5 frecce consecutive con un arco.\n\n<color=#FFD780FF>Attacco caricato</color>\nEffettua un <color=#FFD780FF>attacco mirato</color> ancora più preciso con DAN aumentati.\nMentre mira, sulla punta della freccia si accumula l'elemento Cryo. Una freccia di Cryo caricata al massimo infligge <color=#99FFFFFF>DAN da Cryo</color>.\n\n<color=#FFD780FF>Attacco in picchiata</color>\nScocca una pioggia di frecce a mezz'aria prima di cadere al suolo, colpendo gli avversari lungo il percorso e infliggendo DAN ad area all'impatto.",
-        "Icon": "Skill_A_02"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_02",
+        "CdTime": 0
       },
       {
         "GroupId": 14932,
@@ -757,7 +759,9 @@
         "Id": 11492,
         "Name": "Giudizio divino dell'Astro polare",
         "Description": "#Rivela l'autentica natura della Trascendenza e infligge <color=#99FFFFFF>DAN da Cryo ad area</color>, scatenando il suo potere in vari modi e ottenendo diverse {LINK#N11490001}<color=#FFD780FF>Benedizioni</color>{/LINK} in base alla diversa pressione dell'abilità.\n\n<color=#FFD780FF>{LAYOUT_MOBILE#Tocco}{LAYOUT_PC#Pressione}{LAYOUT_PS#Pressione}</color>\nOttiene la Benedizione dell'<color=#FFD780FF>Amore</color> ed evoca la <color=#FFD780FF>Corona della Candida Stella</color>, un cimelio della corte imperiale.\nLa <color=#FFD780FF>Corona della Candida Stella</color> segue il personaggio attivo e infligge 2 iterazioni di <color=#99FFFFFF>DAN da Cryo ad area</color> agli avversari vicini ogni 2{NON_BREAK_SPACE}s.\nNello stato di {LINK#N11500004}<color=#FFD780FF>Splendore: Barlume astrale</color>{/LINK}, i DAN inflitti dalla seconda iterazione di ogni attacco della <color=#FFD780FF>Corona della Candida Stella</color> diventano <color=#99FFFFFF>DAN da Cryo ad area</color> considerati DAN da reazione di Barlume astrale corrispondente.\n\n<color=#FFD780FF>Pressione prolungata</color>\nOttiene la Benedizione dell'<color=#FFD780FF>Onore</color> e dimostra la suprema abilità con le armi tramandata dalla corte imperiale.\nIn questa modalità, gli attacchi normali di Anastasya vengono sostituiti da una sequenza di massimo 5 attacchi con la <color=#FFD780FF>Lancia benedetta: Dolgomernoye</color>, che infliggono <color=#99FFFFFF>DAN da Cryo ad area</color> non influenzabili da altre infusioni elementali. In questa modalità non può eseguire attacchi caricati, la sua resistenza all'interruzione aumenta e può muoversi sull'acqua.\nNello stato di <color=#FFD780FF>Splendore: Barlume astrale</color>, i DAN dell'ultima iterazione di ciascun attacco normale effettuato con la <color=#FFD780FF>Lancia benedetta</color> diventano <color=#99FFFFFF>DAN da Cryo ad area</color> considerati DAN della reazione di Barlume astrale corrispondente.",
-        "Icon": "Skill_S_Anastasya_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Anastasya_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -1159,7 +1163,9 @@
       "Id": 11495,
       "Name": "Verso il nuovo mondo",
       "Description": "La {LINK#N11490001}<color=#FFD780FF>Benedizione</color>{/LINK} attuale di Anastasya determina quale Tripudio elementale può utilizzare e come esercita il potere del {LINK#N11490002}<color=#FFD780FF>Sigillo</color>{/LINK}.\n\n<color=#FFD780FF>Verso il nuovo mondo</color>\nPuò essere utilizzato mentre Anastasya possiede la Benedizione dell'<color=#FFD780FF>Amore</color>. Infligge <color=#99FFFFFF>DAN da Cryo ad area</color> e mette in pausa la durata residua della Corona della Candida Stella.\nDurante questo periodo di tempo, tutti i membri del gruppo nelle vicinanze infliggono DAN aumentati con le reazioni di Barlume astrale, mentre la Corona della Candida Stella infligge 1 iterazione aggiuntiva di <color=#99FFFFFF>DAN da Cryo ad area</color>, considerati DAN da reazione di Astroconduzione con ogni attacco. Inoltre, Anastasya applica il <color=#FFD780FF>Sigillo</color> su sé stessa quando esce dal campo durante questo periodo di tempo. Al termine del <color=#FFD780FF>Sigillo</color>, può utilizzare l'abilità elementale speciale di rimozione del Sigillo {LINK#N11490003}<color=#FFD780FF>Editto della Candida Stella: Trionfo</color>{/LINK}.\n\n<color=#FFD780FF>La notte eterna cede all'alba</color>\nPuò essere utilizzato mentre Anastasya possiede la Benedizione dell'<color=#FFD780FF>Onore</color>. Scatena il potere della <color=#FFD780FF>Lancia benedetta</color>, infliggendo <color=#99FFFFFF>DAN da Cryo ad area</color> considerati DAN da reazione di Astroconduzione, e mette in pausa la durata residua della Benedizione.\nInoltre, Anastasya applica il <color=#FFD780FF>Sigillo</color> su un massimo di 3 altri membri del gruppo. Al termine del Sigillo, Anastasya può utilizzare l'abilità elementale speciale di rimozione del Sigillo {LINK#N11490004}<color=#FFD780FF>Editto della Candida Stella: Rovina</color>{/LINK}.\n\nNello stato di <color=#FFD780FF>Splendore: Barlume astrale</color>, tutti i DAN da reazione di Astroconduzione sopracitati vengono invece inflitti come <color=#99FFFFFF>DAN da Cryo ad area</color> considerati DAN della reazione di Barlume astrale corrispondente.",
-      "Icon": "Skill_E_Anastasya_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Anastasya_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -1182,6 +1188,7 @@
         "Id": 1492101,
         "Name": "Il radioso regno della notte",
         "Description": "#Tutti i membri del gruppo ottengono <color=#FFD780FF>Encomi</color> per 20{NON_BREAK_SPACE}s dopo che Anastasya ha usato la sua abilità elementale <color=#FFD780FF>Giudizio divino dell'Astro polare</color>, aumentando i loro DAN da CRIT di un 12%.\nQuando un membro del gruppo ha il {LINK#N11490002}<color=#FFD780FF>Sigillo</color>{/LINK} applicato, i suoi <color=#FFD780FF>Encomi</color> vengono distribuiti temporaneamente e in modo equo tra i membri del gruppo che non hanno il <color=#FFD780FF>Sigillo</color>, fino a 8{NON_BREAK_SPACE}s dopo la fine del Sigillo del suddetto personaggio.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_05"
       },
       {
@@ -1203,6 +1210,7 @@
         "Id": 1492201,
         "Name": "Lamento per i perduti",
         "Description": "#Quando Anastasya è nel gruppo, le reazioni di Barlume astrale innescate dai membri del gruppo ottengono i seguenti effetti.\n · <color=#FFD780FF>Astroconduzione</color>: ogni volta che conferisce un effetto positivo, il Campo astropolare viene potenziato, e la creazione di un Prisma stellare permette al Campo di generare un effetto positivo istantaneamente.\n· <color=#FFD780FF>Turbinio astrale</color>: i Vortici astrali e i Vortici erranti appena creati salgono immediatamente al livello 2. Questo incremento di livello può attivarsi una volta ogni 1{NON_BREAK_SPACE}s. Il moltiplicatore di base di Turbinio astrale aumenta di un 10%.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_06"
       },
       {
@@ -1224,6 +1232,7 @@
         "Id": 1492301,
         "Name": "Giubileo astrale: Ritorno immacolato",
         "Description": "#Anastasya entra nello stato di <color=#FFD780FF>Splendore: Astroconduzione</color> quando si trova all'interno di un {LINK#N11330003}<color=#FFD780FF>Campo astropolare</color>{/LINK}, o nello stato di <color=#FFD780FF>Splendore: Turbinio astrale</color> per 8{NON_BREAK_SPACE}s dopo che un membro vicino del gruppo ha innescato una reazione di Turbinio astrale.\nQuando un membro del gruppo innesca una reazione di Superconduzione o Turbinio di Cryo, questa diventa una reazione di Astroconduzione o Turbinio astrale rispettivamente, e i DAN base di tali reazioni aumentano di un ulteriore 0,7% per ogni 100 punti di ATT di Anastasya, fino a un 14% di aumento massimo.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_07"
       },
       {
@@ -1243,6 +1252,7 @@
         "Id": 1492501,
         "Name": "Grazia nevosa",
         "Description": "I membri del gruppo recuperano gradualmente i PS quando non sono in combattimento a Snezhnaya (esclusa Nod-Krai). Non ha effetto nei domini, nei Domini della conquista o nell'Abisso a spirale.\nInoltre, quando Anastasya è nel gruppo, l'energia dell'Occhio delle Graie non diminuisce e, se è inferiore a un 30%, si ricarica immediatamente fino a quella quantità.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_08"
       }
     ],

@@ -308,7 +308,9 @@
         "Id": 11471,
         "Name": "穢れなき規律",
         "Description": "<color=#FFD780FF>通常攻撃</color>\n最大4段の連続攻撃を行う。\n\n<color=#FFD780FF>重撃</color>\n継続的にスタミナを消費し、素早く連続で斬撃を繰り出す。\n重撃終了時、より強力な一撃を放つ。\n\n<color=#FFD780FF>落下攻撃</color>\n空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に範囲ダメージを与える。",
-        "Icon": "Skill_A_04"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_04",
+        "CdTime": 0
       },
       {
         "GroupId": 14732,
@@ -618,7 +620,9 @@
         "Id": 11472,
         "Name": "塵を払う錨",
         "Description": "鎖と錨を振り回して周囲の敵に<color=#FFACFFFF>雷元素範囲ダメージ</color>を与え、侍女として欠かせない<color=#FFD780FF>雷の錨</color>を召喚する。\n<color=#FFD780FF>雷の錨</color>はチーム内の自身のキャラクターと共に移動し、ダニカがフィールド上にいるかどうかに応じて、異なる方法で戦闘をサポートする。\n・ダニカが<color=#FFD780FF>待機中</color>の場合、チーム内のフィールド上キャラクターの<color=#FFACFFFF>雷元素</color>または<color=#99FFFFFF>氷元素</color>攻撃が敵に命中した時、<color=#FFD780FF>雷の錨</color>が追加攻撃を行い、<color=#FFACFFFF>雷元素範囲ダメージ</color>を与える。この効果は1.5秒ごとに1回のみ発動可能。\n・ダニカが<color=#FFD780FF>フィールド上</color>にいる場合、ダニカの通常攻撃は<color=#FFD780FF>雷の錨</color>を振り回す攻撃に変わり、元素付与によって他の元素に変化しない<color=#FFACFFFF>雷元素ダメージ</color>を与える。この状態の時、重撃と落下攻撃は発動できない。\n\nまた、<color=#FFD780FF>雷の錨</color>が存在している間、フィールド上にいる他のチーム内キャラクターによる<color=#FFACFFFF>雷元素</color>または<color=#99FFFFFF>氷元素</color>攻撃が敵に命中した時、またはダニカが<color=#FFD780FF>雷の錨</color>を振り回す通常攻撃が敵に命中した時、ダニカは特殊な{LINK#N11470001}<color=#FFD780FF>塵払いの心得</color>{/LINK}を獲得する。\n<color=#FFD780FF>塵払いの心得</color>が上限に達した時、ダニカがフィールド上にいるかどうかに応じて、すべての<color=#FFD780FF>塵払いの心得</color>を消費して対応する特殊元素スキルを発動できる。\n・ダニカが<color=#FFD780FF>待機中</color>の場合、ダニカがフィールド上に登場する時に特殊元素スキル{LINK#N11470002}<color=#FFD780FF>護衛の意思</color>{/LINK}を発動して護衛シールドを展開し、ダニカは{LINK#N11470004}<color=#FFD780FF>「護衛の侍女」</color>{/LINK}状態に入る。\n・ダニカが<color=#FFD780FF>フィールド上</color>にいる場合、ダニカは特殊元素スキル{LINK#N11470003}<color=#FFD780FF>掃討の意思</color>{/LINK}を発動し、{LINK#N11470004}<color=#FFD780FF>「掃討の侍女」</color>{/LINK}状態に入る。\n\n<color=#FFD780FF>雷の錨</color>が存在する間は、再度元素スキルを発動しても、すでに存在している<color=#FFD780FF>雷の錨</color>の継続時間はリセットされない。",
-        "Icon": "Skill_S_Danica_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Danica_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -896,7 +900,9 @@
       "Id": 11475,
       "Name": "世祓いの威儀",
       "Description": "女皇の側近としての作法をもって戦場を統べ、5段の連続攻撃でそれぞれ<color=#FFACFFFF>雷元素範囲ダメージ</color>を与える。\n\n<color=#FFD780FF>輝映・星電導</color>\n・1段目と5段目の攻撃は、追加で星電導反応ダメージとみなされる<color=#FFACFFFF>雷元素範囲ダメージ</color>を与える。\n・元素爆発を発動してから20秒間、ダニカが{LINK#N11470004}<color=#FFD780FF>「侍女」状態</color>{/LINK}にある場合、それぞれの状態に応じた強化効果を獲得する。\n<color=#FFD780FF>「護衛の侍女」</color>状態：チーム全員の攻撃力がアップする。アップ量はダニカの攻撃力を基準とする。\n<color=#FFD780FF>「掃討の侍女」</color>状態：ダニカの{LINK#N11470001}<color=#FFD780FF>塵払いの心得</color>{/LINK}を上限まで獲得し、特殊元素スキル{LINK#N11470003}<color=#FFD780FF>掃討の意思</color>{/LINK}の与えるダメージをアップさせる。\n<color=#FFD780FF>「侍女」状態</color>が解除されると、対応する強化効果も解除される。",
-      "Icon": "Skill_E_Danica_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Danica_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -919,6 +925,7 @@
         "Id": 1472101,
         "Name": "古波の賛歌",
         "Description": "<color=#FFD780FF>雷の錨</color>は、追加で周囲にいる敵の<color=#FFACFFFF>雷元素耐性</color>-15%の効果を得る。\n<color=#FFD780FF>輝映・星電導</color>：<color=#FFD780FF>雷の錨</color>の周囲にいる敵の<color=#FFACFFFF>雷元素耐性</color>がさらに-15%、<color=#99FFFFFF>氷元素耐性</color>-30%。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_05"
       },
       {
@@ -939,6 +946,7 @@
         "Id": 1472201,
         "Name": "掃除の時間",
         "Description": "{LINK#N11470003}<color=#FFD780FF>掃討の意思</color>{/LINK}発動後、ダニカの攻撃速度+20%。さらに、<color=#FFD780FF>雷の錨</color>を振るう通常攻撃が敵に命中した時、追加で{LINK#N11470001}<color=#FFD780FF>塵払いの心得</color>{/LINK}を25獲得する。この効果は最大3層まで重ね掛け可能。\n{LINK#N11470002}<color=#FFD780FF>護衛の意思</color>{/LINK}発動後、ダニカの攻撃力+20%。\n上記の効果はそれぞれ対応する{LINK#N11470004}<color=#FFD780FF>「侍女」状態</color>{/LINK}が終了するまで継続する。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_06"
       },
       {
@@ -959,6 +967,7 @@
         "Id": 1472301,
         "Name": "星光の祝福・抜かりなし",
         "Description": "チーム内のキャラクターが超電導反応を起こすと、超電導反応は星電導反応へと変わり、ダニカの攻撃力に基づいて、チームのキャラクターが与える星電導反応の基礎ダメージがアップする。攻撃力100につき、星電導反応の基礎ダメージ+0.7%。この方法でアップできるダメージは最大14%まで。\nまた、{LINK#N11330003}<color=#FFD780FF>極星フィールド</color>{/LINK}にいる間、ダニカは<color=#FFD780FF>輝映・星電導</color>状態に入る。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_07"
       },
       {
@@ -979,6 +988,7 @@
         "Id": 1472501,
         "Name": "霜雪に屈せず",
         "Description": "極寒環境にいる際、チーム内にいる自身のキャラクター全員が疾走効果を獲得し、移動速度+10%、スタミナ消費-10%。この効果は秘境、征討領域、深境螺旋では発動しない。また、疾走効果は重ね掛け不可。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_08"
       }
     ],

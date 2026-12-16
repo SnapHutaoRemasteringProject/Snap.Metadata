@@ -292,7 +292,9 @@
         "Id": 11491,
         "Name": "The Dawn Beyond the Everwinter",
         "Description": "<color=#FFD780FF>Normal Attack</color>\nMelancarkan hingga 5 tembakan panah berturut-turut menggunakan busur.\n\n<color=#FFD780FF>Charged Attack</color>\nMelancarkan sebuah <color=#FFD780FF>Serangan Membidik</color> yang lebih akurat untuk mengakibatkan DMG yang lebih besar.\nSaat membidik, Cryo akan berkumpul di ujung anak panah. Panah dengan Cryo yang terkumpul penuh akan mengakibatkan <color=#99FFFFFF>Cryo DMG</color>.\n\n<color=#FFD780FF>Plunging Attack</color>\nMelancarkan hujan panah dari udara, menerjang tanah dengan kecepatan tinggi, menyerang musuh di jalur terjangan, dan mengakibatkan DMG Area saat mendarat.",
-        "Icon": "Skill_A_02"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_02",
+        "CdTime": 0
       },
       {
         "GroupId": 14932,
@@ -757,7 +759,9 @@
         "Id": 11492,
         "Name": "Polestar's Divine Judgment",
         "Description": "Mengungkap hakikat sejati dari kata \"Melampaui\" dan mengakibatkan <color=#99FFFFFF>Cryo DMG Area</color>, lalu melepaskan otoritas yang berbeda dan mendapatkan berbagai {LINK#N11490001}<color=#FFD780FF>Blessing</color>{/LINK} yang berbeda sesuai penggunaan Mode Tekan atau Mode Tahan. \n\n<color=#FFD780FF>Mode Tekan</color>\nMemberikan Blessing of <color=#FFD780FF>Love</color> dan melemparkan <color=#FFD780FF>Palestar Crown</color> warisan istana kerajaan.\n<color=#FFD780FF>Palestar Crown</color> akan mengikuti Karakter aktif dan mengakibatkan <color=#99FFFFFF>Cryo DMG Area</color> dua kali setiap 2 detik terhadap musuh di sekitar.\n{LINK#N11500004}<color=#FFD780FF>Radiance: Stellar Glimmer</color>{/LINK}: Serangan kedua dari <color=#FFD780FF>Palestar Crown</color> akan berubah menjadi <color=#99FFFFFF>Cryo DMG Area</color> yang dianggap sebagai DMG reaksi Stellar Glimmer terkait.\n\n<color=#FFD780FF>Mode Tahan</color>\nMemberikan Blessing of <color=#FFD780FF>Honor</color> dan menunjukkan teknik senjata warisan istana kerajaan yang luar biasa.\nSaat berada dalam mode ini, Normal Attack Anastasya akan berubah menjadi serangan beruntun hingga lima tahap menggunakan <color=#FFD780FF>Blessed Spear: Dolgomernoye</color>, mengakibatkan <color=#99FFFFFF>Cryo DMG Area</color> yang tidak bisa ditimpa Elemental Infusion lainnya. Anastasya tidak dapat melancarkan Charged Attack dalam mode ini. Selain itu, ketahanan Anastasya terhadap interupsi meningkat dan dapat bergerak di permukaan air.\n<color=#FFD780FF>Radiance: Stellar Glimmer</color>: Saat menggunakan <color=#FFD780FF>Blessed Spear</color> untuk melancarkan Normal Attack, DMG terakhir dari setiap tahap serangan akan berubah menjadi <color=#99FFFFFF>Cryo DMG Area</color> yang dianggap sebagai DMG reaksi Stellar Glimmer terkait.",
-        "Icon": "Skill_S_Anastasya_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Anastasya_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -1159,7 +1163,9 @@
       "Id": 11495,
       "Name": "To the New World",
       "Description": "Anastasya dapat melancarkan Elemental Burst yang sesuai berdasarkan {LINK#N11490001}<color=#FFD780FF>Blessing</color>{/LINK} yang dimilikinya dan ia bisa menggunakan kekuatan {LINK#N11490002}<color=#FFD780FF>Sealing</color>{/LINK} dengan berbagai cara.\n\n<color=#FFD780FF>To the New World</color>\nDapat dilancarkan saat memiliki Blessing of <color=#FFD780FF>Love</color>. Mengakibatkan <color=#99FFFFFF>Cryo DMG Area</color> dan menghentikan perhitungan durasi Palestar Crown untuk sementara.\nSelama durasi ini, DMG reaksi Stellar Glimmer yang diakibatkan seluruh Karakter sekitar dalam party meningkat. Dan saat menyerang, Palestar Crown akan mengakibatkan satu kali <color=#99FFFFFF>Cryo DMG Area</color> tambahan yang dianggap sebagai DMG reaksi Stellar-Conduct. Saat Anastasya berpindah ke barisan belakang dan tidak berada di medan pertempuran, dia juga akan melakukan <color=#FFD780FF>Sealing</color> pada dirinya sendiri. Saat status <color=#FFD780FF>Sealed</color>-nya berakhir, dia dapat melancarkan Unsealing Elemental Skill khusus, yaitu {LINK#N11490003}<color=#FFD780FF>Palestar Edict: Triumph</color>{/LINK}.\n\n<color=#FFD780FF>The Evernight Yields to Dawn</color>\nDapat dilancarkan saat memiliki Blessing of <color=#FFD780FF>Honor</color>. Melepaskan kekuatan <color=#FFD780FF>Blessed Spear</color> dan mengakibatkan <color=#99FFFFFF>Cryo DMG Area</color> yang dianggap sebagai DMG reaksi Stellar-Conduct, dan menghentikan perhitungan durasi Blessing-nya untuk sementara.\nSelain itu, Anastasya juga akan melakukan <color=#FFD780FF>Sealing</color> pada maksimum tiga Karakter lain dalam party. Saat status <color=#FFD780FF>Sealed</color>-nya berakhir, dia dapat melancarkan Unsealing Elemental Skill khusus {LINK#N11490004}<color=#FFD780FF>Palestar Edict: Doom</color>{/LINK}.\n\n<color=#FFD780FF>Radiance: Stellar Glimmer</color>: Seluruh DMG reaksi Stellar-Conduct yang disebutkan di atas diubah menjadi <color=#99FFFFFF>Cryo DMG Area</color> yang dianggap sebagai DMG reaksi Stellar Glimmer terkait.",
-      "Icon": "Skill_E_Anastasya_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Anastasya_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -1182,6 +1188,7 @@
         "Id": 1492101,
         "Name": "The Radiant Reign of Night",
         "Description": "Setelah melancarkan Elemental Skill <color=#FFD780FF>Polestar's Divine Judgment</color>, seluruh anggota party mendapatkan efek <color=#FFD780FF>Accolades</color> selama 20 detik: CRIT DMG meningkat 12%.\nSaat Karakter dalam party berada dalam status {LINK#N11490002}<color=#FFD780FF>Sealed</color>{/LINK}, maka <color=#FFD780FF>Accolades</color> yang dimilikinya akan dibagikan secara merata kepada Karakter yang belum memasuki status <color=#FFD780FF>Sealed</color> hingga 8 detik setelah status Sealed milik Karakter tersebut berakhir.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_05"
       },
       {
@@ -1203,6 +1210,7 @@
         "Id": 1492201,
         "Name": "Lament for the Lost",
         "Description": "Saat Anastasya berada dalam party, reaksi Stellar Glimmer yang dipicu oleh seluruh anggota party akan memperoleh efek-efek berikut:\n·<color=#FFD780FF>Reaksi Stellar-Conduct</color>: Setiap kali memberikan efek buff, Polestar Field akan diperkuat lebih lanjut. Selain itu, saat menciptakan Starlight Prism, Polestar Field juga akan langsung memberikan efek buff satu kali.\n·<color=#FFD780FF>Reaksi Stellar Swirl</color>: Stellar Vortex dan Wandering Vortex akan langsung meningkat ke level 2 saat diciptakan. Efek ini hanya dapat terpicu sekali setiap 1 detik. Selain itu, koefisien reaksi dasar Stellar Swirl meningkat sebesar 10%.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_06"
       },
       {
@@ -1224,6 +1232,7 @@
         "Id": 1492301,
         "Name": "Stellar Jubilee: Immaculate Return",
         "Description": "Anastasya akan memasuki status <color=#FFD780FF>Radiance: Stellar-Conduct</color> saat berada di dalam {LINK#N11330003}<color=#FFD780FF>Polestar Field</color>{/LINK}, atau status <color=#FFD780FF>Radiance: Stellar Swirl</color> selama 8 detik setelah Karakter dalam party di sekitar memicu reaksi Stellar Swirl.\nKetika Karakter dalam party memicu reaksi Superconduct/Cryo Swirl, reaksi ini akan berubah menjadi reaksi Stellar-Conduct/Stellar Swirl dan DMG dasar dari reaksi yang disebutkan di atas akan meningkat berdasarkan ATK Anastasya: Setiap 100 poin ATK akan meningkatkan DMG dasar reaksi sebesar 0,7%. Peningkatan DMG maksimum yang bisa didapatkan dengan cara ini adalah 14%.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_07"
       },
       {
@@ -1243,6 +1252,7 @@
         "Id": 1492501,
         "Name": "The Falling Snow's Favor",
         "Description": "Di wilayah Snezhnaya (kecuali Nod-Krai), Karakter dalam party akan memulihkan HP secara perlahan saat tidak berada dalam kondisi bertempur. Efek ini tidak aktif dalam Domain, Domain Trounce, atau Spiral Abyss.\nSelain itu, saat Anastasya berada dalam party, energi Eye of Graeae tidak akan berkurang. Energinya juga lakan langsung dipulihkan ke 30% jika berada di bawah 30%.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_08"
       }
     ],

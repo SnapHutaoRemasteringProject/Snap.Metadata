@@ -292,7 +292,9 @@
         "Id": 11491,
         "Name": "Morgendämmerung nach langem Winter",
         "Description": "<color=#FFD780FF>Standardangriff</color>\nFührt bis zu 5 Pfeilschüsse hintereinander aus.\n\n<color=#FFD780FF>Heftiger Schlag</color>\nFührt einen <color=#FFD780FF>gezielten Schuss</color> mit höherem Schaden und höherer Genauigkeit aus.\nKonzentriert während des Zielens Kryo an der Pfeilspitze, die voll aufgeladen <color=#99FFFFFF>Kryo-Schaden</color> verursacht.\n\n<color=#FFD780FF>Angriff aus dem Fall</color>\nSchießt in der Luft einen Pfeilregen ab, trifft schnell auf dem Boden auf, greift alle Gegner in der Bahn an und verursacht beim Aufkommen Flächenschaden.",
-        "Icon": "Skill_A_02"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_02",
+        "CdTime": 0
       },
       {
         "GroupId": 14932,
@@ -757,7 +759,9 @@
         "Id": 11492,
         "Name": "Heilige Vollstreckung des Polarsterns",
         "Description": "#Enthüllt das Wesen von „Übertreffen“, verursacht <color=#99FFFFFF>Kryo-Flächenschaden</color>, entfesselt die Macht auf unterschiedliche Art und Weise, je nachdem, ob die Taste gedrückt oder gedrückt gehalten wird, und verleiht unterschiedliche Arten von {LINK#N11490001}<color=#FFD780FF>Schutz</color>{/LINK}.\n\n<color=#FFD780FF>Drücken</color>\nGewährt den Schutz durch <color=#FFD780FF>Barmherzigkeit</color> und wirft die vom Königshof überlieferte <color=#FFD780FF>Heilige Bleichsternkrone</color>.\nDie <color=#FFD780FF>Heilige Bleichsternkrone</color> folgt der aktuellen Figur und fügt Gegnern in der Nähe alle 2{NON_BREAK_SPACE}s zweimal <color=#99FFFFFF>Kryo-Flächenschaden</color> zu.\n{LINK#N11500004}<color=#FFD780FF>Leuchten – Stellarfunkeln</color>{/LINK}: Wertet den zweiten Schaden, den die <color=#FFD780FF>Heilige Bleichsternkrone</color> bei jedem Angriff verursacht, als <color=#99FFFFFF>Kryo-Flächenschaden</color> der entsprechenden Stellarfunkeln-Reaktion.\n\n<color=#FFD780FF>Gedrückthalten</color>\nGewährt den Schutz durch <color=#FFD780FF>Ehre</color> und zeigt die meisterhafte Speertechnik des Königshofs.\nWandelt in diesem Modus Anastasyas Standardangriff in bis zu fünf aufeinanderfolgende Angriffe mit der <color=#FFD780FF>Heiligen Lanze – Dolgomernoye</color> um, die <color=#99FFFFFF>Kryo-Flächenschaden</color> verursachen, der nicht von anderen Elementen überdeckt werden kann. Das Ausführen heftiger Schläge ist dabei nicht möglich. Erhöht zudem Anastasyas Unterbrechungs-WDS und ermöglicht ihr, auf dem Wasser zu laufen.\n<color=#FFD780FF>Leuchten – Stellarfunkeln</color>: Wertet den letzten Schaden bei jedem Standardangriff mit der <color=#FFD780FF>Heiligen Lanze</color> als <color=#99FFFFFF>Kryo-Flächenschaden</color> der entsprechenden Stellarfunkeln-Reaktion.",
-        "Icon": "Skill_S_Anastasya_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Anastasya_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -1159,7 +1163,9 @@
       "Id": 11495,
       "Name": "Für eine neue Welt",
       "Description": "Ermöglicht Anastasya basierend auf ihrem {LINK#N11490001}<color=#FFD780FF>Schutz</color>{/LINK} das Anwenden der entsprechenden Spezialfähigkeit, um die Macht der {LINK#N11490002}<color=#FFD780FF>Versiegelung</color>{/LINK} auf unterschiedliche Weise zu nutzen.\n\n<color=#FFD780FF>Für eine neue Welt</color>\nKann angewendet werden, wenn der Schutz durch <color=#FFD780FF>Barmherzigkeit</color> vorhanden ist. Verursacht <color=#99FFFFFF>Kryo-Flächenschaden</color> und stoppt den Countdown der „Heiligen Bleichsternkrone“ vorübergehend.\nErhöht währenddessen den Schaden durch die Stellarfunkeln-Reaktionen aller Truppenmitglieder in der Nähe, und verursacht bei Angriffen mit der „Heiligen Bleichsternkrone“ zusätzlich einmal <color=#99FFFFFF>Kryo-Flächenschaden</color>, der als Schaden durch die Reaktion Stellar-Supraleiter gewertet wird. <color=#FFD780FF>Versiegelt</color> sich selbst, wenn Anastasya inaktiv wird. Nach dem Ende der Versiegelung kann die besondere entsiegelte Elementarfähigkeit {LINK#N11490003}<color=#FFD780FF>Edikt des Bleichsterns – Triumph</color>{/LINK} angewendet werden.\n\n<color=#FFD780FF>Ewige Nacht weicht der Morgendämmerung</color>\nKann angewendet werden, wenn der Schutz durch <color=#FFD780FF>Ehre</color> vorhanden ist. Entfesselt die Kraft der <color=#FFD780FF>Heiligen Lanze</color>, verursacht <color=#99FFFFFF>Kryo-Flächenschaden</color>, der als Schaden durch die Reaktion Stellar-Supraleiter gewertet wird, und stoppt den Countdown des Schutzes vorübergehend.\nErmöglicht es Anastasya, zusätzlich bis zu drei andere Truppenmitglieder zu <color=#FFD780FF>versiegeln</color>, wobei sie nach dem Ende der Versiegelung die besondere entsiegelte Elementarfähigkeit {LINK#N11490004}<color=#FFD780FF>Edikt des Bleichsterns – Vernichtung</color>{/LINK} anwenden kann.\n\n<color=#FFD780FF>Leuchten – Stellarfunkeln</color>: Wandelt den gesamten oben genannten Schaden durch die Reaktion Stellar-Supraleiter in <color=#99FFFFFF>Kryo-Flächenschaden</color> um, der als Schaden durch die entsprechende Stellarfunkeln-Reaktion gewertet wird.",
-      "Icon": "Skill_E_Anastasya_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Anastasya_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -1182,6 +1188,7 @@
         "Id": 1492101,
         "Name": "Leuchtendes Ansehen der Flammennacht",
         "Description": "#Verleiht, nachdem Anastasya ihre Elementarfähigkeit <color=#FFD780FF>Heilige Vollstreckung des Polarsterns</color> angewendet hat, allen Truppenmitgliedern 20{NON_BREAK_SPACE}s lang <color=#FFD780FF>Ruhm</color>: Erhöht den Kritischen Schaden um 12{NON_BREAK_SPACE}%.\nVerteilt, wenn diese Truppenmitglieder {LINK#N11490002}<color=#FFD780FF>versiegelt</color>{/LINK} sind, bis zu 8{NON_BREAK_SPACE}s nach Ende der Versiegelung ihren gesamten <color=#FFD780FF>Ruhm</color> vorübergehend auf nicht <color=#FFD780FF>versiegelte</color> Figuren.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_05"
       },
       {
@@ -1203,6 +1210,7 @@
         "Id": 1492201,
         "Name": "Klage um die Verlorenen",
         "Description": "#Verleiht, wenn sich Anastasya in der Truppe befindet, allen von Truppenmitgliedern ausgelösten Stellarfunkeln-Reaktionen jeweils folgenden Effekt:\n· <color=#FFD780FF>Reaktion Stellar-Supraleiter</color>: Verstärkt den Bonuseffekt jedes Mal weiter, wenn das Sternglanzfeld einen verleiht. Lässt das Sternglanzfeld beim Generieren eines Sternenglanz-Prismas zudem sofort einen Bonuseffekt erzeugen.\n· <color=#FFD780FF>Reaktion Stellar-Verwirbelung</color>: Stuft Sternenglanz-Wirbelwind und Fließender Wirbelwind bei deren Erstellung direkt auf Stufe 2 hoch, 1{NON_BREAK_SPACE}s Abklingzeit. Erhöht zudem den Basis-Reaktionskoeffizienten der Reaktion Stellar-Verwirbelung um 10{NON_BREAK_SPACE}%.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_06"
       },
       {
@@ -1224,6 +1232,7 @@
         "Id": 1492301,
         "Name": "Sternensegnung – Wiederkehr der Reinheit",
         "Description": "#Versetzt Anastasya, wenn sie sich im {LINK#N11330003}<color=#FFD780FF>Sternglanzfeld</color>{/LINK} befindet, in den Zustand <color=#FFD780FF>Leuchten – Stellar-Supraleiter</color>; versetzt sie, nachdem ein Truppenmitglied in der Nähe die Reaktion Stellar-Verwirbelung ausgelöst hat, 8{NON_BREAK_SPACE}s lang in den Zustand <color=#FFD780FF>Leuchten – Stellar-Verwirbelung</color>.\nWandelt, wenn ein Truppenmitglied die Reaktion Supraleiter/Kryo-Verwirbelung auslöst, diese stattdessen in die Reaktion Stellar-Supraleiter/Stellar-Verwirbelung um und erhöht den Basis-Schaden der oben genannten Reaktionen von Truppenmitgliedern basierend auf Anastasyas ANG: Erhöht den Basis-SCH der oben genannten Reaktionen pro 100 Punkte ANG um 0,7{NON_BREAK_SPACE}%. Auf diese Weise kann der Schaden um bis zu 14{NON_BREAK_SPACE}% erhöht werden.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_07"
       },
       {
@@ -1243,6 +1252,7 @@
         "Id": 1492501,
         "Name": "Gunst des fallenden Schnees",
         "Description": "#Stellt den Truppenmitgliedern allmählich die LP wieder her, wenn sie sich in Snezhnaya (außer Nod-Krai) und nicht im Kampf befinden. Dieser Effekt gilt nicht in Sphären, Gebietssäuberungen oder im Gewundenen Abgrund.\nSenkt zudem die Energie des Auges von Graeae nicht, solange Anastasya in der Truppe ist. Stellt seine Energie, falls diese auf unter 30{NON_BREAK_SPACE}% fällt, sofort auf 30{NON_BREAK_SPACE}% wieder her.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_08"
       }
     ],

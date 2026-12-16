@@ -308,7 +308,9 @@
         "Id": 11471,
         "Name": "Canon of Cleanliness",
         "Description": "<color=#FFD780FF>Normal Attack</color>\nPerforms up to 4 consecutive strikes.\n\n<color=#FFD780FF>Charged Attack</color>\nDrains Stamina over time to perform continuous slashes.\nAt the end of the sequence, performs a more powerful slash.\n\n<color=#FFD780FF>Plunging Attack</color>\nPlunges from mid-air to strike the ground, damaging opponents along the path and dealing AoE DMG upon impact.",
-        "Icon": "Skill_A_04"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_04",
+        "CdTime": 0
       },
       {
         "GroupId": 14732,
@@ -618,7 +620,9 @@
         "Id": 11472,
         "Name": "Scouring Anchor",
         "Description": "Swings her chain and anchor to deal <color=#FFACFFFF>AoE Electro DMG</color> to nearby opponents and summon a <color=#FFD780FF>Storm Anchor</color>, an indispensable tool for any maid.\nThe <color=#FFD780FF>Storm Anchor</color> follows your own active character and assists in combat in different ways depending on whether or not Danica is on the field. If Danica is:\n·<color=#FFD780FF>Off field</color>: The <color=#FFD780FF>Storm Anchor</color> performs a coordinated attack that deals <color=#FFACFFFF>AoE Electro DMG</color> when your active character's <color=#FFACFFFF>Electro</color> or <color=#99FFFFFF>Cryo</color> attacks hit an opponent. This effect can be triggered once every 1.5s;\n·<color=#FFD780FF>On field</color>: Danica uses the <color=#FFD780FF>Storm Anchor</color> for her Normal Attacks, dealing <color=#FFACFFFF>Electro DMG</color> that cannot be overridden by any other elemental infusion. She cannot perform Charged or Plunging Attacks.\n\nAdditionally, Danica can accumulate the special resource {LINK#N11470001}<color=#FFD780FF>Will to Cleanse</color>{/LINK} while the <color=#FFD780FF>Storm Anchor</color> is present. She gains this resource when another active character in your party hits an opponent with an <color=#FFACFFFF>Electro</color> or <color=#99FFFFFF>Cryo</color> attack, or when her own Normal Attacks using the <color=#FFD780FF>Storm Anchor</color> hit an opponent.\nOnce <color=#FFD780FF>Will to Cleanse</color> reaches its maximum, Danica can consume all her <color=#FFD780FF>Will to Cleanse</color> to use a special Elemental Skill based on whether or not she is on the field. If Danica is:\n·<color=#FFD780FF>Off field</color>: Switching to Danica unleashes the special Elemental Skill {LINK#N11470002}<color=#FFD780FF>Will to Protect</color>{/LINK}, creating a Royal Aegis and causing her to enter {LINK#N11470004}<color=#FFD780FF>Maid: Royal Guard</color>{/LINK} form;\n·<color=#FFD780FF>On field</color>: Danica can use the special Elemental Skill {LINK#N11470003}<color=#FFD780FF>Will to Purge</color>{/LINK} and enter {LINK#N11470004}<color=#FFD780FF>Maid: Cleaner</color>{/LINK} form.\n\nUsing Danica's Elemental Skill again while her <color=#FFD780FF>Storm Anchor</color> is active will not refresh the existing <color=#FFD780FF>Storm Anchor</color>'s duration.",
-        "Icon": "Skill_S_Danica_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Danica_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -896,7 +900,9 @@
       "Id": 11475,
       "Name": "Rite to Cleanse the World",
       "Description": "Takes command of the battlefield as befits the Tsaritsa's trusted retainer, unleashing 5 consecutive attacks that each deal <color=#FFACFFFF>AoE Electro DMG</color>.\n\n<color=#FFD780FF>Radiance: Stellar-Conduct</color>:\n·The first and fifth attacks deal additional <color=#FFACFFFF>AoE Electro DMG</color> that is considered Stellar-Conduct reaction DMG;\n·For 20s after using her Elemental Burst, Danica also gains additional enhancements while in an {LINK#N11470004}<color=#FFD780FF>Attendant Form</color>{/LINK}, depending on the form she is in. If Danica is in:\n<color=#FFD780FF>Maid: Royal Guard</color> form: Increases the ATK of all party members based on Danica's ATK;\n<color=#FFD780FF>Maid: Cleaner</color> form: Fills Danica's {LINK#N11470001}<color=#FFD780FF>Will to Cleanse</color>{/LINK} to its maximum and increases the DMG dealt by the special Elemental Skill {LINK#N11470003}<color=#FFD780FF>Will to Purge</color>{/LINK}.\nThe corresponding enhancements are removed when Danica leaves her <color=#FFD780FF>Attendant Form</color>.",
-      "Icon": "Skill_E_Danica_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Danica_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -919,6 +925,7 @@
         "Id": 1472101,
         "Name": "Hymn of Ancient Waves",
         "Description": "The <color=#FFD780FF>Storm Anchor</color> also reduces nearby opponents' <color=#FFACFFFF>Electro RES</color> by 15%.\n<color=#FFD780FF>Radiance: Stellar-Conduct</color>: Opponents near the <color=#FFD780FF>Storm Anchor</color> have their <color=#FFACFFFF>Electro RES</color> reduced by an additional 15% and their <color=#99FFFFFF>Cryo RES</color> reduced by 30%.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_05"
       },
       {
@@ -939,6 +946,7 @@
         "Id": 1472201,
         "Name": "Time to Clean House",
         "Description": "After using {LINK#N11470003}<color=#FFD780FF>Will to Purge</color>{/LINK}, Danica gains 20% ATK SPD, and her Normal Attacks using the <color=#FFD780FF>Storm Anchor</color> grant her an additional 25 {LINK#N11470001}<color=#FFD780FF>Will to Cleanse</color>{/LINK} when they hit an opponent. The above effects can stack up to 3 times.\nDanica gains 20% ATK after using {LINK#N11470002}<color=#FFD780FF>Will to Protect</color>{/LINK}.\nEach of these effects lasts until its corresponding {LINK#N11470004}<color=#FFD780FF>Attendant Form</color>{/LINK} ends.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_06"
       },
       {
@@ -959,6 +967,7 @@
         "Id": 1472301,
         "Name": "Stellar Jubilee: Nothing Overlooked",
         "Description": "When party members trigger Superconduct, it will be changed to Stellar-Conduct, and party members' Base Stellar-Conduct DMG will be increased based on Danica's ATK: Every 100 ATK she has increases the Base Stellar-Conduct DMG by 0.7%. The maximum increase that can be gained this way is 14%.\nAdditionally, when Danica is within a {LINK#N11330003}<color=#FFD780FF>Polestar Field</color>{/LINK}, she will enter the <color=#FFD780FF>Radiance: Stellar-Conduct</color> state.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_07"
       },
       {
@@ -979,6 +988,7 @@
         "Id": 1472501,
         "Name": "Unbothered by Frost and Snow",
         "Description": "Your own party members gain the Swift Stride effect in Sheer Cold environments: Movement SPD is increased by 10% while Stamina Consumption is decreased by 10%. Does not take effect in Domains, Trounce Domains, or Spiral Abyss. Swift Stride does not stack with itself.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_08"
       }
     ],

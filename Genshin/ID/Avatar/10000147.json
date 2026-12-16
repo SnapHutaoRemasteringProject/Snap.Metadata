@@ -308,7 +308,9 @@
         "Id": 11471,
         "Name": "Canon of Cleanliness",
         "Description": "<color=#FFD780FF>Normal Attack</color>\nMelancarkan hingga 4 serangan berturut-turut.\n\n<color=#FFD780FF>Charged Attack</color>\nTerus menguras Stamina untuk melancarkan tebasan berkelanjutan.\nDiakhiri dengan sebuah tebasan yang sangat kuat.\n\n<color=#FFD780FF>Plunging Attack</color>\nMenerjang dari udara untuk menghantam tanah, menyerang semua musuh di jalurnya dan mengakibatkan DMG Area saat mendarat.",
-        "Icon": "Skill_A_04"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_04",
+        "CdTime": 0
       },
       {
         "GroupId": 14732,
@@ -618,7 +620,9 @@
         "Id": 11472,
         "Name": "Scouring Anchor",
         "Description": "Mengayunkan rantai dan jangkarnya untuk mengakibatkan <color=#FFACFFFF>Electro DMG Area</color> kepada musuh di sekitar, serta memanggil <color=#FFD780FF>Storm Anchor</color> yang merupakan perlengkapan wajib seorang pelayan.\n<color=#FFD780FF>Storm Anchor</color> akan mengikuti Karakter aktif dalam party dan memberikan bantuan dalam pertempuran dengan cara yang berbeda berdasarkan apakah Danica sedang berada di medan pertempuran atau tidak. Jika Danica:\n·<color=#FFD780FF>Tidak berada di medan pertempuran</color>: Saat serangan Karakter aktif dalam party dengan jenis elemen <color=#FFACFFFF>Electro</color> atau <color=#99FFFFFF>Cryo</color> mengenai musuh, maka <color=#FFD780FF>Storm Anchor</color> akan melancarkan serangan terkoordinasi yang mengakibatkan <color=#FFACFFFF>Electro DMG Area</color>. Efek ini dapat terpicu sekali setiap 1,5 detik;\n·<color=#FFD780FF>Berada di medan pertempuran</color>: Saat Danica melancarkan Normal Attack, ia akan mengayunkan <color=#FFD780FF>Storm Anchor</color> dan mengakibatkan <color=#FFACFFFF>Electro DMG</color> yang tidak bisa ditimpa Elemental Infusion lainnya. Danica tidak dapat melancarkan Charged Attack dan Plunging Attack.\n\nSelain itu, selama <color=#FFD780FF>Storm Anchor</color> aktif, Danica juga akan mengakumulasi {LINK#N11470001}<color=#FFD780FF>Will to Cleanse</color>{/LINK} yang khusus saat serangan Karakter aktif lain dalam party dengan jenis elemen <color=#FFACFFFF>Electro</color> atau <color=#99FFFFFF>Cryo</color> mengenai musuh, atau saat Normal Attack yang dilancarkan Danica dengan mengayunkan <color=#FFD780FF>Storm Anchor</color> mengenai musuh.\nSaat <color=#FFD780FF>Will to Cleanse</color> diakumulasi hingga batas maksimum, Danica dapat mengonsumsi seluruh <color=#FFD780FF>Will to Cleanse</color> untuk melancarkan Elemental Skill Khusus tergantung apakah Danica sedang berada di medan pertempuran atau tidak. Jika Danica:\n·<color=#FFD780FF>Tidak berada di medan pertempuran</color>: Berganti Karakter ke Danica akan melancarkan Elemental Skill Khusus {LINK#N11470002}<color=#FFD780FF>Will to Protect</color>{/LINK} untuk menciptakan Royal Aegis dan memasuki wujud {LINK#N11470004}<color=#FFD780FF>Maid: Royal Guard</color>{/LINK}.\n·<color=#FFD780FF>Berada di medan pertempuran</color>: Danica dapat melancarkan Elemental Skill Khusus {LINK#N11470003}<color=#FFD780FF>Will to Purge</color>{/LINK} untuk memasuki wujud {LINK#N11470004}<color=#FFD780FF>Maid: Cleaner</color>{/LINK}.\n\nSelama <color=#FFD780FF>Storm Anchor</color> masih aktif, melancarkan Elemental Skill sekali lagi tidak akan memperbarui durasi <color=#FFD780FF>Storm Anchor</color> yang sudah ada.",
-        "Icon": "Skill_S_Danica_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Danica_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -896,7 +900,9 @@
       "Id": 11475,
       "Name": "Rite to Cleanse the World",
       "Description": "Memimpin medan perang dengan wibawa sebagai orang kepercayaan Tsaritsa, melancarkan lima serangan berturut-turut yang masing-masing mengakibatkan <color=#FFACFFFF>Electro DMG Area</color>.\n\n<color=#FFD780FF>Radiance: Stellar-Conduct</color>:\n·Serangan pertama dan kelima juga akan mengakibatkan <color=#FFACFFFF>Electro DMG Area</color> tambahan yang dianggap sebagai DMG reaksi Stellar-Conduct.\n·Selama kurun waktu 20 detik setelah melancarkan Elemental Burst, Danica juga akan memperoleh efek penguatan yang sesuai jika berada dalam wujud {LINK#N11470004}<color=#FFD780FF>Attendant Form</color>{/LINK} yang berbeda. Jika Danica berada dalam wujud:\n<color=#FFD780FF>Maid: Royal Guard</color>: ATK seluruh anggota party meningkat berdasarkan ATK Danica.\n<color=#FFD780FF>Maid: Cleaner</color>: Akan mengisi {LINK#N11470001}<color=#FFD780FF>Will to Cleanse</color>{/LINK} Danica hingga penuh dan meningkatkan DMG Elemental Skill Khusus {LINK#N11470003}<color=#FFD780FF>Will to Purge</color>{/LINK}.\nSaat keluar dari wujud <color=#FFD780FF>Attendant Form</color>, maka efek penguatan yang sesuai akan dihapus.",
-      "Icon": "Skill_E_Danica_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Danica_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -919,6 +925,7 @@
         "Id": 1472101,
         "Name": "Hymn of Ancient Waves",
         "Description": "<color=#FFD780FF>Storm Anchor</color> juga mengurangi <color=#FFACFFFF>Electro RES</color> musuh di sekitarnya sebesar 15%.\n<color=#FFD780FF>Radiance: Stellar-Conduct</color>: <color=#FFACFFFF>Electro RES</color> musuh di sekitar <color=#FFD780FF>Storm Anchor</color> berkurang lagi sebesar 15% dan <color=#99FFFFFF>Cryo RES</color>-nya berkurang sebesar 30%.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_05"
       },
       {
@@ -939,6 +946,7 @@
         "Id": 1472201,
         "Name": "Time to Clean House",
         "Description": "Setelah melancarkan {LINK#N11470003}<color=#FFD780FF>Will to Purge</color>{/LINK}, ATK SPD Danica meningkat 20% dan saat Normal Attack yang dilancarkan Danica dengan mengayunkan <color=#FFD780FF>Storm Anchor</color> mengenai musuh, dia juga memperoleh 25 poin {LINK#N11470001}<color=#FFD780FF>Will to Cleanse</color>{/LINK} tambahan. Efek ini dapat ditumpuk hingga 3 kali.\nATK Danica meningkat 20% setelah melancarkan {LINK#N11470002}<color=#FFD780FF>Will to Protect</color>{/LINK}.\nSetiap efek di atas bertahan hingga status {LINK#N11470004}<color=#FFD780FF>Attendant Form</color>{/LINK} yang bersangkutan berakhir.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_06"
       },
       {
@@ -959,6 +967,7 @@
         "Id": 1472301,
         "Name": "Stellar Jubilee: Nothing Overlooked",
         "Description": "Saat Karakter di dalam party memicu reaksi Superconduct, reaksi ini akan diubah menjadi reaksi Stellar-Conduct. DMG dasar reaksi Stellar-Conduct Karakter di dalam party meningkat berdasarkan ATK Danica: Untuk setiap 100 poin ATK, DMG dasarnya meningkat 0,7%, dapat meningkat hingga maksimum 14% dengan cara ini.\nSelain itu, saat Danica berada dalam area {LINK#N11330003}<color=#FFD780FF>Polestar Field</color>{/LINK}, ia akan memasuki status <color=#FFD780FF>Radiance: Stellar-Conduct</color>.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_07"
       },
       {
@@ -979,6 +988,7 @@
         "Id": 1472501,
         "Name": "Unbothered by Frost and Snow",
         "Description": "Saat di lingkungan yang sangat dingin, anggota party sendiri mendapatkan efek Swift Stride: Movement SPD +10% dan konsumsi Stamina -10%. Efek ini tidak aktif dalam Domain, Domain Trounce, atau Spiral Abyss. Efek Swift Stride tidak dapat ditumpuk.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_08"
       }
     ],

@@ -292,7 +292,9 @@
         "Id": 11361,
         "Name": "連鎖反応",
         "Description": "<color=#FFD780FF>通常攻撃</color>\n最大3段の攻撃を行い、<color=#FFACFFFF>雷元素ダメージ</color>を与える。\n\n<color=#FFD780FF>重撃</color>\n一定のスタミナを消費し、短い詠唱をした後、前方の敵に<color=#FFACFFFF>雷元素範囲ダメージ</color>を与える。\nフィールド上にミティヤ自身が生成した<color=#FFD780FF>{LINK#N11360002}検知コア・オーバーロード{/LINK}</color>が存在し、かつミティヤが1つ以上の<color=#FFD780FF>{LINK#N11360001}変形ビーコン{/LINK}</color>を所持している場合、ミティヤは代わりにスタミナを消費しない特殊重撃<color=#FFD780FF>段階的爆破</color>を繰り出す。<color=#FFD780FF>段階的爆破</color>は前方エリアに<color=#FFACFFFF>雷元素範囲ダメージ</color>を1回与える。長押し中は継続して<color=#FFD780FF>変形ビーコン</color>を消費し、<color=#FFD780FF>変形ビーコン</color>を1つ消費するごとに、前方エリアに星電導反応ダメージと見なされる<color=#FFACFFFF>雷元素範囲ダメージ</color>を1回与える。\n\n<color=#FFD780FF>落下攻撃</color>\n空中から落下し地面に衝撃を与える。経路上の敵を攻撃し、落下時に<color=#FFACFFFF>雷元素範囲ダメージ</color>を与える。",
-        "Icon": "Skill_A_Catalyst_MD"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_Catalyst_MD",
+        "CdTime": 0
       },
       {
         "GroupId": 13632,
@@ -507,7 +509,9 @@
         "Id": 11362,
         "Name": "定律・変数検知",
         "Description": "理論上比較的安全な当量で、理論上比較的安全な実験を適度に行い、<color=#FFACFFFF>雷元素範囲ダメージ</color>を与える。さらに、一回押しと長押しによって異なる方法で<color=#FFD780FF>{LINK#N11360002}検知コア{/LINK}</color>を生成する。\n\n元素スキル<color=#FFD780FF>定律・変数検知</color>を発動してから6秒以内に再度元素スキルを一回押しすると、<color=#FFD780FF>検知コア</color>の状態を切り替えることができる。この方法で状態を切り替えることができるのは、1.5秒ごとに1回のみ。",
-        "Icon": "Skill_S_Mitya_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Mitya_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -690,7 +694,9 @@
       "Id": 11364,
       "Name": "解析・変化ノ理",
       "Description": "元素をインスピレーションのように爆発させよう！<color=#FFACFFFF>雷元素範囲ダメージ</color>を与え、<color=#FFD780FF>{LINK#N11360001}変形ビーコン{/LINK}</color>を3つ生成する。",
-      "Icon": "Skill_E_Mitya_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Mitya_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -711,6 +717,7 @@
         "Id": 1362101,
         "Name": "基準耐圧テスト",
         "Description": "元素スキル<color=#FFD780FF>定律・変数検知</color>によって生成された<color=#FFD780FF>{LINK#N11360002}検知コア{/LINK}</color>が強化される。生成された<color=#FFD780FF>検知コア</color>の状態に応じて、以下の効果が発動する。\n・安定状態の場合、<color=#FFD780FF>{LINK#N11360001}変形ビーコン{/LINK}</color>を1つ獲得するごとに、付近にいるチームのキャラクター全員の元素熟知+30。\n・オーバーロードの場合、付近にいるチームのキャラクターが星電導反応を起こした後に獲得できる<color=#FFD780FF>変形ビーコン</color>の数が増加し、6秒間、1.5秒ごとに<color=#FFD780FF>変形ビーコン</color>を1つ獲得するようになる。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Mitya_05"
       },
       {
@@ -731,6 +738,7 @@
         "Id": 1362201,
         "Name": "臨界爆発性試薬",
         "Description": "<color=#FFD780FF>{LINK#N11360001}変形ビーコン{/LINK}</color>の継続時間が10秒まで延長される。さらに、<color=#FFD780FF>変形ビーコン</color>を生成してから15秒間、ミティヤの会心率+5%。この効果は最大4層まで重ね掛け可能。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Mitya_06"
       },
       {
@@ -751,6 +759,7 @@
         "Id": 1362301,
         "Name": "星光の祝福・極秘プロトコル",
         "Description": "チーム内のキャラクターが超電導反応を起こすと、星電導反応へと変わる。星電導反応を起こした時、<color=#FFD780FF>スターライトプリズム</color>は生成されず、代わりに星電導反応を起こしてから3秒間、周囲に1.5秒ごとにミティヤと共に移動する<color=#FFD780FF>{LINK#N11360001}変形ビーコン{/LINK}</color>を1つ生成し、その付近のさらに広いエリアを<color=#FFD780FF>極星フィールド</color>にする。再び星超電導反応を起こすと、上記効果の継続時間がリセットされる。\nまた、ミティヤの元素熟知1につき、付近にいるチームのキャラクターが起こす星電導反応の基礎ダメージ+0.028%。この方法でアップできる基礎ダメージは最大14%まで。<color=#FFD780FF>極星フィールド</color>内にいる時、ミティヤは<color=#FFD780FF>輝映・星電導</color>状態に入る。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Mitya_07"
       },
       {
@@ -770,6 +779,7 @@
         "Id": 1362501,
         "Name": "エネルギー活性触媒",
         "Description": "周囲に破壊可能な岩が存在する場合、<color=#FFD780FF>{LINK#N11360002}検知コア・安定状態{/LINK}</color>で素早く岩を壊せる。\nまた、ミティヤがチームにいる時、<color=#FFD780FF>真氷創造物・簡易熱源</color>を作る際にクルースニクエネルギーを消費しない。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Mitya_08"
       }
     ],

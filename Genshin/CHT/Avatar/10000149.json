@@ -292,7 +292,9 @@
         "Id": 11491,
         "Name": "長冬破曉",
         "Description": "<color=#FFD780FF>普通攻擊</color>\n進行至多五段的連續弓箭射擊。\n\n<color=#FFD780FF>重擊</color>\n進行傷害更高、更為精準的<color=#FFD780FF>瞄準射擊</color>。\n瞄準時，冰元素會在箭矢上持續積聚。聚滿了冰元素之力的箭矢會造成<color=#99FFFFFF>冰元素傷害</color>。\n\n<color=#FFD780FF>下落攻擊</color>\n從空中射出箭雨，並迅速下墜衝擊地面，攻擊下落路徑上的敵人，在落地時造成範圍傷害。",
-        "Icon": "Skill_A_02"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_02",
+        "CdTime": 0
       },
       {
         "GroupId": 14932,
@@ -757,7 +759,9 @@
         "Id": 11492,
         "Name": "極星聖裁",
         "Description": "揭示「超越」的實質，造成<color=#99FFFFFF>冰元素範圍傷害</color>，依據點按、長按，以不同的方式解放權能，並獲得不同的{LINK#N11490001}<color=#FFD780FF>加護</color>{/LINK}。\n\n<color=#FFD780FF>點按</color>\n賜予<color=#FFD780FF>「慈愛」</color>的加護，並擲出王庭傳承的<color=#FFD780FF>蒼星聖冕</color>。\n<color=#FFD780FF>蒼星聖冕</color>會跟隨目前場上角色，每2秒對附近的敵人造成兩次<color=#99FFFFFF>冰元素範圍傷害</color>。\n{LINK#N11500004}<color=#FFD780FF>輝映·星爍</color>{/LINK}：<color=#FFD780FF>蒼星聖冕</color>每次攻擊時造成的第二次傷害，改為造成視為對應星爍反應傷害的<color=#99FFFFFF>冰元素範圍傷害</color>。\n\n<color=#FFD780FF>長按</color>\n賜予<color=#FFD780FF>「榮耀」</color>的加護，並展現王廷傳承的精湛槍技。\n處於該模式下時，安娜絲塔夏的普通攻擊將轉為以<color=#FFD780FF>聖佑之槍·德戈梅諾</color>進行至多五段的連續攻擊，造成無法被附魔覆蓋的<color=#99FFFFFF>冰元素範圍傷害</color>，無法進行重擊。此外，安娜絲塔夏的抗打斷能力提升，並且可以在水面上移動。\n<color=#FFD780FF>輝映·星爍</color>：以<color=#FFD780FF>聖佑之槍</color>進行普通攻擊時，每段攻擊造成的最後一次傷害，改為造成視為對應星爍反應傷害的<color=#99FFFFFF>冰元素範圍傷害</color>。",
-        "Icon": "Skill_S_Anastasya_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Anastasya_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -1159,7 +1163,9 @@
       "Id": 11495,
       "Name": "致新世界",
       "Description": "依據安娜絲塔夏持有的{LINK#N11490001}<color=#FFD780FF>加護</color>{/LINK}，可以施放對應的元素爆發，並以不同的方式運用{LINK#N11490002}<color=#FFD780FF>封存</color>{/LINK}的權能。\n\n<color=#FFD780FF>致新世界</color>\n持有<color=#FFD780FF>「慈愛」</color>的加護時可以施放。造成<color=#99FFFFFF>冰元素範圍傷害</color>，並暫停蒼星聖冕的持續時間計時。\n期間，隊伍中附近的所有角色造成的星爍反應傷害提升，且蒼星聖冕在攻擊時會額外造成一次視為星超導反應傷害的<color=#99FFFFFF>冰元素範圍傷害</color>。安娜絲塔夏切換至隊伍後臺時，還會將自身<color=#FFD780FF>封存</color>，並在<color=#FFD780FF>封存</color>結束時，可以施放特殊的解封元素戰技{LINK#N11490003}<color=#FFD780FF>蒼星聖敕·凱旋</color>{/LINK}。\n\n<color=#FFD780FF>永夜將明</color>\n持有<color=#FFD780FF>「榮耀」</color>的加護時可以施放。解放<color=#FFD780FF>聖佑之槍</color>的力量，造成視為星超導反應傷害的<color=#99FFFFFF>冰元素範圍傷害</color>，並暫停加護的持續時間計時。\n此外，安娜絲塔夏還會<color=#FFD780FF>封存</color>隊伍中至多三名其他角色，並在<color=#FFD780FF>封存</color>結束時，可以施放特殊的解封元素戰技{LINK#N11490004}<color=#FFD780FF>蒼星聖敕·裁滅</color>{/LINK}。\n\n<color=#FFD780FF>輝映·星爍</color>：上述所有星超導反應傷害改為造成視為對應星爍反應傷害的<color=#99FFFFFF>冰元素範圍傷害</color>。",
-      "Icon": "Skill_E_Anastasya_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Anastasya_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -1182,6 +1188,7 @@
         "Id": 1492101,
         "Name": "煌夜的明威",
         "Description": "安娜絲塔夏施放元素戰技<color=#FFD780FF>極星聖裁</color>後，隊伍中所有角色獲得持續20秒的<color=#FFD780FF>榮勳</color>：暴擊傷害提升12%。\n隊伍中的角色被{LINK#N11490002}<color=#FFD780FF>封存</color>{/LINK}時，直至封存結束的8秒後，其所擁有的<color=#FFD780FF>榮勳</color>將會暫時均分給未被<color=#FFD780FF>封存</color>的角色。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_05"
       },
       {
@@ -1203,6 +1210,7 @@
         "Id": 1492201,
         "Name": "未輓的悼亡",
         "Description": "安娜絲塔夏在隊伍中時，隊伍中所有角色觸發的星爍反應將分別獲得以下效果：\n·<color=#FFD780FF>星超導反應</color>：極星輝域每次給予增益效果時，使其進一步提升，且創造星輝稜晶時，也會使極星輝域立即產生一次增益效果。\n·<color=#FFD780FF>星擴散反應</color>：星輝風旋與流蕩風旋在創造時便會提升至二級，該效果每1秒至多觸發一次。此外，星擴散反應的基礎反應係數提升10%。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_06"
       },
       {
@@ -1224,6 +1232,7 @@
         "Id": 1492301,
         "Name": "星耀祝禮·無染復臨",
         "Description": "處於{LINK#N11330003}<color=#FFD780FF>極星輝域</color>{/LINK}中時/隊伍中的角色在附近觸發星擴散反應後的8秒內，安娜絲塔夏將分別進入<color=#FFD780FF>輝映·星超導</color>/<color=#FFD780FF>輝映·星擴散</color>狀態。\n隊伍中的角色觸發超導/冰元素擴散反應時，將轉為觸發星超導/星擴散反應，且基於安娜絲塔夏的攻擊力，提升隊伍中角色造成的上述反應的基礎傷害：每100點攻擊力都將提升0.7%上述反應的基礎傷害，至多依此方式提升14%傷害。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_07"
       },
       {
@@ -1243,6 +1252,7 @@
         "Id": 1492501,
         "Name": "雪降的恩眷",
         "Description": "在至冬地區（挪德卡萊除外），隊伍中的角色不處於戰鬥狀態下時，將逐漸恢復生命值。該效果在秘境、征討領域、深境螺旋中無效。\n此外，安娜絲塔夏在隊伍中時，「灰眸」的能量不會下降。若其能量低於30%，還會立刻恢復至30%。",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_08"
       }
     ],

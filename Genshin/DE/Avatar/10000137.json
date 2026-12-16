@@ -340,7 +340,9 @@
         "Id": 30601,
         "Name": "Verteidigende Kampfkunst – Schild und Schwert",
         "Description": "<color=#FFD780FF>Standardangriff</color>\nFührt bis zu 3 Schwerthiebe hintereinander aus.\n\n<color=#FFD780FF>Heftiger Schlag</color>\nVerbraucht eine gewisse Menge Ausdauer, springt nach vorn, schlägt auf den Boden auf und fügt Gegnern in der Nähe physischen Schaden zu.\nVerbraucht, wenn Valeriy über mindestens 40 Pkt. <color=#FFD780FF>{LINK#N11370003}Impulsenergie{/LINK}</color> verfügt, stattdessen die gesamte <color=#FFD780FF>Impulsenergie</color> und führt den besonderen heftigen Schlag <color=#FFD780FF>{LINK#N11370001}Mörserschuss – Schuss aus der Nähe{/LINK}</color> aus.\n\n<color=#FFD780FF>Angriff aus dem Fall</color>\nStürzt sich aus der Luft auf den Boden, greift Gegner auf der Bahn an und verursacht beim Aufprall Flächenschaden.{LINK#N11370002}{/LINK}",
-        "Icon": "Skill_A_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_01",
+        "CdTime": 0
       },
       {
         "GroupId": 13732,
@@ -522,7 +524,9 @@
         "Id": 30602,
         "Name": "Offensive Abwehr – Festungsvorstoß",
         "Description": "#Erhebt den Schild, rennt nach vorn, verursacht <color=#FFACFFFF>Elektro-Flächenschaden</color>, erhält 40 Pkt. <color=#FFD780FF>{LINK#N11370003}Impulsenergie{/LINK}</color> und errichtet einen Blitzladungs-Schild.\nDie Schildstärke des Blitzladungs-Schilds wird anhand von Valeriys ANG berechnet und hält bei <color=#FFACFFFF>Elektro-SCH</color> 250{NON_BREAK_SPACE}% ab.",
-        "Icon": "Skill_S_Valeriy_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Valeriy_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -706,7 +710,9 @@
       "Id": 30605,
       "Name": "Fokusfeuer – Blitz- und Schrotangriff",
       "Description": "Fügt Gegnern in der Nähe <color=#FFACFFFF>Elektro-Flächenschaden</color> zu und feuert eine <color=#FFD780FF>schwere Blitz-Schrot-Granate</color> hoch in die Luft. Die <color=#FFD780FF>schwere Blitz-Schrot-Granate</color> teilt sich in eine Vielzahl von Geschossen auf, die auf den Boden stürzen und Gegnern in der Nähe <color=#FFACFFFF>Elektro-Flächenschaden</color> zufügen.",
-      "Icon": "Skill_E_Valeriy_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Valeriy_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -728,6 +734,7 @@
         "Id": 1372101,
         "Name": "Vorstoß mit dem schleichenden Sperrfeuer",
         "Description": "Verleiht Valeriy, wenn die <color=#FFD780FF>schwere Blitz-Schrot-Granate</color> der Spezialfähigkeit <color=#FFD780FF>{LINK#S30605}Fokusfeuer – Blitz- und Schrotangriff{/LINK}</color> herabfällt und ein anderes aktuelles Truppenmitglied in der Nähe währenddessen einen Gegner mit einem <color=#FFACFFFF>Elektro</color>-Angriff trifft, 5 Punkte <color=#FFD780FF>{LINK#N11370003}Impulsenergie{/LINK}</color>. Auf diese Weise können nach jeder Anwendung einer Spezialfähigkeit bis zu 80 Punkte <color=#FFD780FF>Impulsenergie</color> erhalten werden.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Valeriy_05"
       },
       {
@@ -749,6 +756,7 @@
         "Id": 1372201,
         "Name": "Ansturm auf die Verteidigungslücke",
         "Description": "#Verstärkt <color=#FFD780FF>{LINK#N11370002}Angriffsbefehl{/LINK}</color>: Erhöht für jeden Punkt <color=#FFD780FF>{LINK#N11370003}Impulsenergie{/LINK}</color>, der beim Ausführen des besonderen heftigen Schlags <color=#FFD780FF>{LINK#N11370001}Mörserschuss – Schuss aus der Nähe{/LINK}</color> verbraucht wird, den SCH-Bonus von <color=#FFD780FF>Angriffsbefehl</color> weiter. Wenn Valeriy:\n· sich im Zustand <color=#FFD780FF>Leuchten – Stellar-Supraleiter</color> befindet: Erhöht den SCH-Bonus von <color=#FFD780FF>Angriffsbefehl</color> pro verbrauchtem Punkt <color=#FFD780FF>Impulsenergie</color> um 0,9{NON_BREAK_SPACE}% von Valeriys ANG.\n· sich nicht im Zustand <color=#FFD780FF>Leuchten – Stellar-Supraleiter</color> befindet: Erhöht den SCH-Bonus von <color=#FFD780FF>Angriffsbefehl</color> pro verbrauchtem Punkt <color=#FFD780FF>Impulsenergie</color> um 0,3{NON_BREAK_SPACE}% von Valeriys ANG.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Valeriy_06"
       },
       {
@@ -766,6 +774,7 @@
         "Id": 1372301,
         "Name": "Permafrost-Trägheit",
         "Description": "Versetzt Valeriy, wenn er sich in einem {LINK#N11330003}<color=#FFD780FF>Sternglanzfeld</color>{/LINK} befindet, in den Zustand <color=#FFD780FF>Leuchten – Stellar-Supraleiter</color>.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Valeriy_08"
       },
       {
@@ -783,6 +792,7 @@
         "Id": 1372501,
         "Name": "Infos zur Eiswüstenoperation",
         "Description": "#Bringt bei 20-stündigen Erkundungsentsendungen in Snezhnaya (außerhalb von Nod-Krai) 25{NON_BREAK_SPACE}% mehr Belohnungen.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Valeriy_07"
       }
     ],

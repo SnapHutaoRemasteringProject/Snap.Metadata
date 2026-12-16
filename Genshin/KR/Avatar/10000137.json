@@ -340,7 +340,9 @@
         "Id": 30601,
         "Name": "근위 전술·검과 방패",
         "Description": "<color=#FFD780FF>일반 공격</color>\n검으로 최대 3번 공격한다.\n\n<color=#FFD780FF>강공격</color>\n일정 스태미나를 소모해 전방으로 도약하고 지면을 내리쳐 주변의 적에게 물리 피해를 준다.\n발레리가 최소 40pt 이상의 <color=#FFD780FF>{LINK#N11370003}대포 에너지{/LINK}</color> 보유 시, 모든 <color=#FFD780FF>대포 에너지</color>를 소모해 특수 강공격 <color=#FFD780FF>{LINK#N11370001}대포·근접 포격{/LINK}</color>을 발동한다.\n\n<color=#FFD780FF>낙하 공격</color>\n공중에서 땅을 내려찍어 경로상의 적을 공격하고 착지 시 범위 피해를 준다{LINK#N11370002}{/LINK}",
-        "Icon": "Skill_A_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_01",
+        "CdTime": 0
       },
       {
         "GroupId": 13732,
@@ -522,7 +524,9 @@
         "Id": 30602,
         "Name": "공세 방어·방패 돌격",
         "Description": "방패를 들고 전방을 향해 대시해 <color=#FFACFFFF>번개 원소 범위 피해</color>를 주고, <color=#FFD780FF>{LINK#N11370003}대포 에너지{/LINK}</color>를 40pt 획득하며 번개 방패 보호막을 펼친다.\n번개 방패 보호막의 피해 흡수량은 발레리의 공격력에 기반하며, <color=#FFACFFFF>번개 원소 피해</color>에 대해 250%의 흡수 효과가 있다",
-        "Icon": "Skill_S_Valeriy_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Valeriy_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -706,7 +710,9 @@
       "Id": 30605,
       "Name": "화력 집중·번개 포격",
       "Description": "주변의 적에게 <color=#FFACFFFF>번개 원소 범위 피해</color>를 주고, 상공으로 <color=#FFD780FF>번개 확산탄</color>을 발사한다. <color=#FFD780FF>번개 확산탄</color>은 수많은 탄막으로 분산되어 지면으로 떨어지며, 주변의 적에게 <color=#FFACFFFF>번개 원소 범위 피해</color>를 준다",
-      "Icon": "Skill_E_Valeriy_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Valeriy_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -728,6 +734,7 @@
         "Id": 1372101,
         "Name": "이동 탄막 사격",
         "Description": "원소폭발 <color=#FFD780FF>{LINK#S30605}화력 집중·번개 포격{/LINK}</color>의 <color=#FFD780FF>번개 확산탄</color>이 낙하하는 동안, 파티 내 주변에 있는 현재 필드 위 다른 캐릭터가 원소 타입이 <color=#FFACFFFF>번개 원소</color>인 공격으로 적 명중 시 발레리가 <color=#FFD780FF>{LINK#N11370003}대포 에너지{/LINK}</color>를 5pt 획득한다. 원소폭발을 발동할 때마다 해당 방식을 통해 <color=#FFD780FF>대포 에너지</color>를 최대 80pt 획득할 수 있다",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Valeriy_05"
       },
       {
@@ -749,6 +756,7 @@
         "Id": 1372201,
         "Name": "방어선 돌파",
         "Description": "<color=#FFD780FF>{LINK#N11370002}공격 지령{/LINK}</color>이 강화된다: 특수 강공격 <color=#FFD780FF>{LINK#N11370001}대포·근접 포격{/LINK}</color> 발동 시 소모한 <color=#FFD780FF>{LINK#N11370003}대포 에너지{/LINK}</color> 1pt마다 <color=#FFD780FF>공격 지령</color>의 피해 보너스 효과가 추가로 증가한다. 발레리가:\n·<color=#FFD780FF>섬광·별 초전도</color> 상태인 경우: 소모한 <color=#FFD780FF>대포 에너지</color> 1pt마다 <color=#FFD780FF>공격 지령</color>의 피해 보너스 효과가 증가하며, 증가량은 발레리 공격력의 0.9%에 해당한다.\n·<color=#FFD780FF>섬광·별 초전도</color> 상태가 아닌 경우: 소모한 <color=#FFD780FF>대포 에너지</color> 1pt마다 <color=#FFD780FF>공격 지령</color>의 피해 보너스 효과가 증가하며, 증가량은 발레리 공격력의 0.3%에 해당한다",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Valeriy_06"
       },
       {
@@ -766,6 +774,7 @@
         "Id": 1372301,
         "Name": "극지 적응력",
         "Description": "{LINK#N11330003}<color=#FFD780FF>극지의 별영역</color>{/LINK} 내에 있을 때, 발레리가 <color=#FFD780FF>섬광·별 초전도</color> 상태에 진입한다",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Valeriy_08"
       },
       {
@@ -783,6 +792,7 @@
         "Id": 1372501,
         "Name": "설원 작전 정보",
         "Description": "스네즈나야(노드크라이 제외)에서 20시간의 탐사 파견 임무 수행 시 획득하는 보상이 25% 증가한다",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Valeriy_07"
       }
     ],

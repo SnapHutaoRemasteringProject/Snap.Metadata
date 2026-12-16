@@ -292,7 +292,9 @@
         "Id": 11491,
         "Name": "L'aube au-delà de l'hiver éternel",
         "Description": "<color=#FFD780FF>Attaque normale</color>\nEnchaîne jusqu'à 5 tirs consécutifs.\n\n<color=#FFD780FF>Attaque chargée</color>\nEffectue un <color=#FFD780FF>tir visé</color> plus précis infligeant davantage de DGT.\nLors de la visée, la flèche se charge de glace, infligeant de considérables <color=#99FFFFFF>DGT Cryo</color> quand elle est complètement chargée.\n\n<color=#FFD780FF>Attaque plongeante</color>\nTire une pluie de flèches depuis les airs et plonge au sol, attaquant les ennemis en chemin et infligeant des DGT de zone à l'impact.",
-        "Icon": "Skill_A_02"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_02",
+        "CdTime": 0
       },
       {
         "GroupId": 14932,
@@ -757,7 +759,9 @@
         "Id": 11492,
         "Name": "Le jugement divin de l'étoile polaire",
         "Description": "Anastasya révèle la véritable nature de la transcendance, infligeant des <color=#99FFFFFF>DGT Cryo de zone</color>, libérant sa puissance de différentes manières selon la méthode de déclenchement et obtenant différentes {LINK#N11490001}<color=#FFD780FF>bénédictions</color>{/LINK}.\n\n<color=#FFD780FF>Appui simple</color>\nAccorde la bénédiction de l'<color=#FFD780FF>amour</color> et projette la <color=#FFD780FF>couronne de l'étoile pâle</color>, un héritage de la cour impériale.\nLa <color=#FFD780FF>couronne de l'étoile pâle</color> suit le personnage déployé et inflige deux fois des <color=#99FFFFFF>DGT Cryo de zone</color> aux ennemis proches toutes les 2 s.\n{LINK#N11500004}<color=#FFD780FF>Radiance astrale</color>{/LINK} : les DGT infligés lors du 2e coup de la <color=#FFD780FF>couronne de l'étoile pâle</color> sont convertis en <color=#99FFFFFF>DGT Cryo de zone</color> considérés comme des DGT de réaction astrale correspondante.\n\n<color=#FFD780FF>Appui long</color>\nAccorde la bénédiction de l'<color=#FFD780FF>honneur</color> et déploie une maîtrise exceptionnelle des armes héritée de la cour impériale.\nDans cet état, les attaques normales d'Anastasya sont converties en un enchaînement de 5 coups avec la <color=#FFD780FF>lance bénie « Dolgomernoye »</color>, infligeant des <color=#99FFFFFF>DGT Cryo de zone</color> ne pouvant pas être enchantés, elle ne peut pas utiliser d'attaques chargées, sa RÉS à l'interruption augmente et elle peut se déplacer sur l'eau.\n<color=#FFD780FF>Radiance astrale</color> : les derniers DGT infligés par chaque coup d'une attaque normale avec la <color=#FFD780FF>lance bénie</color> sont convertis en <color=#99FFFFFF>DGT Cryo de zone</color> considérés comme des DGT de réaction astrale correspondante.",
-        "Icon": "Skill_S_Anastasya_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Anastasya_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -1159,7 +1163,9 @@
       "Id": 11495,
       "Name": "Au nouveau monde",
       "Description": "La {LINK#N11490001}<color=#FFD780FF>bénédiction</color>{/LINK} actuelle d'Anastasya détermine quel déchaînement élémentaire elle peut utiliser et comment elle manie le pouvoir du {LINK#N11490002}<color=#FFD780FF>scellement</color>{/LINK}.\n\n<color=#FFD780FF>Au nouveau monde</color>\nDisponible lorsque Anastasya bénéficie de la bénédiction de l'<color=#FFD780FF>amour</color>, cette attaque inflige des <color=#99FFFFFF>DGT Cryo de zone</color> et met en pause la durée de la couronne de l'étoile pâle.\nPendant ce temps, les DGT de réaction astrale infligés par tous les personnages de l'équipe à proximité augmentent et l'attaque de la couronne de l'étoile pâle inflige une instance supplémentaire de <color=#99FFFFFF>DGT Cryo de zone</color> considérés comme des DGT de réaction d'Astroconduction. De plus, Anastasya se <color=#FFD780FF>scelle</color> lorsqu'elle n'est plus déployée pendant ce temps et, à la fin du <color=#FFD780FF>scellement</color>, peut utiliser sa compétence élémentaire de descellement spéciale {LINK#N11490003}<color=#FFD780FF>Édit de l'étoile pâle : Triomphe</color>{/LINK}.\n\n<color=#FFD780FF>Nuit éternelle cédant devant l'aube</color>\nDisponible lorsque Anastasya bénéficie de la bénédiction de l'<color=#FFD780FF>honneur</color>, cette attaque libère la puissance de la <color=#FFD780FF>lance bénie</color> pour infliger des <color=#99FFFFFF>DGT Cryo de zone</color> considérés comme des DGT de réaction d'Astroconduction et met en pause la durée de la bénédiction.\nDe plus, Anastasya <color=#FFD780FF>scelle</color> un maximum de 3 autres personnages dans l'équipe et, à la fin du <color=#FFD780FF>scellement</color>, peut utiliser sa compétence élémentaire de descellement spéciale {LINK#N11490004}<color=#FFD780FF>Édit de l'étoile pâle : Annihilation</color>{/LINK}.\n\n<color=#FFD780FF>Radiance astrale</color> : tous ces DGT de réaction d'Astroconduction sont convertis en <color=#99FFFFFF>DGT Cryo de zone</color> considérés comme des DGT de réaction astrale correspondante.",
-      "Icon": "Skill_E_Anastasya_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Anastasya_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -1182,6 +1188,7 @@
         "Id": 1492101,
         "Name": "Règne radieux de la nuit",
         "Description": "Lorsque Anastasya a utilisé sa compétence élémentaire <color=#FFD780FF>Le jugement divin de l'étoile polaire</color>, tous les personnages de l'équipe obtiennent une <color=#FFD780FF>distinction</color> pendant 20 s : augmente les DGT CRIT de 12 %.\nSi un personnage de l'équipe est {LINK#N11490002}<color=#FFD780FF>scellé</color>{/LINK}, sa <color=#FFD780FF>distinction</color> est temporairement répartie équitablement entre les personnages de l'équipe qui ne sont pas <color=#FFD780FF>scellés</color> et ce, jusqu'à 8 s après la fin de son scellement.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_05"
       },
       {
@@ -1203,6 +1210,7 @@
         "Id": 1492201,
         "Name": "Lamentation pour les disparus",
         "Description": "Lorsque Anastasya fait partie de l'équipe, les réactions astrales de tous les personnages de l'équipe obtiennent les effets suivants : \n· <color=#FFD780FF>Réactions d'Astroconduction</color> : les effets bonus accordés par les étendues polaris sont davantage renforcés, et créer un prisme de lumière stellaire permet à l'étendue polaris d'accorder immédiatement un effet bonus.\n· <color=#FFD780FF>Réactions d'Astrodispersion</color> : les vortex stellaires et les vortex errants sont directement de Niv.2 lors de leur création, cet effet pouvant être déclenché une fois toutes les secondes, et le coefficient de DGT de base des réactions d'Astrodispersion augmente de 10 %.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_06"
       },
       {
@@ -1224,6 +1232,7 @@
         "Id": 1492301,
         "Name": "Jubilé stellaire : Retour immaculé",
         "Description": "#Anastasya passe en <color=#FFD780FF>radiance «{NON_BREAK_SPACE}Astroconduction »</color> lorsqu'elle est dans une {LINK#N11330003}<color=#FFD780FF>étendue polaris</color>{/LINK}, et en <color=#FFD780FF>radiance «{NON_BREAK_SPACE}Astrodispersion »</color> pendant 8 s lorsqu'un personnage de l'équipe a déclenché une réaction d'Astrodispersion à proximité.\nLorsqu'un personnage de l'équipe déclenche une réaction de Supraconduction ou de Dispersion Cryo, elle est convertie en réaction d'Astroconduction ou d'Astrodispersion, dont les DGT de base augmentent selon l'ATQ d'Anastasya : chaque tranche de 100{NON_BREAK_SPACE}pts d'ATQ augmente les DGT de base de ces réactions de 0,7 %, les DGT pouvant être augmentés d'un maximum de 14 % de cette manière.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_07"
       },
       {
@@ -1243,6 +1252,7 @@
         "Id": 1492501,
         "Name": "Faveur de la neige tombante",
         "Description": "Les personnages de l'équipe qui sont hors combat dans une zone de Snezhnaya, hormis Nod-Krai, récupère graduellement des PV. Cet effet ne s'applique pas dans les donjons, dans les Donjons de la conquête et dans les Profondeurs spiralées.\nDe plus, lorsque Anastasya fait partie de l'équipe, Œil de Graie ne perd pas d'énergie et son énergie est immédiatement restaurée à 30 % si elle est inférieure à ce seuil.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_08"
       }
     ],

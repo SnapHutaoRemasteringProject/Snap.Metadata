@@ -292,7 +292,9 @@
         "Id": 11491,
         "Name": "겨울을 꿰뚫는 여명",
         "Description": "<color=#FFD780FF>일반 공격</color>\n활로 최대 5번 공격한다.\n\n<color=#FFD780FF>강공격</color>\n피해가 더 크고 정확한 <color=#FFD780FF>조준 사격</color>을 한다.\n조준 시 얼음 원소가 화살촉에 계속해서 모인다. 얼음 원소의 힘이 가득 찬 화살로 <color=#99FFFFFF>얼음 원소 피해</color>를 준다.\n\n<color=#FFD780FF>낙하 공격</color>\n공중에서 화살비를 쏜 후 빠른 속도로 땅에 착지한다. 경로상의 적을 공격하고, 착지 시 범위 피해를 준다",
-        "Icon": "Skill_A_02"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_02",
+        "CdTime": 0
       },
       {
         "GroupId": 14932,
@@ -757,7 +759,9 @@
         "Id": 11492,
         "Name": "별의 심판",
         "Description": "「초월」의 본질을 밝혀 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주고, 짧은 터치 또는 홀드에 따라 각기 다른 방식으로 권능을 해방하며, {LINK#N11490001}<color=#FFD780FF>가호</color>{/LINK}를 획득한다.\n\n<color=#FFD780FF>짧은 터치</color>\n<color=#FFD780FF>「자애」</color>의 가호를 내리고 궁정에서 전승되는 <color=#FFD780FF>창백한 별의 왕관</color>을 던진다.\n<color=#FFD780FF>창백한 별의 왕관</color>은 현재 필드 위 캐릭터를 따라다니며, 2초마다 주변의 적에게 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 2회 준다.\n{LINK#N11500004}<color=#FFD780FF>섬광·별빛</color>{/LINK}: <color=#FFD780FF>창백한 별의 왕관</color>이 공격할 때마다 주는 2번째 피해가 상응하는 별빛 반응 피해로 간주되는 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주는 것으로 변경된다.\n\n<color=#FFD780FF>홀드</color>\n<color=#FFD780FF>「영광」</color>의 가호를 내리고 궁정에서 전승되는 정교한 창술을 선보인다.\n해당 모드에서 아나스타샤의 일반 공격은 <color=#FFD780FF>성창·돌고메르노예</color>로 최대 5번 공격하는 것으로 전환되며, 다른 원소 부여 효과로 대체되지 않는 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주고 강공격을 사용할 수 없게 된다. 또한, 아나스타샤의 경직 저항력이 증가하고, 수면 위에서도 이동할 수 있게 된다.\n<color=#FFD780FF>섬광·별빛</color>: <color=#FFD780FF>성창</color>으로 일반 공격 시, 각 단계 공격이 주는 마지막 피해가 상응하는 별빛 반응 피해로 간주되는 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주는 것으로 변경된다",
-        "Icon": "Skill_S_Anastasya_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Anastasya_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -1159,7 +1163,9 @@
       "Id": 11495,
       "Name": "신세계",
       "Description": "아나스타샤는 보유하고 있는 {LINK#N11490001}<color=#FFD780FF>가호</color>{/LINK}에 따라 상응하는 원소폭발을 발동할 수 있으며, 각기 다른 방식으로 {LINK#N11490002}<color=#FFD780FF>봉인</color>{/LINK}의 권능을 활용할 수 있다.\n\n<color=#FFD780FF>신세계</color>\n<color=#FFD780FF>「자애」</color>의 가호를 보유하고 있을 시 발동할 수 있다. <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주고, 창백한 별의 왕관의 지속 시간을 잠시 정지시킨다.\n지속 시간 동안 주변에 있는 파티 내 모든 캐릭터의 별빛 반응 피해가 증가하고, 창백한 별의 왕관이 공격 시 별 초전도 반응 피해로 간주되는 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 추가로 1회 준다. 아나스타샤가 대기 상태로 교체되면 자신을 <color=#FFD780FF>봉인</color>하며, <color=#FFD780FF>봉인</color>이 끝나면 특수한 봉인 해제 원소전투 스킬인 {LINK#N11490003}<color=#FFD780FF>창백한 별의 칙령·개선</color>{/LINK}을 발동할 수 있다.\n\n<color=#FFD780FF>여명의 빛</color>\n<color=#FFD780FF>「영광」</color>의 가호를 보유하고 있을 시 발동할 수 있다. <color=#FFD780FF>성창</color>의 힘을 해방해 별 초전도 반응 피해로 간주되는 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주고, 가호의 지속 시간을 잠시 정지시킨다.\n또한, 아나스타샤는 파티 내 다른 캐릭터를 최대 3명까지 <color=#FFD780FF>봉인</color>하며, <color=#FFD780FF>봉인</color>이 끝나면 특수한 봉인 해제 원소전투 스킬인 {LINK#N11490004}<color=#FFD780FF>창백한 별의 칙령·섬멸</color>{/LINK}을 발동할 수 있다.\n\n<color=#FFD780FF>섬광·별빛</color>: 상술한 모든 별 초전도 반응 피해가 상응하는 별빛 반응 피해로 간주되는 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주는 것으로 변경된다",
-      "Icon": "Skill_E_Anastasya_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Anastasya_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -1182,6 +1188,7 @@
         "Id": 1492101,
         "Name": "영광의 밤",
         "Description": "아나스타샤가 원소전투 스킬 <color=#FFD780FF>별의 심판</color>을 발동한 후, 파티 내 모든 캐릭터가 20초 동안 지속되는 <color=#FFD780FF>명예</color>를 획득한다: 치명타 피해가 12% 증가한다.\n파티 내 캐릭터가 {LINK#N11490002}<color=#FFD780FF>봉인</color>{/LINK}되었을 경우, 봉인이 끝난 후 8초 동안 해당 캐릭터가 보유한 <color=#FFD780FF>명예</color>는 <color=#FFD780FF>봉인</color>되지 않은 캐릭터에게 일시적으로 균등하게 분배된다",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_05"
       },
       {
@@ -1203,6 +1210,7 @@
         "Id": 1492201,
         "Name": "닿지 못한 애도",
         "Description": "아나스타샤가 파티에 있을 때, 파티 내 모든 캐릭터가 발동하는 별빛 반응은 각각 다음 효과를 획득한다:\n·<color=#FFD780FF>별 초전도 반응</color>: 극지의 별영역이 버프 효과를 부여할 때마다 해당 효과가 추가로 강화되며, 별빛 결정 생성 시에도 극지의 별영역이 즉시 버프 효과를 1회 발동한다.\n·<color=#FFD780FF>별 확산 반응</color>: 별빛 돌풍과 표류 돌풍이 생성될 시 2레벨로 상승하며, 해당 효과는 1초마다 최대 1회 발동한다. 또한, 별 확산 반응의 기본 반응 계수가 10% 증가한다",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_06"
       },
       {
@@ -1224,6 +1232,7 @@
         "Id": 1492301,
         "Name": "별빛 축복·순수한 재림",
         "Description": "{LINK#N11330003}<color=#FFD780FF>극지의 별영역</color>{/LINK} 내에 있을 때/파티 내 캐릭터가 주변에 별 확산 반응 발동 후 8초 동안, 아나스타샤는 각각 <color=#FFD780FF>섬광·별 초전도</color>/<color=#FFD780FF>섬광·별 확산</color> 상태에 진입한다.\n파티 내 캐릭터가 초전도/얼음 원소 확산 반응 발동 시, 별 초전도/별 확산 반응 발동으로 전환되며, 아나스타샤의 공격력에 기반하여 파티 내 캐릭터가 주는 상술한 반응의 기본 피해가 증가한다: 공격력 100pt당 상술한 반응의 기본 피해가 0.7% 증가하며, 해당 방식으로 최대 14% 증가한다",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_07"
       },
       {
@@ -1243,6 +1252,7 @@
         "Id": 1492501,
         "Name": "눈의 은총",
         "Description": "스네즈나야 지역(노드크라이 제외)에서는 파티 내 캐릭터가 비전투 상태일 때 점차 HP를 회복한다. 해당 효과는 비경, 영역 토벌, 나선 비경에서는 적용되지 않는다.\n또한, 파티에 아나스타샤가 있을 때 「잿빛 눈동자」의 에너지가 감소하지 않으며, 에너지가 30% 미만일 경우 즉시 30%까지 회복한다",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_08"
       }
     ],

@@ -308,7 +308,9 @@
         "Id": 11471,
         "Name": "Gesetz der Makellosigkeit",
         "Description": "<color=#FFD780FF>Standardangriff</color>\nFührt bis zu 4 Schwünge mit dem Schwert hintereinander aus.\n\n<color=#FFD780FF>Heftiger Schlag</color>\nVerbraucht fortlaufend Ausdauer und führt mehrere Hiebe aus.\nSchwingt das Schwert am Ende mit besonders großer Wucht.\n\n<color=#FFD780FF>Angriff aus dem Fall</color>\nSchlägt beim Fallen aus der Luft auf den Boden, greift alle Gegner in der Bahn an und verursacht beim Aufkommen Flächenschaden.",
-        "Icon": "Skill_A_04"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_04",
+        "CdTime": 0
       },
       {
         "GroupId": 14732,
@@ -618,7 +620,9 @@
         "Id": 11472,
         "Name": "Reinigungsanker",
         "Description": "#Schwingt ihre Kette samt Schiffsanker, fügt Gegnern in der Umgebung <color=#FFACFFFF>Elektro-Flächenschaden</color> zu und beschwört den für eine Magd unverzichtbaren <color=#FFD780FF>Donneranker</color> herbei.\nDer <color=#FFD780FF>Donneranker</color> folgt dem eigenen Truppenmitglied und unterstützt dieses, abhängig davon, ob Danica aktiv auf dem Feld ist, im Kampf auf unterschiedliche Weise. Wenn Danica: \n· <color=#FFD780FF>nicht auf dem Feld</color> ist: Führt, wenn ein aktuelles Truppenmitglied Gegner mit einem Angriff des Elementartyps <color=#FFACFFFF>Elektro</color> oder <color=#99FFFFFF>Kryo</color> trifft, mit dem <color=#FFD780FF>Donneranker</color> einen abgestimmten Angriff aus und verursacht <color=#FFACFFFF>Elektro-Flächenschaden</color>, 1,5{NON_BREAK_SPACE}s Abklingzeit.\n· <color=#FFD780FF>auf dem Feld</color> ist: Wenn Danica Standardangriffe ausführt, schwingt sie den <color=#FFD780FF>Donneranker</color> und verursacht <color=#FFACFFFF>Elektro-Schaden</color>, der nicht von anderen Elementen überdeckt werden kann. Hierbei kann sie weder heftige Schläge noch Angriffe aus dem Fall ausführen.\n\nSammelt zudem, während der <color=#FFD780FF>Donneranker</color> existiert, und wenn <color=#FFACFFFF>Elektro</color>- oder <color=#99FFFFFF>Kryo</color>-Angriffe anderer aktueller Truppenmitglieder Gegner treffen oder wenn Danicas Standardangriffe mit dem <color=#FFD780FF>Donneranker</color> Gegner treffen, die besondere {LINK#N11470001}<color=#FFD780FF>Entschlossenheit zur Reinigung</color>{/LINK} für Danica an.\nWenn die <color=#FFD780FF>Entschlossenheit zur Reinigung</color> die Obergrenze erreicht, kann Danica abhängig davon, ob sie aktiv auf dem Feld ist, die gesamte <color=#FFD780FF>Entschlossenheit zur Reinigung</color> verbrauchen, um die entsprechende besondere Elementarfähigkeit anzuwenden. Wenn Danica:\n· <color=#FFD780FF>nicht auf dem Feld</color> ist: Wendet, wenn Danica eingewechselt wird, die besondere Elementarfähigkeit {LINK#N11470002}<color=#FFD780FF>Wille zur Bewahrung</color>{/LINK} an, generiert einen Leibgardeschild und tritt in den Zustand {LINK#N11470004}<color=#FFD780FF>Magd – Leibgarde</color>{/LINK} ein.\n· <color=#FFD780FF>auf dem Feld</color> ist: Danica kann die besondere Elementarfähigkeit {LINK#N11470003}<color=#FFD780FF>Wille zur Beseitigung</color>{/LINK} anwenden und in den Zustand {LINK#N11470004}<color=#FFD780FF>Magd – Reinigerin</color>{/LINK} eintreten.\n\nSetzt, wenn während der Wirkungsdauer des <color=#FFD780FF>Donnerankers</color> erneut die Elementarfähigkeit angewendet wird, die Dauer des bestehenden <color=#FFD780FF>Donnerankers</color> nicht zurück.",
-        "Icon": "Skill_S_Danica_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Danica_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -896,7 +900,9 @@
       "Id": 11475,
       "Name": "Zeremonie der Weltläuterung",
       "Description": "#Beherrscht das Schlachtfeld mit der Etikette einer engen Vertrauten der Zarin und führt fünf aufeinanderfolgende Angriffe aus, die jeweils <color=#FFACFFFF>Elektro-Flächenschaden</color> verursachen.\n\n<color=#FFD780FF>Leuchten – Stellar-Supraleiter</color>:\n· Der erste und der fünfte Angriff verursachen zusätzlich <color=#FFACFFFF>Elektro-Flächenschaden</color>, der als Schaden der Reaktion Stellar-Supraleiter gilt.\n·Verleiht Danica, wenn sie sich innerhalb von 20{NON_BREAK_SPACE}s nach dem Anwenden der Spezialfähigkeit im {LINK#N11470004}<color=#FFD780FF>Dienerzustand</color>{/LINK} befindet, je nach Zustand entsprechende Verstärkungseffekte:\nZustand <color=#FFD780FF>Magd – Leibgarde</color>: Erhöht basierend auf Danicas ANG den ANG aller Truppenmitglieder.\nZustand <color=#FFD780FF>Magd – Reinigerin</color>: Füllt Danicas {LINK#N11470001}<color=#FFD780FF>Entschlossenheit zur Reinigung</color>{/LINK} bis zur Obergrenze auf und erhöht den durch die besondere Elementarfähigkeit {LINK#N11470003}<color=#FFD780FF>Wille zur Beseitigung</color>{/LINK} verursachten Schaden.\nEntfernt beim Verlassen des <color=#FFD780FF>Dienerzustands</color> die entsprechenden Verstärkungseffekte.",
-      "Icon": "Skill_E_Danica_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Danica_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -919,6 +925,7 @@
         "Id": 1472101,
         "Name": "Gesang der urzeitlichen Wellen",
         "Description": "#Der <color=#FFD780FF>Donneranker</color> verringert zudem den <color=#FFACFFFF>Elektro-WDS</color> von Gegnern in der Nähe um 15{NON_BREAK_SPACE}%.\n<color=#FFD780FF>Leuchten – Stellar-Supraleiter</color>: Verringert den <color=#FFACFFFF>Elektro-WDS</color> von Gegnern in der Nähe des <color=#FFD780FF>Donnerankers</color> zusätzlich um 15{NON_BREAK_SPACE}% und verringert ihren <color=#99FFFFFF>Kryo-WDS</color> um 30{NON_BREAK_SPACE}%.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_05"
       },
       {
@@ -939,6 +946,7 @@
         "Id": 1472201,
         "Name": "Zeit für die große Reinigung",
         "Description": "#Erhöht nach dem Anwenden von {LINK#N11470003}<color=#FFD780FF>Wille zur Beseitigung</color>{/LINK} Danicas Angriffs-GSW um 20{NON_BREAK_SPACE}% und gewährt außerdem zusätzlich 25{NON_BREAK_SPACE}Punkte {LINK#N11470001}<color=#FFD780FF>Entschlossenheit zur Reinigung</color>{/LINK}, wenn sie beim Ausführen des Standardangriffs durchs Schwingen des <color=#FFD780FF>Donnerankers</color> Gegner trifft. Die oben genannten Effekte sind bis zu 3-fach stapelbar.\nErhöht nach dem Anwenden von {LINK#N11470002}<color=#FFD780FF>Wille zur Bewahrung</color>{/LINK} Danicas ANG um 20{NON_BREAK_SPACE}%.\nJeder der oben genannten Effekte hält bis zum Ende des entsprechenden {LINK#N11470004}<color=#FFD780FF>Dienerzustands</color>{/LINK} an.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_06"
       },
       {
@@ -959,6 +967,7 @@
         "Id": 1472301,
         "Name": "Sternensegnung – Nichts übersehen",
         "Description": "#Wandelt, wenn ein Truppenmitglied die Reaktion Supraleiter auslöst, diese stattdessen in die Reaktion Stellar-Supraleiter um und erhöht den Basis-Schaden der Reaktion Stellar-Supraleiter von Truppenmitgliedern basierend auf Danicas ANG: Erhöht den Basis-SCH der Reaktion Stellar-Supraleiter pro 100 Punkte ANG um 0,7{NON_BREAK_SPACE}%. Auf diese Weise kann der Schaden um bis zu 14{NON_BREAK_SPACE}% erhöht werden.\nVersetzt Danica zudem, wenn sie sich im {LINK#N11330003}<color=#FFD780FF>Sternglanzfeld</color>{/LINK} befindet, in den Zustand <color=#FFD780FF>Leuchten – Stellar-Supraleiter</color>.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_07"
       },
       {
@@ -979,6 +988,7 @@
         "Id": 1472501,
         "Name": "Anmut inmitten von Frost und Schnee",
         "Description": "#Verleiht den eigenen Figuren in der Truppe in Umgebungen mit bitterer Kälte den Effekt „Schneller Schritt“: Erhöht die Bewegungsgeschwindigkeit um 10{NON_BREAK_SPACE}% und verringert gleichzeitig den Ausdauerverbrauch um 10{NON_BREAK_SPACE}%. Dieser Effekt gilt nicht in Sphären, Gebietssäuberungen oder im Gewundenen Abgrund und ist nicht stapelbar.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_08"
       }
     ],

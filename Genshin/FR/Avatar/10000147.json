@@ -308,7 +308,9 @@
         "Id": 11471,
         "Name": "Canon de la propreté",
         "Description": "<color=#FFD780FF>Attaque normale</color>\nEnchaîne jusqu'à 4 coups d'épée.\n\n<color=#FFD780FF>Attaque chargée</color>\nConsomme de l'endurance de façon continue pour exécuter une succession d'entailles aussi rapides que tranchantes.\nL'attaque chargée se termine sur un coup puissant.\n\n<color=#FFD780FF>Attaque plongeante</color>\nPlonge depuis les airs pour frapper le sol, infligeant des DGT aux ennemis en chemin et des DGT de zone à l'impact.",
-        "Icon": "Skill_A_04"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_04",
+        "CdTime": 0
       },
       {
         "GroupId": 14732,
@@ -618,7 +620,9 @@
         "Id": 11472,
         "Name": "Ancre de nettoyage",
         "Description": "#Utilise une chaîne et une ancre pour infliger des <color=#FFACFFFF>DGT Électro de zone</color> aux ennemis proches et invoquer une <color=#FFD780FF>ancre de tempête</color>, un outil indispensable à toute domestique.\nL'<color=#FFD780FF>ancre de tempête</color> suit votre personnage dans l'équipe et l'assiste au combat de différentes manières selon que Danica soit présente ou non sur le terrain :\n· Si Danica <color=#FFD780FF>n'est pas sur le terrain</color> : l'<color=#FFD780FF>ancre de tempête</color> effectue une attaque coordonnée infligeant des <color=#FFACFFFF>DGT Électro de zone</color> lorsqu'une attaque <color=#FFACFFFF>Électro</color> ou <color=#99FFFFFF>Cryo</color> de votre personnage déployé touche un ennemi, cet effet pouvant être déclenché une fois toutes les 1,5 s.\n· Si Danica <color=#FFD780FF>est sur le terrain</color> : elle utilise l'<color=#FFD780FF>ancre de tempête</color> pendant ses attaques normales pour infliger des <color=#FFACFFFF>DGT Électro</color> ne pouvant pas être enchantés, mais elle ne peut plus effectuer d'attaques chargées ou plongeantes.\n\nDe plus, pendant la durée d'une <color=#FFD780FF>ancre de tempête</color>, Danica peut accumuler de la {LINK#N11470001}<color=#FFD780FF>volonté de purification</color>{/LINK}, une ressource spéciale, lorsqu'une attaque <color=#FFACFFFF>Électro</color> ou <color=#99FFFFFF>Cryo</color> d'un autre personnage de l'équipe sur le terrain touche un ennemi ou qu'elle-même touche un ennemi en utilisant son <color=#FFD780FF>ancre de tempête</color> lors d'une attaque normale.\nUne fois sa <color=#FFD780FF>volonté de purification</color> au maximum, Danica peut la <color=#FFD780FF></color>consommer pour déclencher une compétence élémentaire spéciale selon qu'elle soit ou non sur le terrain :\n· Si Danica <color=#FFD780FF>n'est pas sur le terrain</color> : basculer pour Danica déclenche la compétence élémentaire spéciale {LINK#N11470002}<color=#FFD780FF>Volonté de protection</color>{/LINK}, créant une protection royale et lui permettant de devenir une {LINK#N11470004}<color=#FFD780FF>domestique «{NON_BREAK_SPACE}Garde royale »</color>{/LINK}.\n· Si Danica <color=#FFD780FF>est sur le terrain</color> : elle peut utiliser sa compétence élémentaire spéciale {LINK#N11470003}<color=#FFD780FF>Volonté d'épuration</color>{/LINK} et devenir une {LINK#N11470004}<color=#FFD780FF>domestique « Nettoyeuse »</color>{/LINK}.\n\nUtiliser à nouveau la compétence élémentaire pendant la durée d'une <color=#FFD780FF>ancre de tempête</color> ne réinitialise pas la durée de l'<color=#FFD780FF>ancre de tempête</color>.",
-        "Icon": "Skill_S_Danica_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Danica_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -896,7 +900,9 @@
       "Id": 11475,
       "Name": "Cérémonie de purification",
       "Description": "#Prend le contrôle du champ de bataille comme il sied à la fidèle servante de la Tsarine pour enchaîner 5 coups, infligeant chacun des <color=#FFACFFFF>DGT Électro de zone</color>.\n\n<color=#FFD780FF>Radiance « Astroconduction »</color> :\n· Les 1er et 5e coups infligent des <color=#FFACFFFF>DGT Électro de zone</color> supplémentaires considérés comme des DGT de réaction d'Astroconduction.\n· Divers bonus sont accordés selon la {LINK#N11470004}<color=#FFD780FF>forme de servante</color>{/LINK} de Danica pendant 20{NON_BREAK_SPACE}s après avoir utilisé un déchaînement élémentaire :\n<color=#FFD780FF>Domestique « Garde royale »</color> : l'ATQ de tous les personnages de l'équipe augmente selon l'ATQ de Danica.\n<color=#FFD780FF>Domestique « Nettoyeuse »</color> : la {LINK#N11470001}<color=#FFD780FF>volonté de purification</color>{/LINK} de Danica se remplit au maximum et sa compétence élémentaire spéciale {LINK#N11470003}<color=#FFD780FF>Volonté d'épuration</color>{/LINK} inflige davantage de DGT.\nCes bonus sont annulés lorsque Danica sort de sa <color=#FFD780FF>forme de servante</color>.",
-      "Icon": "Skill_E_Danica_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Danica_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -919,6 +925,7 @@
         "Id": 1472101,
         "Name": "Hymne des vagues anciennes",
         "Description": "#L'<color=#FFD780FF>ancre de tempête</color> diminue également la <color=#FFACFFFF>RÉS Électro</color> des ennemis proches de 15 %.\n<color=#FFD780FF>Radiance « Astroconduction »</color> : la <color=#FFACFFFF>RÉS Électro</color> des ennemis à proximité de l'<color=#FFD780FF>ancre de tempête</color> diminue de 15{NON_BREAK_SPACE}% supplémentaires et leur <color=#99FFFFFF>RÉS Cryo</color> de 30 %.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_05"
       },
       {
@@ -939,6 +946,7 @@
         "Id": 1472201,
         "Name": "L'heure est au grand nettoyage",
         "Description": "Après avoir utilisé {LINK#N11470003}<color=#FFD780FF>Volonté d'épuration</color>{/LINK}, la VIT d'attaque de Danica augmente de 20 % et toucher un ennemi avec une attaque normale utilisant l'<color=#FFD780FF>ancre de tempête</color> accorde 25 pts de {LINK#N11470001}<color=#FFD780FF>volonté de purification</color>{/LINK} supplémentaires, ces effets pouvant être cumulés 3 fois maximum.\nAprès avoir utilisé {LINK#N11470002}<color=#FFD780FF>Volonté de protection</color>{/LINK}, l'ATQ de Danica augmente de 20 %.\nLes effets susmentionnés durent jusqu'à la fin de la {LINK#N11470004}<color=#FFD780FF>forme de servante</color>{/LINK} concernée.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_06"
       },
       {
@@ -959,6 +967,7 @@
         "Id": 1472301,
         "Name": "Jubilé stellaire : Aucune négligence",
         "Description": "#Lorsqu'un personnage de l'équipe déclenche une réaction de Supraconduction, elle est convertie en réaction d'Astroconduction, dont les DGT de base augmentent selon l'ATQ de Danica : chaque tranche de 100 pts d'ATQ augmente les DGT de base de réaction d'Astroconduction de 0,7 %, les DGT pouvant être augmentés d'un maximum de 14 % de cette manière.\n\nDe plus, Danica passe en <color=#FFD780FF>radiance «{NON_BREAK_SPACE}Astroconduction »</color> lorsqu'elle se trouve dans une {LINK#N11330003}<color=#FFD780FF>étendue polaris</color>{/LINK}.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_07"
       },
       {
@@ -979,6 +988,7 @@
         "Id": 1472501,
         "Name": "Insensible au gel et à la neige",
         "Description": "Dans les zones de Grand froid, vos personnages dans l'équipe obtiennent l'effet Foulée célère : augmente la VIT de déplacement de 10 % et diminue la consommation d'endurance de 10 %.\nCet effet ne s'applique pas dans les donjons, dans les Donjons de la conquête et dans les Profondeurs spiralées, et ne peut pas être cumulé.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_08"
       }
     ],

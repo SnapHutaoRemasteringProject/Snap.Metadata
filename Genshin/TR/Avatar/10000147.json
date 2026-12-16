@@ -308,7 +308,9 @@
         "Id": 11471,
         "Name": "Temizliğin Altın Kuralı",
         "Description": "<color=#FFD780FF>Normal Saldırı</color>\nArka arkaya en fazla 4 saldırı yapar.\n\n<color=#FFD780FF>Yüklü Saldırı</color>\nZamanla Dayanıklılık harcayarak arka arkaya saldırılar yapar.\nSaldırıları daha güçlü bir darbeyle bitirir.\n\n<color=#FFD780FF>Havadan Saldırı</color>\nHavadayken dalışa geçerek yere vurur ve yoluna çıkan düşmanlara Alan Hasarı verir.",
-        "Icon": "Skill_A_04"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_04",
+        "CdTime": 0
       },
       {
         "GroupId": 14732,
@@ -618,7 +620,9 @@
         "Id": 11472,
         "Name": "Temizlik Çapası",
         "Description": "Zincirini ve çapasını savurarak yakındaki düşmanlara <color=#FFACFFFF>Elektrik Alan Hasarı</color> verir ve tüm hizmetçilerin vazgeçilmezi olan bir <color=#FFD780FF>Fırtına Çapası</color> çağırır.\n<color=#FFD780FF>Fırtına Çapası</color>, aktif karakterini takip eder ve Danica'nın savaş alanında olup olmamasına göre savaşa farklı şekillerde destek verir. Danica:\n·<color=#FFD780FF>Savaş alanında değilse</color>: Aktif karakterinin <color=#FFACFFFF>Elektrik</color> veya <color=#99FFFFFF>Buz</color> saldırıları bir düşmana isabet ettiğinde <color=#FFD780FF>Fırtına Çapası</color>, <color=#FFACFFFF>Elektrik Alan Hasarı</color> veren bir ortak saldırı gerçekleştirir. Bu etki 1,5 saniyede bir tetiklenebilir.\n·<color=#FFD780FF>Savaş alanındaysa</color>: <color=#FFD780FF>Fırtına Çapası</color> ile Normal Saldırı yaparak başka element tesirleriyle değiştirilemeyen <color=#FFACFFFF>Elektrik Hasarı</color> verir. Yüklü Saldırı veya Havadan Saldırı yapamaz.\n\nAyrıca <color=#FFD780FF>Fırtına Çapası</color> alandayken Danica, {LINK#N11470001}<color=#FFD780FF>Temizlik İradesi</color>{/LINK} adlı özel bir kaynak biriktirebilir. Grubundaki başka bir aktif karakter, düşmana <color=#FFACFFFF>Elektrik</color> veya <color=#99FFFFFF>Buz</color> saldırısı isabet ettirdiğinde ya da Danica <color=#FFD780FF>Fırtına Çapası</color> ile yaptığı Normal Saldırıları düşmana isabet ettirdiğinde bu kaynağı kazanır.\n<color=#FFD780FF>Temizlik İradesi</color> maksimum düzeye ulaştığında Danica, savaş alanında olup olmamasına göre tüm <color=#FFD780FF>Temizlik İradesini</color> tüketerek bir özel Element Becerisi kullanabilir. Danica:\n·<color=#FFD780FF>Savaş alanında değilse</color>: Danica'ya geçiş yaptığında {LINK#N11470002}<color=#FFD780FF>Koruma İradesi</color>{/LINK} adlı özel Element Becerisini kullanır, bir Kraliyet Kalkanı oluşturur ve {LINK#N11470004}<color=#FFD780FF>Hizmetçi: Kraliyet Muhafızı</color>{/LINK} formuna girer.\n·<color=#FFD780FF>Savaş alanındaysa</color>: {LINK#N11470003}<color=#FFD780FF>Arındırma İradesi</color>{/LINK} adlı özel Element Becerisini kullanarak {LINK#N11470004}<color=#FFD780FF>Hizmetçi: Temizlikçi</color>{/LINK} formuna girer.\n\n<color=#FFD780FF>Fırtına Çapası</color> alandayken Danica'nın Element Becerisini tekrar kullanmak, mevcut <color=#FFD780FF>Fırtına Çapasının</color> süresini yenilemez.",
-        "Icon": "Skill_S_Danica_01"
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Danica_01",
+        "CdTime": 0
       }
     ],
     "EnergySkill": {
@@ -896,7 +900,9 @@
       "Id": 11475,
       "Name": "Dünyayı Arındırma Ayini",
       "Description": "Çariçe'nin sadık hizmetkarına yaraşır bir şekilde, savaş alanının komutasını devralarak arka arkaya 5 saldırı yapar, bu saldırıların her biri <color=#FFACFFFF>Elektrik Alan Hasarı</color> verir.\n\n<color=#FFD780FF>Işıltı: Yıldız İletimi</color>:\n·Birinci ve beşinci saldırılar, Yıldız İletimi tepkimesi Hasarı sayılan ek <color=#FFACFFFF>Elektrik Alan Hasarı</color> verir.\n·Danica, Element Patlamasını kullandıktan sonraki 20 saniye boyunca {LINK#N11470004}<color=#FFD780FF>Hizmetkar Formundayken</color>{/LINK}, bulunduğu forma bağlı olarak ek güçlendirmeler kazanır. Danica:\n<color=#FFD780FF>Hizmetçi: Kraliyet Muhafızı</color> formundaysa tüm grup üyelerinin Saldırısını Danica'nın Saldırısına bağlı olarak artırır.\n<color=#FFD780FF>Hizmetçi: Temizlikçi</color> formundaysa: Danica'nın {LINK#N11470001}<color=#FFD780FF>Temizlik İradesi</color>{/LINK} tamamen dolar ve {LINK#N11470003}<color=#FFD780FF>Arındırma İradesi</color>{/LINK} özel Element Becerisinin verdiği Hasar artar.\nDanica, <color=#FFD780FF>Hizmetkar Formundan</color> çıktığında bu güçlendirmeler sona erer.",
-      "Icon": "Skill_E_Danica_01"
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Danica_01",
+      "CdTime": 0
     },
     "Inherents": [
       {
@@ -919,6 +925,7 @@
         "Id": 1472101,
         "Name": "Kadim Dalgaların Şarkısı",
         "Description": "<color=#FFD780FF>Fırtına Çapası</color>, aynı zamanda yakındaki düşmanların <color=#FFACFFFF>Elektrik Direncini</color> %15 azaltır.\n<color=#FFD780FF>Işıltı: Yıldız İletimi</color>: <color=#FFD780FF>Fırtına Çapasının</color> yakınındaki düşmanların <color=#FFACFFFF>Elektrik Direnci</color> fazladan %15, <color=#99FFFFFF>Buz Direnci</color> ise %30 azalır.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_05"
       },
       {
@@ -939,6 +946,7 @@
         "Id": 1472201,
         "Name": "Temizlik Zamanı",
         "Description": "Danica, {LINK#N11470003}<color=#FFD780FF>Arındırma İradesi</color>{/LINK} Becerisini kullandıktan sonra %20 Saldırı Hızı kazanır ve <color=#FFD780FF>Fırtına Çapası</color> ile yaptığı Normal Saldırılar, bir düşmana isabet ettiğinde Danica'ya fazladan 25 {LINK#N11470001}<color=#FFD780FF>Temizlik İradesi</color>{/LINK} kazandırır. Yukarıdaki etkiler 3 kademeye kadar birikebilir.\nDanica, {LINK#N11470002}<color=#FFD780FF>Koruma İradesi</color>{/LINK} Becerisini kullandıktan sonra %20 Saldırı kazanır.\nBu etkilerin her biri, ilgili {LINK#N11470004}<color=#FFD780FF>Hizmetkar Formu</color>{/LINK} sona erene kadar devam eder.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_06"
       },
       {
@@ -959,6 +967,7 @@
         "Id": 1472301,
         "Name": "Yıldız Takdisi: Gözden Kaçan Kalmadı",
         "Description": "Grup üyeleri Süper İletim tetiklediğinde bu tepkime Yıldız İletimi olarak değişir ve grup üyelerinin Temel Yıldız İletimi Hasarı, Danica'nın Saldırısına bağlı olarak artar: Danica'nın sahip olduğu her 100 Saldırı, Temel Yıldız İletimi Hasarını %0,7 artırır. Bu şekilde en fazla %14 artış elde edilebilir.\nAyrıca Danica, bir {LINK#N11330003}<color=#FFD780FF>Kutup Yıldızı Alanı</color>{/LINK} içindeyken <color=#FFD780FF>Işıltı: Yıldız İletimi</color> durumuna girer.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_07"
       },
       {
@@ -979,6 +988,7 @@
         "Id": 1472501,
         "Name": "Kar ve Ayaza Kayıtsız",
         "Description": "Kendi grup üyelerin Dondurucu Soğuk bölgelerinde Hızlı Adım etkisini kazanır: Hareket Hızı %10 artar ve Dayanıklılık Tüketimi %10 azalır. Zindanlarda, Ezici Zindanlarda veya Hiçlik Sarmalında etkili değildir. Hızlı Adım etkileri birikmez.",
+        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Danica_08"
       }
     ],
