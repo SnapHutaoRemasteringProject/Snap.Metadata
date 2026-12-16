@@ -1588,5 +1588,138 @@
     "FavoriteNpcs": [
       10000125
     ]
+  },
+  {
+    "Id": 112,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Perde Açılmadan Önce",
+    "Description": "Korolevskiy Topluluğunun konforlu kulisinden ilham alan bu mekan; yumuşak kanepeler, zarif boy aynaları ve sıcak bir şömineyle döşenmiş olup sanatçılara sahneye çıkmadan önce hazırlanmaları için kusursuz bir ortam sunar.\nTopluluğun sanatçıları için gösteri öncesi hazırlık, sahnede dans etmek kadar önemlidir. Bu sıcak ve davetkar alanda, sahne ışıklarının altına adım atacakları anı beklerken tüm huzursuzlukları uçup gider.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Juyuan",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000140,
+      10000150
+    ]
+  },
+  {
+    "Id": 113,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Ayrıntılara Sinen Misafirperverlik",
+    "Description": "Podvorye Restoranından ilham alan bu yemek alanı, her ayrıntısında nazik misafirperverliğin zarif şıklığını yansıtır.\nLoş mum ışığı ve hoş kokulu sıcak çay, dışarının soğuğunu uzak tutar. Dışarıdaki rüzgar ve kar ne kadar sert olursa olsun, bu geniş salona adım atmak herkesi neşeli bir sohbete çekmeye yeter.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Huali",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000143,
+      10000150
+    ]
+  },
+  {
+    "Id": 114,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Sessiz Bir Düşünce Anı",
+    "Description": "Zapolyarny Sarayı'nın iç tasarımından ilham alan bu çalışma alanı, odaklanmaya yardımcı düzenli bir atmosfer sunan ağırbaşlı ve asil bir dekorasyona sahiptir.\nMasanın üzerinde yığılı duran belgelerin ve sıcak lamba ışığının eşliğinde buraya oturup sessizliğin ortasında düşüncelerini toparlayabilir ve isabetli kararlar alabilirsin.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Huanggong",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000149,
+      10000147
+    ]
+  },
+  {
+    "Id": 115,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Şömine Başında Sıcak Yuva",
+    "Description": "Snezhnaya evlerinden ilham alan, kırsal kesimlere özgü, samimi bir iç mekan. Gösterişli süslemelerden yoksun olsa da her bir ayrıntı, günlük yaşamın pratik bilgeliğini yansıtır.\nSıcak şömine dondurucu kış soğuğunu uzaklaştırır ve masanın etrafında aileyle yapılan sıradan bir sohbet, uzun bir iş gününün yorgunluğunu dindirmeye yeter.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Pusu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000148,
+      10000137
+    ]
+  },
+  {
+    "Id": 116,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Donmuş Şehrin Bir Köşesi",
+    "Description": "Snezhnograd sokaklarından bir dış mekan manzarası. Sağlam, yüksek binalar ve özenle dizilmiş sokak lambaları bir araya gelerek derli toplu ve düzenli bir kasaba tablosu oluşturur.\nSıcak altın sarısı ışıklar süzülen karı delip geçerek telaşla evlerinin yolunu tutan yayalara rehberlik eder. O nadir görülen sakin ve güneşli öğleden sonralarda ise insan burada bir nebze huzur ve rahatlık bulabilir.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Zdbao",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000143,
+      10000149,
+      10000147
+    ]
+  },
+  {
+    "Id": 117,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Karla Kaplı Gölet",
+    "Description": "Snezhnaya ormanlarının doğal bir cazibeyle dolup taşan tenha bir köşesi. Karla kaplı ağaçlar ve göletin kristal berraklığındaki suları bir araya gelerek el değmemiş küçük bir sığınak oluşturuyor.\nYumuşacık kar taneleri dallardan nazikçe düşerken, göletin üzerinde hafif dalgacıklar dans ediyor. Bu düş sahnesi adeta doğanın hazırladığı bir mizansen gibi...",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Field_Nature",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000140
+    ]
+  },
+  {
+    "Id": 118,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Anılardan Demlenen Yıllanmış Bir Lezzet",
+    "Description": "Teplo Vahası'ndaki içki imalathanesinden örnek alınarak tasarlanmış, kaliteli içeceklerin üretimine adanmış bir yerin sade ve özgün düzenini koruyan açık bir alan.\nBaşında yaşlı bir çiftin durduğu bu yer, yalnızca berrak ve yumuşak içimli içeceklere değil; aynı zamanda birinin geçmişine ait, taze pınar suyu kadar tatlı ve değerli anılara da ev sahipliği yapıyor.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Niangjiu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000136
+    ]
+  },
+  {
+    "Id": 119,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Demir Disiplin Kalesi",
+    "Description": "Birliklerin konuşlanma ve konaklama ihtiyaçlarını eksiksiz karşılayan, düzenli ve tam donanımlı tesislere sahip askeri tarzda bir kamp.\nKampın içindeki her şey kusursuz bir düzen içinde tutulur. Vahşi doğanın zorlu koşullarında bile katı askeri disiplin, tüm birliğin her daim hazır ve savaşma ruhuyla dolu kalmasını sağlar.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Gongchang",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000136,
+      10000137
+    ]
+  },
+  {
+    "Id": 120,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Fenerlerin Işıltısındaki Yuva",
+    "Description": "Sretomorozsk'un günlük yaşamını yeniden canlandıran bir dış mekan alanı. Yerel geleneklere uygun olarak etrafa serpiştirilmiş tezgahlar ve sağlam evler, bölge sakinlerinin günlük işleri ve yaşamları için ihtiyaç duydukları her şeyi sağlar.\nİçeri adım atan kişiyi anında tanıdık bir günlük yaşam hissi karşılar ve kar ile rüzgarın soğuğu sessizce dağılıp gider. Uzun zamandır vahşi doğada dolaşan biri için yalnızca bu kadar tanıdık bir ortam gerçek anlamda yuva sıcaklığını hissettirebilir.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Ninglu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000148
+    ]
   }
 ]

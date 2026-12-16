@@ -1588,5 +1588,138 @@
     "FavoriteNpcs": [
       10000125
     ]
+  },
+  {
+    "Id": 112,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "A Estadia Antes do Espetáculo",
+    "Description": "Um espaço confortável, inspirado nos bastidores da Companhia Korolevskiy, equipado com sofás macios, um espelho de corpo inteiro refinado e uma lareira acolhedora, oferecendo aos artistas o ambiente ideal para aguardar a entrada em cena.\nPara os atores da companhia, a preparação antes de subir ao palco é tão importante quanto dançar sobre ele. Em um ambiente quente e agradável, toda a inquietação se dissipa, restando apenas aguardar o momento de entrar sob os holofotes.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Juyuan",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000140,
+      10000150
+    ]
+  },
+  {
+    "Id": 113,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Recepção de Etiqueta Impecável",
+    "Description": "Um salão de banquetes inspirado no Restaurante Podvorye, em que cada detalhe revela uma hospitalidade digna e elegante.\nA luz suave das velas e o chá quente e aromático barram todo o frio do lado de fora; não importa quão rigorosa seja a geada lá fora, basta entrar neste amplo salão para se juntar de imediato a uma conversa animada.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Huali",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000143,
+      10000150
+    ]
+  },
+  {
+    "Id": 114,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Contemplação Suspensa",
+    "Description": "Um espaço de trabalho inspirado na decoração interna do Palácio Zapolyarny. O mobiliário austero e sóbrio cria uma atmosfera de concentração e ordem.\nCom os processos empilhados sobre a mesa e a luz cálida ao lado, quem escreve, sentado ali, consegue organizar os pensamentos dispersos e tomar decisões em um ambiente sereno.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Huanggong",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000149,
+      10000147
+    ]
+  },
+  {
+    "Id": 115,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Lar Aquecido pela Lareira",
+    "Description": "Uma decoração interior de residência típica de Snezhnaya, simples e acolhedora; sem ornamentos luxuosos, mas repleta da sabedoria prática de uma vida sólida e durável.\nO calor da lareira afasta o rigor do inverno e a família reunida ao redor da mesa conversando basta para aliviar o cansaço de um dia inteiro de trabalho.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Pusu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000148,
+      10000137
+    ]
+  },
+  {
+    "Id": 116,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Um Canto da Cidade Gélida",
+    "Description": "Um cenário externo das ruas de Snezhnograd, em que edifícios altos e sólidos, e lampiões alinhados compõem juntos uma paisagem urbana limpa e ordenada.\nA luz amarela e quente atravessa a nevasca, guiando o caminho de casa aos transeuntes apressados; se por acaso descansar aqui numa tarde clara e sem vento, também poderá sentir a rara serenidade e o conforto deste lugar.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Zdbao",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000143,
+      10000149,
+      10000147
+    ]
+  },
+  {
+    "Id": 117,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Lagoa Coberta de Neve",
+    "Description": "Um canto da floresta de Snezhnaya, cheio de encanto natural, em que árvores cobertas de prata e águas cristalinas se encontram, formando um pequeno mundo puro.\nPunhados de neve fofa caem dos galhos, a água da lagoa ondula suavemente, e o local parece ter se tornado um palco natural...",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Field_Nature",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000140
+    ]
+  },
+  {
+    "Id": 118,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Bebida Feita de Velhas Lembranças",
+    "Description": "Um amplo espaço inspirado na destilaria do Oásis de Teplo, cujo layout geral preserva o aspecto puro da produção de bons vinhos.\nSob os cuidados de um casal de idosos, aqui não só correm bebidas claras e encorpadas, como também se guardam silenciosamente os preciosos momentos doces de alguém, como uma fonte cristalina.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Niangjiu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000136
+    ]
+  },
+  {
+    "Id": 119,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Acampamento Impenetrável",
+    "Description": "Um local de acampamento de estilo fortemente prático, com instalações organizadas e completas, atendendo plenamente às necessidades de guarnição e movimentação militar.\nA ordem reina entre as tendas; mesmo em uma natureza selvagem de condições difíceis, a disciplina militar rigorosa garante que toda a tropa mantenha sempre o ânimo elevado.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Gongchang",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000136,
+      10000137
+    ]
+  },
+  {
+    "Id": 120,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Lar Aconchegante sob as Luzes",
+    "Description": "Uma área externa que recria o modo de vida de Sretomorozsk, com pequenas lojas e casas sólidas distribuídas ao acaso, segundo os costumes locais, suficientes para atender ao trabalho diário e à moradia dos residentes.\nAo entrar, o familiar aroma da vida cotidiana vem ao encontro, e o frio trazido pela nevasca se dissipa silenciosamente. Para alguém que há muito percorre a natureza selvagem, só em um ambiente tão acolhedor é possível sentir verdadeiramente o calor de um lar.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Ninglu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000148
+    ]
   }
 ]

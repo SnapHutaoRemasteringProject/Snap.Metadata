@@ -1588,5 +1588,138 @@
     "FavoriteNpcs": [
       10000125
     ]
+  },
+  {
+    "Id": 112,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "開幕前のひととき",
+    "Description": "コロレフスキー劇団の楽屋を参考に設計された快適な空間。柔らかいソファや精巧な全身鏡、そして暖かな暖炉が備え、出演者たちに理想的な待機環境を提供している。\n劇団の役者にとって、舞台に上がる前の準備は、舞台の上で踊ることと同じくらい重要だ。暖かく心地よい空間で、あらゆる焦燥感は消え去り、ただスポットライトの下へと踏み出すその瞬間を待つのみとなる。",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Juyuan",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000140,
+      10000150
+    ]
+  },
+  {
+    "Id": 113,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "礼節を尽くしたもてなし",
+    "Description": "セラーガーデン・レストランを参考に設計された宴席。随所に上品で優雅なおもてなしの設えが感じられる。\n柔らかな蝋燭の灯りと芳ばしく温かいお茶が、屋外の寒気をすべて遮断してくれる。外がどれほど凍てつく寒さであろうと、この広々としたホールに足を踏み入れれば、すぐに賑やかな歓談の輪に加われるだろう。",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Huali",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000143,
+      10000150
+    ]
+  },
+  {
+    "Id": 114,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "静かなる思索",
+    "Description": "スネージナヤパレスの内装を参考にして設計された執務スペース。厳かで落ち着いた調度品が、集中しやすく秩序立った雰囲気を作り出している。\n机に積まれた書類と温かな灯りのそばに腰を落ち着けると、静かな環境の中で入り乱れた思考を整理し、決断を下すことができるだろう。",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Huanggong",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000149,
+      10000147
+    ]
+  },
+  {
+    "Id": 115,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "炉火が照らす安らぎ",
+    "Description": "素朴で温かみのある、スネージナヤの民家の室内。豪華な装飾はないものの、堅実で耐久性に優れた暮らしの知恵が随所に感じられる。\n暖かな炉火が厳しい冬の寒さを吹き飛ばし、家族でテーブルを囲んで談笑すれば、それだけで一日の労働の疲れが癒やされていく。",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Pusu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000148,
+      10000137
+    ]
+  },
+  {
+    "Id": 116,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "霜降る市街の片隅",
+    "Description": "スネージナヤ・グラードの街角を再現した屋外景観。高く堅牢な建物と整然と並ぶ街灯が、秩序ある美しい街並みを描き出している。\n温かみのある黄色い灯りは吹き荒れる吹雪を貫き、足早に行き交う人々の帰り道を照らし出す。風のない晴れた午後にここで休憩をとれば、得難いゆったりとした心地よさを味わえるだろう。",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Zdbao",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000143,
+      10000149,
+      10000147
+    ]
+  },
+  {
+    "Id": 117,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "雪に覆われた池",
+    "Description": "自然の趣に満ちたスネージナヤの森の一角。白銀に包まれた樹木と澄み切った池の水が集まり、清らかな小さな天地を成している。\nふわふわの雪の塊が枝先からさらさらと舞い落ち、池の水が穏やかに波を立てる様子は、まるで天然の舞台のようだ…",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Field_Nature",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000140
+    ]
+  },
+  {
+    "Id": 118,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "記憶が醸し出す一杯",
+    "Description": "テプロオアシスの酒造所をモデルに作られた広々とした空間。全体の設計には、美酒を醸造する純粋な趣がそのまま残されている。\nとある老夫婦が営むこの場所には、澄み切った芳醇な飲み物が流れているだけでなく、誰かの湧き水のように甘美でかけがえのない時間が、ひそかに封じ込められている。",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Niangjiu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000136
+    ]
+  },
+  {
+    "Id": 119,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "鉄の号令が響く拠点",
+    "Description": "実戦を強く意識した駐屯地。各種施設が整然と配置され、軍の駐屯と部隊配置の需要を十分に満たしている。\n拠点内は秩序が保たれており、たとえ過酷な荒野に身を置いていようとも、厳格な軍規によって部隊全体の士気が常に高く維持されている。",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Gongchang",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000136,
+      10000137
+    ]
+  },
+  {
+    "Id": 120,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "灯火が照らす帰る処",
+    "Description": "スレトモロスクの暮らしぶりを再現した屋外エリア。現地の習慣に沿って小さな露店や頑丈な家屋が点在しており、住民たちの日々の労働や生活に十分に応える。\n一歩足を踏み入れれば、馴染みある生活の息吹が感じられ、風雪がもたらす寒さも静かに消え去っていく。長らく野外を駆け回ってきた者にとって、このような親しみやすい環境に身を置いてこそ、家の温もりを実感できるのだろう。",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Ninglu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000148
+    ]
   }
 ]

@@ -1588,5 +1588,138 @@
     "FavoriteNpcs": [
       10000125
     ]
+  },
+  {
+    "Id": 112,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Remanso antes del espectáculo",
+    "Description": "Un acogedor espacio inspirado en el camerino de la Compañía Korolevski. Cuenta con sofás mullidos, un elegante espejo de cuerpo entero y una cálida chimenea, lo que lo convierte en el lugar ideal para que los artistas esperen su turno antes de salir a escena.\nPara los actores de la compañía, la preparación previa a la función es tan importante como el baile sobre el escenario. En este ambiente cálido y agradable, toda inquietud se desvanece, y solo queda esperar el momento de entrar bajo los reflectores.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Juyuan",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000140,
+      10000150
+    ]
+  },
+  {
+    "Id": 113,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Hospitalidad impecable",
+    "Description": "Un salón de banquetes inspirado en el Restaurante Podvorye, donde cada detalle refleja una hospitalidad digna y elegante.\nLa suave luz de las velas y el aromático té caliente mantienen a raya el frío del exterior. Por muy crudas que sean las heladas afuera, basta con entrar en este amplio salón para sumarse de inmediato a las animadas conversaciones.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Huali",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000143,
+      10000150
+    ]
+  },
+  {
+    "Id": 114,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Reflexión inmóvil",
+    "Description": "Un espacio de trabajo inspirado en la decoración interior del Palacio Zapoliarni, cuyo mobiliario sobrio y austero crea un ambiente de concentración y orden impecable.\nLos expedientes acumulados sobre el escritorio conviven con la cálida luz de la lámpara. Quien se siente aquí a escribir podrá, en este entorno sereno, poner en orden sus muchos pensamientos y tomar decisiones.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Huanggong",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000149,
+      10000147
+    ]
+  },
+  {
+    "Id": 115,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Morada al calor de la chimenea",
+    "Description": "Un interior sencillo y acogedor de una vivienda de Snezhnaya. Aunque carece de lujos, cada rincón refleja la sabiduría práctica de una vida sólida y duradera.\nEl cálido fuego del hogar ahuyenta el frío del crudo invierno, y basta con que la familia se reúna alrededor de la mesa a charlar para aliviar el cansancio de toda una jornada de trabajo.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Pusu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000148,
+      10000137
+    ]
+  },
+  {
+    "Id": 116,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Un rincón de la ciudad helada",
+    "Description": "Un paisaje urbano de las calles de Snezhnogrado, donde los altos y sólidos edificios y las ordenadas hileras de faroles dibujan la imagen de una ciudad limpia y bien organizada.\nLa cálida luz amarilla de los faroles se abre paso entre la ventisca y guía de vuelta a casa a los transeúntes apresurados. Y si algún día se tiene la suerte de descansar aquí en una tarde despejada y sin viento, se podrá disfrutar de una calma y un bienestar poco comunes en esta tierra.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Zdbao",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000143,
+      10000149,
+      10000147
+    ]
+  },
+  {
+    "Id": 117,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Estanque nevado",
+    "Description": "Un rincón de los bosques de Snezhnaya, lleno de encanto natural, donde los árboles cubiertos de nieve y las aguas cristalinas del estanque se reúnen para formar un pequeño mundo de pura serenidad.\nLa nieve se desprende de las ramas en bolitas esponjosas y cae al estanque, donde las aguas se mecen en delicadas ondas. Parece que este lugar se ha convertido en un escenario creado por la propia naturaleza...",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Field_Nature",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000140
+    ]
+  },
+  {
+    "Id": 118,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "El dulce néctar de los recuerdos",
+    "Description": "Un amplio recinto inspirado en la destilería del Oasis de Teplo, cuya distribución conserva la esencia pura del arte de elaborar buenas bebidas.\nBajo el cuidado de una pareja de ancianos, aquí no solo fluyen bebidas cristalinas y de sabor intenso, sino que también se guardan en secreto los valiosos momentos de alguien, dulces como el agua de un manantial.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Niangjiu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000136
+    ]
+  },
+  {
+    "Id": 119,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Campamento de disciplina férrea",
+    "Description": "Un campamento de estilo marcadamente práctico y pensado para el combate, con instalaciones ordenadas y completas que cubren a la perfección las necesidades de guarnición y despliegue del ejército.\nEn el campamento reina un orden impecable. Incluso en las duras condiciones de la naturaleza salvaje, la estricta disciplina militar garantiza que todo el equipo mantenga siempre la moral en alto.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Gongchang",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000136,
+      10000137
+    ]
+  },
+  {
+    "Id": 120,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Hogar velado por la calidez",
+    "Description": "Una zona al aire libre que recrea el estilo de vida de Sretomorozsk. Siguiendo las costumbres del lugar, sus puestos de venta y sólidas viviendas se distribuyen sin orden aparente, pero con todo lo necesario para que sus habitantes trabajen y hagan su vida cotidiana.\nNada más entrar, te envuelve un ambiente cotidiano y familiar, y el frío punzante que trae la ventisca se desvanece poco a poco. Para alguien que lleva tanto tiempo recorriendo tierras salvajes, solo en un entorno tan acogedor como este puede sentirse de verdad la calidez de un hogar.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Ninglu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000148
+    ]
   }
 ]

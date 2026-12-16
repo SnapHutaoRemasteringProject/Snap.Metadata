@@ -1588,5 +1588,138 @@
     "FavoriteNpcs": [
       10000125
     ]
+  },
+  {
+    "Id": 112,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Instant avant le lever de rideau",
+    "Description": "Inspiré par les coulisses confortables de la Troupe Korolevskiy, cet espace est aménagé avec des canapés moelleux, d'élégants miroirs sur pied et une cheminée chaleureuse, offrant aux artistes un lieu idéal pour se préparer avant de monter sur scène.\nPour les membres de la troupe, la préparation avant un spectacle est tout aussi importante que la prestation sur scène. Dans ce cadre chaleureux et accueillant, toute agitation s'apaise tandis qu'ils attendent le moment de se retrouver sous les projecteurs.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Juyuan",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000140,
+      10000150
+    ]
+  },
+  {
+    "Id": 113,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Hospitalité dans les moindres détails",
+    "Description": "Inspiré par le Restaurant Podvorye, cet espace de restauration dégage, dans les moindres détails, l'élégance raffinée d'une hospitalité chaleureuse.\nLa douce lueur des bougies et le thé chaud aux effluves parfumés tiennent à distance le froid extérieur. Peu importe la violence du vent ou la rigueur de la neige au-dehors, il suffit de franchir le seuil de cette vaste salle pour se laisser entraîner dans une conversation enjouée.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Huali",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000143,
+      10000150
+    ]
+  },
+  {
+    "Id": 114,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Moment de contemplation silencieuse",
+    "Description": "Inspiré par la décoration intérieure du Palais zapolyarny, cet espace de travail arbore un style sobre et distingué, propice à la concentration et à l'ordre.\nEntre les piles de documents et la lueur chaleureuse d'une lampe, on peut s'installer, rassembler ses pensées dans le calme et prendre des décisions éclairées.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Huanggong",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000149,
+      10000147
+    ]
+  },
+  {
+    "Id": 115,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Foyer douillet au coin du feu",
+    "Description": "Un intérieur rustique et accueillant, inspiré des demeures de Snezhnaya. Bien qu'exempt de décorations extravagantes, chaque détail témoigne de la sagesse pratique du quotidien.\nLe foyer chaleureux dissipe le froid glacial de l'hiver, et une simple discussion en famille autour de la table suffit à apaiser la fatigue d'une longue journée de labeur.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Pusu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000148,
+      10000137
+    ]
+  },
+  {
+    "Id": 116,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Coin de la cité givrée",
+    "Description": "Une scène urbaine en extérieur, au cœur de Snezhnograd. Des bâtiments robustes et imposants, accompagnés de réverbères disposés avec soin, confèrent à la ville une atmosphère ordonnée et bien tenue.\nDes lueurs dorées et chaleureuses percent le tourbillon de neige, guidant les passants pressés sur le chemin du retour. Et, lors des rares après-midi calmes et ensoleillés, on peut y trouver un instant de paix et de réconfort.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Zdbao",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000143,
+      10000149,
+      10000147
+    ]
+  },
+  {
+    "Id": 117,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Étang couvert de neige",
+    "Description": "Un recoin isolé des forêts de Snezhnaya, débordant de charme naturel. Des arbres chargés de neige et les eaux cristallines d'un étang se conjuguent pour former un petit havre de paix immaculé.\nDes flocons légers se détachent doucement des branches, tandis que de légères ondulations animent la surface de l'étang. On dirait que ce lieu est devenu une scène naturelle...",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Field_Nature",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000140
+    ]
+  },
+  {
+    "Id": 118,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Cru composé de souvenirs",
+    "Description": "Un espace ouvert inspiré de la brasserie de l'Oasis de Teplo, qui conserve la disposition simple et authentique d'un lieu dédié à l'élaboration de boissons raffinées.\nSous la garde d'un couple âgé, cet endroit abrite non seulement des breuvages limpides et doux, mais aussi de précieux souvenirs du passé, aussi rafraîchissants qu'une source d'eau vive.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Niangjiu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000136
+    ]
+  },
+  {
+    "Id": 119,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Bastion d'une discipline de fer",
+    "Description": "Un campement de style militaire, doté d'installations bien organisées et complètes, répondant parfaitement aux besoins liés au déploiement et au stationnement des troupes.\nTout, au sein du camp, est maintenu dans un ordre impeccable. Même dans les conditions difficiles de la nature sauvage, une discipline militaire rigoureuse garantit que l'unité tout entière demeure en permanence prête à l'action et animée d'une détermination combative.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Gongchang",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000136,
+      10000137
+    ]
+  },
+  {
+    "Id": 120,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Foyer sous la lueur des lanternes",
+    "Description": "Un espace en extérieur qui recrée le quotidien de Sretomorozsk. Des étals et des maisons solides y sont disposés selon les coutumes locales, offrant tout ce dont les habitants ont besoin pour leur vie et leurs activités quotidiennes.\nEn pénétrant dans les lieux, on est immédiatement saisi par une atmosphère familière, tandis que le froid de la neige et du vent s'estompe discrètement. Pour quiconque a longtemps erré dans les contrées sauvages, seul un environnement aussi familier peut véritablement procurer la chaleur d'un foyer.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Ninglu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000148
+    ]
   }
 ]

@@ -1588,5 +1588,138 @@
     "FavoriteNpcs": [
       10000125
     ]
+  },
+  {
+    "Id": 112,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Una pausa prima che si alzi il sipario",
+    "Description": "Ispirato all'accogliente area dietro le quinte della Compagnia Korolevskiy, questo spazio è arredato con morbidi divani, eleganti specchi a figura intera e un caldo focolare, offrendo agli artisti il luogo ideale per prepararsi prima di salire sul palco.\nPer gli artisti della compagnia, prepararsi prima di uno spettacolo è importante tanto quanto danzare sul palco. In questo spazio caldo e accogliente, ogni inquietudine svanisce mentre attendono il momento di entrare sotto i riflettori.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Juyuan",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000140,
+      10000150
+    ]
+  },
+  {
+    "Id": 113,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "L'ospitalità in ogni dettaglio",
+    "Description": "Ispirata al Ristorante Podvorye, quest'area da pranzo emana l'eleganza raffinata di una calorosa ospitalità in ogni dettaglio.\nLa tenue luce delle candele e il profumato tè caldo tengono a bada il freddo esterno. Per quanto possano essere pungenti il vento e la neve fuori, basta entrare in questa spaziosa sala per lasciarsi coinvolgere da una piacevole conversazione.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Huali",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000143,
+      10000150
+    ]
+  },
+  {
+    "Id": 114,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Un momento di quieta contemplazione",
+    "Description": "Ispirato agli interni del Palazzo Zapolyarny, questo spazio di lavoro presenta un arredamento sobrio e raffinato, che crea un'atmosfera di concentrazione e ordine.\nTra pile di documenti e la calda luce della lampada sulla scrivania, ci si può sedere, raccogliere i propri pensieri nel silenzio e prendere decisioni ponderate.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Huanggong",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000149,
+      10000147
+    ]
+  },
+  {
+    "Id": 115,
+    "Types": [
+      672,
+      0
+    ],
+    "Name": "Casa accogliente accanto al focolare",
+    "Description": "Un interno rustico e accogliente ispirato alle case di Snezhnaya. Sebbene privo di decorazioni sfarzose, ogni dettaglio riflette la saggezza pratica della vita quotidiana.\nIl focolare caldo allontana il rigido freddo invernale, e una semplice chiacchierata in famiglia attorno al tavolo basta ad alleviare la stanchezza di una lunga giornata di lavoro.",
+    "ItemIcon": "UI_Home_Suite_Interior_Zd_Room_Pusu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000148,
+      10000137
+    ]
+  },
+  {
+    "Id": 116,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Un angolo della città cinta dal gelo",
+    "Description": "Uno scorcio delle strade di Snezhnograd. Gli edifici solidi e imponenti e i lampioni disposti ordinatamente creano l'immagine di una città pulita e ordinata.\nLe calde luci dorate filtrano attraverso la neve volteggiante, guidando i passanti frettolosi verso casa. E, in quel raro pomeriggio sereno e soleggiato, vi si può trovare un momento di pace e conforto.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Zdbao",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000143,
+      10000149,
+      10000147
+    ]
+  },
+  {
+    "Id": 117,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Stagno innevato",
+    "Description": "Un angolo appartato delle foreste di Snezhnaya, pieno di un fascino naturale. Gli alberi carichi di neve e le acque cristalline dello stagno si uniscono per creare un piccolo rifugio incontaminato.\nMorbidi fiocchi di neve cadono dolcemente dai rami, mentre lievi onde danzano sulla superficie dello stagno. Questa dimensione onirica sembra essersi trasformata in un palcoscenico naturale...",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Field_Nature",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000140
+    ]
+  },
+  {
+    "Id": 118,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Un'annata pregiata, nata dai ricordi",
+    "Description": "Uno spazio aperto ispirato al vigneto dell'Oasi di Teplo, che conserva la disposizione semplice e autentica di un luogo dedicato alla creazione di bevande pregiate.\nSotto la cura di una coppia di anziani, questo luogo ospita non solo bevande limpide e vellutate, ma anche preziosi ricordi del passato di qualcuno, dolci come una sorgente d'acqua fresca.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Niangjiu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000136
+    ]
+  },
+  {
+    "Id": 119,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Roccaforte della disciplina ferrea",
+    "Description": "Un accampamento in stile militare, dotato di strutture ordinate e complete, in grado di soddisfare appieno le esigenze di schieramento e stanziamento delle truppe.\nTutto ciò che si trova nell'accampamento è mantenuto in un ordine impeccabile. Anche nelle dure condizioni della natura selvaggia, la rigida disciplina militare garantisce che l'intera unità sia sempre pronta e colma di spirito combattivo.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Gongchang",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000136,
+      10000137
+    ]
+  },
+  {
+    "Id": 120,
+    "Types": [
+      772,
+      0
+    ],
+    "Name": "Casa al chiarore delle lanterne",
+    "Description": "Un'area esterna che ricrea la vita quotidiana di Sretomorozsk. Bancarelle e robuste abitazioni sono distribuite ovunque secondo le usanze locali, offrendo tutto ciò di cui gli abitanti hanno bisogno per il lavoro e la vita di ogni giorno.\nEntrando, si viene subito accolti da una familiare sensazione di quotidianità, mentre il freddo della neve e del vento svanisce lentamente. Per chi ha trascorso così tanto tempo a vagare nella natura selvaggia, solo un ambiente tanto familiare può davvero donare il calore di casa.",
+    "ItemIcon": "UI_Home_Suite_Exterior_Zd_Build_Ninglu",
+    "MapIcon": "UI_MarkPoint_Homeworld_Suit",
+    "FavoriteNpcs": [
+      10000148
+    ]
   }
 ]

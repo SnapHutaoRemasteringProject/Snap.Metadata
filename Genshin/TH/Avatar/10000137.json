@@ -335,15 +335,12 @@
                 4.27041
               ]
             }
-          ],
-          "Display": 0
+          ]
         },
         "Id": 30601,
         "Name": "Guard Tactics: Sword and Shield",
         "Description": "<color=#FFD780FF>โจมตีปกติ</color>\nโจมตีด้วยดาบต่อเนื่องมากสุด 3 ครั้ง\n\n<color=#FFD780FF>ชาร์จโจมตี</color>\nใช้พลังกายส่วนหนึ่ง เพื่อกระโดดไปข้างหน้าแล้วทุบลงบนพื้น สร้างความเสียหายกายภาพแก่ศัตรูที่อยู่ใกล้เคียง\nเมื่อ Valeriy มี <color=#FFD780FF>{LINK#N11370003}Impact Momentum{/LINK}</color> อย่างน้อย 40 หน่วย จะใช้ <color=#FFD780FF>Impact Momentum</color> ทั้งหมด แล้วเปลี่ยนไปใช้การชาร์จโจมตีพิเศษ <color=#FFD780FF>{LINK#N11370001}Direct-Fire Mortar: Point-Blank Bombardment{/LINK}</color>\n\n<color=#FFD780FF>โจมตีพุ่งลงจากอากาศ</color>\nกระโจนจากกลางอากาศลงมายังพื้นดิน เพื่อโจมตีศัตรูที่อยู่ในเส้นทางการโจมตี โดยจะสร้างความเสียหายวงกว้างเมื่อลงถึงพื้น{LINK#N11370002}{/LINK}",
-        "SpecialEnergyType": 0,
-        "Icon": "Skill_A_01",
-        "CdTime": 0
+        "Icon": "Skill_A_01"
       },
       {
         "GroupId": 13732,
@@ -520,15 +517,12 @@
                 10
               ]
             }
-          ],
-          "Display": 0
+          ]
         },
         "Id": 30602,
         "Name": "Active Defense: Bastion Charge",
         "Description": "ยกโล่ขึ้นและพุ่งตัวไปข้างหน้า สร้าง<color=#FFACFFFF>ความเสียหายไฟฟ้าวงกว้าง</color> และได้รับ <color=#FFD780FF>{LINK#N11370003}Impact Momentum{/LINK}</color> 40 หน่วย พร้อมทั้งกางโล่รวมอสนี\nปริมาณการดูดซับความเสียหายของโล่รวมอสนีจะขึ้นอยู่กับพลังโจมตีของ Valeriy และมีเอฟเฟกต์ดูดซับ<color=#FFACFFFF>ความเสียหายไฟฟ้า</color> 250%",
-        "SpecialEnergyType": 0,
-        "Icon": "Skill_S_Valeriy_01",
-        "CdTime": 10
+        "Icon": "Skill_S_Valeriy_01"
       }
     ],
     "EnergySkill": {
@@ -707,15 +701,12 @@
               60
             ]
           }
-        ],
-        "Display": 0
+        ]
       },
       "Id": 30605,
       "Name": "Focused Fire: Lightning Salvo",
       "Description": "สร้าง<color=#FFACFFFF>ความเสียหายไฟฟ้าวงกว้าง</color>แก่ศัตรูที่อยู่ใกล้เคียง พร้อมยิง<color=#FFD780FF>กระสุนลูกปรายใหญ่อสนี</color>ขึ้นฟ้า โดย<color=#FFD780FF>กระสุนลูกปรายใหญ่อสนี</color>จะกระจายเป็นห่ากระสุนจำนวนมากตกลงสู่พื้น สร้าง<color=#FFACFFFF>ความเสียหายไฟฟ้าวงกว้าง</color>แก่ศัตรูที่อยู่ใกล้เคียง",
-      "SpecialEnergyType": 0,
-      "Icon": "Skill_E_Valeriy_01",
-      "CdTime": 15
+      "Icon": "Skill_E_Valeriy_01"
     },
     "Inherents": [
       {
@@ -736,8 +727,7 @@
         },
         "Id": 1372101,
         "Name": "Advance With the Creeping Barrage",
-        "Description": "ในระหว่างที่<color=#FFD780FF>กระสุนลูกปรายใหญ่อสนี</color> จากท่าไม้ตาย <color=#FFD780FF>{LINK#S30605}Focused Fire: Lightning Salvo{/LINK}</color> กำลังร่วงลงมา เมื่อการโจมตีของตัวละคร<color=#FFACFFFF>ธาตุไฟฟ้า</color>ตัวอื่น ๆ ที่เข้าร่วมการต่อสู้ในขณะนั้นที่อยู่ใกล้เคียงของทีมโดนศัตรู Valeriy จะได้รับ <color=#FFD780FF>{LINK#N11370003}Impact Momentum{/LINK}</color> 5 หน่วย โดยหลังจากปล่อยท่าไม้ตายในแต่ละครั้ง จะสามารถรับ <color=#FFD780FF>Impact Momentum</color> ด้วยวิธีนี้ได้สูงสุด 80 หน่วย",
-        "SpecialEnergyType": 0,
+        "Description": "ในระหว่างที่<color=#FFD780FF>กระสุนลูกปรายใหญ่อสนี</color> จากท่าไม้ตาย <color=#FFD780FF>{LINK#S30605}Focused Fire: Lightning Salvo{/LINK}</color> กำลังร่วงลงมา เมื่อการโจมตี<color=#FFACFFFF>ธาตุไฟฟ้า</color>ของตัวละครอื่น ๆ ที่เข้าร่วมการต่อสู้ในขณะนั้นที่อยู่ใกล้เคียงของทีมโดนศัตรู Valeriy จะได้รับ <color=#FFD780FF>{LINK#N11370003}Impact Momentum{/LINK}</color> 5 หน่วย โดยหลังจากปล่อยท่าไม้ตายในแต่ละครั้ง จะสามารถรับ <color=#FFD780FF>Impact Momentum</color> ด้วยวิธีนี้ได้สูงสุด 80 หน่วย",
         "Icon": "UI_Talent_S_Valeriy_05"
       },
       {
@@ -759,7 +749,6 @@
         "Id": 1372201,
         "Name": "Into the Breach",
         "Description": "<color=#FFD780FF>{LINK#N11370002}Offensive Directive{/LINK}</color> ได้รับการเสริมพลัง: <color=#FFD780FF>Impact Momentum</color> ทุก 1 หน่วยที่ถูกใช้ไป จะทำให้เอฟเฟกต์โบนัสความเสียหายของ <color=#FFD780FF>Offensive Directive</color> เพิ่มขึ้นอีก ตาม <color=#FFD780FF>{LINK#N11370003}Impact Momentum{/LINK}</color> ที่ถูกใช้เมื่อทำการชาร์จโจมตีพิเศษ <color=#FFD780FF>{LINK#N11370001}Direct-Fire Mortar: Point-Blank Bombardment{/LINK}</color> หาก Valeriy:\n·อยู่ในสถานะ<color=#FFD780FF>เจิดจรัส: นำไฟฟ้าดารา</color>: <color=#FFD780FF>Impact Momentum</color> ทุก 1 หน่วยที่ถูกใช้ไป จะทำให้เอฟเฟกต์โบนัสความเสียหายของ <color=#FFD780FF>Offensive Directive</color> เพิ่มขึ้น โดยค่าที่เพิ่มขึ้นเท่ากับ 0.9% ของพลังโจมตีของ Valeriy;\n·ไม่อยู่ในสถานะ<color=#FFD780FF>เจิดจรัส: นำไฟฟ้าดารา</color>: <color=#FFD780FF>Impact Momentum</color> ทุก 1 หน่วยที่ถูกใช้ไป จะทำให้เอฟเฟกต์โบนัสความเสียหายของ <color=#FFD780FF>Offensive Directive</color> เพิ่มขึ้น โดยค่าที่เพิ่มขึ้นเท่ากับ 0.3% ของพลังโจมตีของ Valeriy",
-        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Valeriy_06"
       },
       {
@@ -772,13 +761,11 @@
               "Level": 1,
               "Parameters": []
             }
-          ],
-          "Display": 0
+          ]
         },
         "Id": 1372301,
         "Name": "Subzero Conditioning",
         "Description": "เมื่ออยู่ใน{LINK#N11330003}<color=#FFD780FF>เขตแดนดาราฉาย</color>{/LINK} Valeriy จะเข้าสู่สถานะ<color=#FFD780FF>เจิดจรัส: นำไฟฟ้าดารา</color>",
-        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Valeriy_08"
       },
       {
@@ -791,13 +778,11 @@
               "Level": 1,
               "Parameters": []
             }
-          ],
-          "Display": 0
+          ]
         },
         "Id": 1372501,
         "Name": "Tundra Operational Intelligence",
         "Description": "เมื่อทำคำขอการออกสำรวจของ Snezhnaya (ยกเว้น Nod-Krai) ที่ใช้เวลา 20 ชั่วโมง รางวัลที่ได้รับจะเพิ่มขึ้น 25%",
-        "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Valeriy_07"
       }
     ],
