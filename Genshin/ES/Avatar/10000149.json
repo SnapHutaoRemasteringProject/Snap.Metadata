@@ -287,7 +287,8 @@
                 3.79592
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11491,
         "Name": "Alba del largo invierno",
@@ -754,14 +755,15 @@
                 15
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11492,
         "Name": "Juicio sagrado de la estrella polar",
         "Description": "#Revela la esencia de la trascendencia para infligir <color=#99FFFFFF>Daño Cryo en el AdE</color>, liberar su autoridad de distintas formas dependiendo de si se {LAYOUT_MOBILE#toca una vez}{LAYOUT_PC#pulsa una vez}{LAYOUT_PS#pulsa una vez} o se mantiene pulsado, y obtener diferentes {LINK#N11490001}<color=#FFD780FF>bendiciones</color>{/LINK}.\n\n<color=#FFD780FF>{LAYOUT_MOBILE#Un toque}{LAYOUT_PC#Pulsar una vez}{LAYOUT_PS#Pulsar una vez}</color>\nObtiene la bendición del <color=#FFD780FF>amor</color> e invoca la <color=#FFD780FF>sacrocorona de la Estrella Albina</color>, un legado de la corte real.\nLa <color=#FFD780FF>sacrocorona de la Estrella Albina</color> seguirá al personaje en uso e infligirá dos veces <color=#99FFFFFF>Daño Cryo en el AdE</color> a los enemigos cercanos cada 2{NON_BREAK_SPACE}s.\n{LINK#N11500004}<color=#FFD780FF>Esplendor: Destello Estelar</color>{/LINK}\nCada vez que la <color=#FFD780FF>sacrocorona de la Estrella Albina</color> realice un ataque, el segundo golpe de daño que inflija pasará a ser <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de la reacción de Destello Estelar correspondiente.\n\n<color=#FFD780FF>Mantener pulsado</color>\nObtiene la bendición de la <color=#FFD780FF>gloria</color> y hace uso de la sofisticada técnica de lanza heredada por la corte real.\nMientras esté en este modo, los Ataques Normales de Anastasia se convertirán en hasta 5 ataques consecutivos que realizará con la <color=#FFD780FF>Lanza Bendita: Dolgomernoye</color>, y que infligen <color=#99FFFFFF>Daño Cryo en el AdE</color>, el cual no puede sustituirse imbuyéndose de otro elemento. En este modo, no será posible realizar Ataques Cargados. Además, la RES a interrupción de Anastasia aumentará y podrá moverse sobre el agua.\n<color=#FFD780FF>Esplendor: Destello Estelar</color>\nAl realizar Ataques Normales con la <color=#FFD780FF>Lanza Bendita</color>, el último daño de cada golpe pasará a ser <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de la reacción de Destello Estelar correspondiente.",
         "SpecialEnergyType": 0,
         "Icon": "Skill_S_Anastasya_01",
-        "CdTime": 0
+        "CdTime": 15
       }
     ],
     "EnergySkill": {
@@ -1158,14 +1160,15 @@
               50
             ]
           }
-        ]
+        ],
+        "Display": 0
       },
       "Id": 11495,
       "Name": "Para el nuevo mundo",
       "Description": "Dependiendo de la {LINK#N11490001}<color=#FFD780FF>bendición</color>{/LINK} que posea Anastasia, podrá usar la Habilidad Definitiva correspondiente y utilizar de distintas formas la autoridad del {LINK#N11490002}<color=#FFD780FF>sellado</color>{/LINK}.\n\n<color=#FFD780FF>Para el nuevo mundo</color>\nSe puede usar cuando Anastasia posee la bendición del <color=#FFD780FF>amor</color>. Inflige <color=#99FFFFFF>Daño Cryo en el AdE</color> y detiene el contador de la duración de la sacrocorona de la Estrella Albina.\nDurante ese tiempo, aumentará el daño de las reacciones de Destello Estelar infligido por todos los personajes cercanos del equipo, y cuando la sacrocorona de la Estrella Albina ataque, infligirá una vez adicional <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de Superconductor Estelar. Cuando Anastasia salga del campo de batalla, se <color=#FFD780FF>sellará</color> a sí misma y, al terminar el <color=#FFD780FF>sello</color>, podrá usar la Habilidad Elemental especial de desellado {LINK#N11490003}<color=#FFD780FF>Edicto Estrellalbina: Triunfo</color>{/LINK}.\n\n<color=#FFD780FF>Amanecer de la noche eterna</color>\nSe puede usar cuando Anastasia posee la bendición de la <color=#FFD780FF>gloria</color>. Libera el poder de la <color=#FFD780FF>Lanza Bendita</color> para infligir <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de Superconductor Estelar y detener el contador de la duración de la bendición.\nAdemás, Anastasia <color=#FFD780FF>sellará</color> a los demás personajes del equipo, hasta un máximo de 3 personajes, y al terminar el <color=#FFD780FF>sello</color>, podrá usar la Habilidad Elemental especial de desellado {LINK#N11490004}<color=#FFD780FF>Edicto Estrellalbina: Condena</color>{/LINK}.\n\n<color=#FFD780FF>Esplendor: Destello Estelar</color>\nTodo el daño de Superconductor Estelar mencionado anteriormente pasará a ser <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de la reacción de Destello Estelar correspondiente.",
       "SpecialEnergyType": 0,
       "Icon": "Skill_E_Anastasya_01",
-      "CdTime": 0
+      "CdTime": 18
     },
     "Inherents": [
       {
@@ -1227,7 +1230,8 @@
                 0.14
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1492301,
         "Name": "Bendición fulgorestelar: Retorno inmaculado",
@@ -1247,7 +1251,8 @@
                 0.05
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1492501,
         "Name": "Gracia de las nieves",
@@ -1312,7 +1317,7 @@
     "BirthDay": 22,
     "VisionBefore": "Cryo",
     "VisionAfter": "Cryo",
-    "VisionOverrideUnlocked": "Gnosis",
+    "VisionOverrideUnlocked": "Visión",
     "ConstellationBefore": "Autocratrix Anastasis",
     "ConstellationAfter": "Autocratrix Anastasis",
     "CvChinese": "刘校妤",
@@ -1767,9 +1772,9 @@
     113095
   ],
   "NameCard": {
-    "Name": "Anastasia - Milagro",
-    "Description": "Diseño de tarjeta de presentación.\nSu nombre es un milagro de partidas y regresos. Pero, así como la bendición y la maldición son dos caras de la misma moneda, un milagro no es más que otra forma de decir “quebrantar las reglas”.",
     "Icon": "UI_NameCardIcon_Anastasya",
-    "PicturePrefix": "UI_NameCardPic_Anastasya"
+    "PicturePrefix": "UI_NameCardPic_Anastasya",
+    "Name": "Anastasia - Milagro",
+    "Description": "Diseño de tarjeta de presentación.\nSu nombre es un milagro de partidas y regresos. Pero, así como la bendición y la maldición son dos caras de la misma moneda, un milagro no es más que otra forma de decir “quebrantar las reglas”."
   }
 }

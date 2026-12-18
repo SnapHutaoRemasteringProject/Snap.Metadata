@@ -287,7 +287,8 @@
                 3.79592
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11491,
         "Name": "겨울을 꿰뚫는 여명",
@@ -754,14 +755,15 @@
                 15
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11492,
         "Name": "별의 심판",
         "Description": "「초월」의 본질을 밝혀 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주고, 짧은 터치 또는 홀드에 따라 각기 다른 방식으로 권능을 해방하며, {LINK#N11490001}<color=#FFD780FF>가호</color>{/LINK}를 획득한다.\n\n<color=#FFD780FF>짧은 터치</color>\n<color=#FFD780FF>「자애」</color>의 가호를 내리고 궁정에서 전승되는 <color=#FFD780FF>창백한 별의 왕관</color>을 던진다.\n<color=#FFD780FF>창백한 별의 왕관</color>은 현재 필드 위 캐릭터를 따라다니며, 2초마다 주변의 적에게 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 2회 준다.\n{LINK#N11500004}<color=#FFD780FF>섬광·별빛</color>{/LINK}: <color=#FFD780FF>창백한 별의 왕관</color>이 공격할 때마다 주는 2번째 피해가 상응하는 별빛 반응 피해로 간주되는 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주는 것으로 변경된다.\n\n<color=#FFD780FF>홀드</color>\n<color=#FFD780FF>「영광」</color>의 가호를 내리고 궁정에서 전승되는 정교한 창술을 선보인다.\n해당 모드에서 아나스타샤의 일반 공격은 <color=#FFD780FF>성창·돌고메르노예</color>로 최대 5번 공격하는 것으로 전환되며, 다른 원소 부여 효과로 대체되지 않는 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주고 강공격을 사용할 수 없게 된다. 또한, 아나스타샤의 경직 저항력이 증가하고, 수면 위에서도 이동할 수 있게 된다.\n<color=#FFD780FF>섬광·별빛</color>: <color=#FFD780FF>성창</color>으로 일반 공격 시, 각 단계 공격이 주는 마지막 피해가 상응하는 별빛 반응 피해로 간주되는 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주는 것으로 변경된다",
         "SpecialEnergyType": 0,
         "Icon": "Skill_S_Anastasya_01",
-        "CdTime": 0
+        "CdTime": 15
       }
     ],
     "EnergySkill": {
@@ -1158,14 +1160,15 @@
               50
             ]
           }
-        ]
+        ],
+        "Display": 0
       },
       "Id": 11495,
       "Name": "신세계",
       "Description": "아나스타샤는 보유하고 있는 {LINK#N11490001}<color=#FFD780FF>가호</color>{/LINK}에 따라 상응하는 원소폭발을 발동할 수 있으며, 각기 다른 방식으로 {LINK#N11490002}<color=#FFD780FF>봉인</color>{/LINK}의 권능을 활용할 수 있다.\n\n<color=#FFD780FF>신세계</color>\n<color=#FFD780FF>「자애」</color>의 가호를 보유하고 있을 시 발동할 수 있다. <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주고, 창백한 별의 왕관의 지속 시간을 잠시 정지시킨다.\n지속 시간 동안 주변에 있는 파티 내 모든 캐릭터의 별빛 반응 피해가 증가하고, 창백한 별의 왕관이 공격 시 별 초전도 반응 피해로 간주되는 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 추가로 1회 준다. 아나스타샤가 대기 상태로 교체되면 자신을 <color=#FFD780FF>봉인</color>하며, <color=#FFD780FF>봉인</color>이 끝나면 특수한 봉인 해제 원소전투 스킬인 {LINK#N11490003}<color=#FFD780FF>창백한 별의 칙령·개선</color>{/LINK}을 발동할 수 있다.\n\n<color=#FFD780FF>여명의 빛</color>\n<color=#FFD780FF>「영광」</color>의 가호를 보유하고 있을 시 발동할 수 있다. <color=#FFD780FF>성창</color>의 힘을 해방해 별 초전도 반응 피해로 간주되는 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주고, 가호의 지속 시간을 잠시 정지시킨다.\n또한, 아나스타샤는 파티 내 다른 캐릭터를 최대 3명까지 <color=#FFD780FF>봉인</color>하며, <color=#FFD780FF>봉인</color>이 끝나면 특수한 봉인 해제 원소전투 스킬인 {LINK#N11490004}<color=#FFD780FF>창백한 별의 칙령·섬멸</color>{/LINK}을 발동할 수 있다.\n\n<color=#FFD780FF>섬광·별빛</color>: 상술한 모든 별 초전도 반응 피해가 상응하는 별빛 반응 피해로 간주되는 <color=#99FFFFFF>얼음 원소 범위 피해</color>를 주는 것으로 변경된다",
       "SpecialEnergyType": 0,
       "Icon": "Skill_E_Anastasya_01",
-      "CdTime": 0
+      "CdTime": 18
     },
     "Inherents": [
       {
@@ -1187,7 +1190,7 @@
         },
         "Id": 1492101,
         "Name": "영광의 밤",
-        "Description": "아나스타샤가 원소전투 스킬 <color=#FFD780FF>별의 심판</color>을 발동한 후, 파티 내 모든 캐릭터가 20초 동안 지속되는 <color=#FFD780FF>명예</color>를 획득한다: 치명타 피해가 12% 증가한다.\n파티 내 캐릭터가 {LINK#N11490002}<color=#FFD780FF>봉인</color>{/LINK}되었을 경우, 봉인이 끝난 후 8초 동안 해당 캐릭터가 보유한 <color=#FFD780FF>명예</color>는 <color=#FFD780FF>봉인</color>되지 않은 캐릭터에게 일시적으로 균등하게 분배된다",
+        "Description": "아나스타샤가 원소전투 스킬 <color=#FFD780FF>별의 심판</color>을 발동한 후, 파티 내 모든 캐릭터가 20초 동안 지속되는 <color=#FFD780FF>명예</color>를 획득한다: 치명타 피해가 12% 증가한다.\n파티 내 캐릭터가 {LINK#N11490002}<color=#FFD780FF>봉인</color>{/LINK}되었을 경우, 봉인이 끝나고 8초 후 해당 캐릭터가 보유한 <color=#FFD780FF>명예</color>는 <color=#FFD780FF>봉인</color>되지 않은 캐릭터에게 일시적으로 균등하게 분배된다",
         "SpecialEnergyType": 0,
         "Icon": "UI_Talent_S_Anastasya_05"
       },
@@ -1227,7 +1230,8 @@
                 0.14
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1492301,
         "Name": "별빛 축복·순수한 재림",
@@ -1247,7 +1251,8 @@
                 0.05
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1492501,
         "Name": "눈의 은총",
@@ -1298,7 +1303,7 @@
       {
         "Id": 1496,
         "Name": "보아라, 곧 무구한 여명이 밝아 오리라",
-        "Description": "원소전투 스킬 <color=#FFD780FF>별의 심판</color> 발동 후, 아나스타샤가 보유한 가호에 따라 각각 다음 효과를 획득한다:\n·<color=#FFD780FF>「자애」</color>: 다음에 다른 캐릭터로 교체해 출전할 시 {LINK#N11490003}<color=#FFD780FF>창백한 별의 칙령·개선</color>{/LINK}과 동일한 효과를 1회 발동해 기존의 200%에 해당하는 피해를 준다. 또한, 주변 파티 내 모든 캐릭터가 주는 별빛 반응 피해가 10% <color=#FFD780FF>승격</color>된다.\n·<color=#FFD780FF>「영광」</color>: 다음에 원소전투 스킬을 짧게 터치할 시 {LINK#N11490004}<color=#FFD780FF>창백한 별의 칙령·섬멸</color>{/LINK}의 제3단 공격과 동일한 효과를 1회 발동해 기존의 250%에 해당하는 피해를 준다. 다른 캐릭터가 {LINK#N11490002}<color=#FFD780FF>봉인</color>{/LINK}되지 않은 경우, 아나스타샤의 이번 공격은 파티 내 모든 캐릭터의 {LINK#P1492101}<color=#FFD780FF>명예</color>{/LINK}를 보유한 것으로 간주한다. 파티 내 다른 캐릭터의 <color=#FFD780FF>봉인</color> 상태가 끝나면 상술한 효과는 제거된다. 또한, 아나스타샤가 주는 별빛 반응 피해가 20% {LINK#N11190007}<color=#FFD780FF>승격</color>{/LINK}된다.\n\n상술한 효과는 30초 동안 지속되며, 15초마다 최대 1회 발동된다",
+        "Description": "원소전투 스킬 <color=#FFD780FF>별의 심판</color> 발동 후, 아나스타샤가 보유한 가호에 따라 각각 다음 효과를 획득한다:\n·<color=#FFD780FF>「자애」</color>: 다음에 다른 캐릭터로 교체 등장할 시 {LINK#N11490003}<color=#FFD780FF>창백한 별의 칙령·개선</color>{/LINK}과 동일한 효과를 1회 발동해 기존의 200%에 해당하는 피해를 준다. 또한, 주변 파티 내 모든 캐릭터가 주는 별빛 반응 피해가 10% <color=#FFD780FF>승격</color>된다.\n·<color=#FFD780FF>「영광」</color>: 다음에 원소전투 스킬을 짧게 터치할 시 {LINK#N11490004}<color=#FFD780FF>창백한 별의 칙령·섬멸</color>{/LINK}의 제3단 공격과 동일한 효과를 1회 발동해 기존의 250%에 해당하는 피해를 준다. 다른 캐릭터가 {LINK#N11490002}<color=#FFD780FF>봉인</color>{/LINK}되지 않은 경우, 아나스타샤의 이번 공격은 파티 내 모든 캐릭터의 {LINK#P1492101}<color=#FFD780FF>명예</color>{/LINK}를 보유한 것으로 간주한다. 파티 내 다른 캐릭터의 <color=#FFD780FF>봉인</color> 상태가 끝나면 상술한 효과는 제거된다. 또한, 아나스타샤가 주는 별빛 반응 피해가 20% {LINK#N11190007}<color=#FFD780FF>승격</color>{/LINK}된다.\n\n상술한 효과는 30초 동안 지속되며, 15초마다 최대 1회 발동된다",
         "Icon": "UI_Talent_S_Anastasya_04"
       }
     ]
@@ -1312,7 +1317,7 @@
     "BirthDay": 22,
     "VisionBefore": "얼음",
     "VisionAfter": "얼음",
-    "VisionOverrideUnlocked": "신의 심장",
+    "VisionOverrideUnlocked": "신의 눈",
     "ConstellationBefore": "재림한 여왕자리",
     "ConstellationAfter": "재림한 여왕자리",
     "CvChinese": "刘校妤",
@@ -1767,9 +1772,9 @@
     113095
   ],
   "NameCard": {
-    "Name": "아나스타샤·기적",
-    "Description": "명함 스킨.\n그녀의 이름은 「다시 돌아온」 기적이다. 하지만 축복과 저주가 동전의 양면이듯, 기적도 「규칙을 깨트리는」 수식에 불과하다",
     "Icon": "UI_NameCardIcon_Anastasya",
-    "PicturePrefix": "UI_NameCardPic_Anastasya"
+    "PicturePrefix": "UI_NameCardPic_Anastasya",
+    "Name": "아나스타샤·기적",
+    "Description": "명함 스킨.\n그녀의 이름은 「다시 돌아온」 기적이다. 하지만 축복과 저주가 동전의 양면이듯, 기적도 「규칙을 깨트리는」 수식에 불과하다"
   }
 }

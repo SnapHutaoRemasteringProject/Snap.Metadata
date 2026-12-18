@@ -303,7 +303,8 @@
                 4.982145
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11471,
         "Name": "청소 규칙",
@@ -615,14 +616,15 @@
                 18
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11472,
         "Name": "청소용 닻",
-        "Description": "사슬과 닻을 휘둘러 주변의 적에게 <color=#FFACFFFF>번개 원소 범위 피해</color>를 주고, 하녀의 필수품인 <color=#FFD780FF>번개 닻</color>을 소환한다.\n<color=#FFD780FF>번개 닻</color>은 파티 내 자신의 캐릭터를 따라다니며, 다니카의 출전 여부에 따라 다른 방식으로 전투를 지원한다. 다니카의 출전 여부에 따른 효과:\n·<color=#FFD780FF>대기 상태</color>: 파티 내 현재 필드 위 캐릭터가 원소 타입이 <color=#FFACFFFF>번개 원소</color> 또는 <color=#99FFFFFF>얼음 원소</color>인 공격으로 적 명중 시, <color=#FFD780FF>번개 닻</color>이 협동 공격으로 <color=#FFACFFFF>번개 원소 범위 피해</color>를 준다. 해당 효과는 1.5초마다 최대 1회 발동한다.\n·<color=#FFD780FF>출전 상태</color>: 다니카가 일반 공격 시 <color=#FFD780FF>번개 닻</color>을 휘둘러 다른 원소 부여 효과로 대체될 수 없는 <color=#FFACFFFF>번개 원소 피해</color>를 주고, 강공격과 낙하 공격을 할 수 없게 된다.\n\n또한 <color=#FFD780FF>번개 닻</color> 존재 기간 동안, 파티 내 현재 필드 위 원소 타입이 <color=#FFACFFFF>번개 원소</color> 또는 <color=#99FFFFFF>얼음 원소</color>인 다른 캐릭터의 공격이 적에게 명중하거나, 다니카가 <color=#FFD780FF>번개 닻</color>을 휘둘러 진행하는 일반 공격이 적에게 명중할 시, 다니카에게 {LINK#N11470001}<color=#FFD780FF>청결</color>{/LINK}이 축적된다.\n<color=#FFD780FF>청결</color>이 최대치까지 축적되면 다니카의 출전 여부에 따라 모든 <color=#FFD780FF>청결</color>을 소모해 상응하는 특수 원소전투 스킬을 발동할 수 있다. 다니카의 출전 여부에 따른 효과:\n·<color=#FFD780FF>대기 상태</color>: 다니카가 출전할 시 특수 원소전투 스킬 {LINK#N11470002}<color=#FFD780FF>호위의 의지</color>{/LINK}를 발동해 호위 보호막을 펼치고, 다니카가 {LINK#N11470004}<color=#FFD780FF>하녀·호위자</color>{/LINK} 형태에 진입한다.\n·<color=#FFD780FF>출전 상태</color>: 다니카가 특수 원소전투 스킬 {LINK#N11470003}<color=#FFD780FF>소탕의 의지</color>{/LINK}를 발동할 수 있게 되며, 발동 시 {LINK#N11470004}<color=#FFD780FF>하녀·소탕자</color>{/LINK} 형태에 진입한다.\n\n<color=#FFD780FF>번개 닻</color> 존재 기간 동안，다시 원소전투 스킬을 발동해도 이미 존재하는 <color=#FFD780FF>번개 닻</color>의 지속 시간이 갱신되지 않는다",
+        "Description": "사슬과 닻을 휘둘러 주변의 적에게 <color=#FFACFFFF>번개 원소 범위 피해</color>를 주고, 하녀의 필수품인 <color=#FFD780FF>번개 닻</color>을 소환한다.\n<color=#FFD780FF>번개 닻</color>은 파티 내 자신의 캐릭터를 따라다니며, 다니카의 필드 위 존재 여부에 따라 다른 방식으로 전투를 지원한다. 다니카의 필드 위 존재 여부에 따른 효과:\n·<color=#FFD780FF>대기 상태</color>: 파티 내 현재 필드 위 캐릭터가 원소 타입이 <color=#FFACFFFF>번개 원소</color> 또는 <color=#99FFFFFF>얼음 원소</color>인 공격으로 적 명중 시, <color=#FFD780FF>번개 닻</color>이 협동 공격으로 <color=#FFACFFFF>번개 원소 범위 피해</color>를 준다. 해당 효과는 1.5초마다 최대 1회 발동한다.\n·<color=#FFD780FF>필드 위 상태</color>: 다니카가 일반 공격 시 <color=#FFD780FF>번개 닻</color>을 휘둘러 다른 원소 부여 효과로 대체될 수 없는 <color=#FFACFFFF>번개 원소 피해</color>를 주고, 강공격과 낙하 공격을 할 수 없게 된다.\n\n또한 <color=#FFD780FF>번개 닻</color> 존재 기간 동안, 파티 내 현재 필드 위 원소 타입이 <color=#FFACFFFF>번개 원소</color> 또는 <color=#99FFFFFF>얼음 원소</color>인 다른 캐릭터의 공격이 적에게 명중하거나, 다니카가 <color=#FFD780FF>번개 닻</color>을 휘둘러 진행하는 일반 공격이 적에게 명중할 시, 다니카에게 {LINK#N11470001}<color=#FFD780FF>청결</color>{/LINK}이 축적된다.\n<color=#FFD780FF>청결</color>이 최대치까지 축적되면 다니카의 필드 위 존재 여부에 따라 모든 <color=#FFD780FF>청결</color>을 소모해 상응하는 특수 원소전투 스킬을 발동할 수 있다. 다니카의 필드 위 존재 여부에 따른 효과:\n·<color=#FFD780FF>대기 상태</color>: 다니카가 등장할 시 특수 원소전투 스킬 {LINK#N11470002}<color=#FFD780FF>호위의 의지</color>{/LINK}를 발동해 호위 보호막을 펼치고, 다니카가 {LINK#N11470004}<color=#FFD780FF>하녀·호위자</color>{/LINK} 형태에 진입한다.\n·<color=#FFD780FF>필드 위 상태</color>: 다니카가 특수 원소전투 스킬 {LINK#N11470003}<color=#FFD780FF>소탕의 의지</color>{/LINK}를 발동할 수 있게 되며, 발동 시 {LINK#N11470004}<color=#FFD780FF>하녀·소탕자</color>{/LINK} 형태에 진입한다.\n\n<color=#FFD780FF>번개 닻</color> 존재 기간 동안，다시 원소전투 스킬을 발동해도 이미 존재하는 <color=#FFD780FF>번개 닻</color>의 지속 시간이 갱신되지 않는다",
         "SpecialEnergyType": 0,
         "Icon": "Skill_S_Danica_01",
-        "CdTime": 0
+        "CdTime": 18
       }
     ],
     "EnergySkill": {
@@ -895,14 +897,15 @@
               60
             ]
           }
-        ]
+        ],
+        "Display": 0
       },
       "Id": 11475,
       "Name": "정화 의식",
       "Description": "여왕을 모시는 측근의 예법으로 전장을 지배하며, 연속 5단 공격으로 각각 <color=#FFACFFFF>번개 원소 범위 피해</color>를 준다.\n\n<color=#FFD780FF>섬광·별 초전도</color>:\n·1단 및 5단 공격이 별 초전도 반응 피해로 간주되는 <color=#FFACFFFF>번개 원소 범위 피해</color>를 추가로 준다.\n·원소폭발 발동 후 20초 동안, 다니카가 {LINK#N11470004}<color=#FFD780FF>하녀 형태</color>{/LINK}일 경우, 각 형태에 상응하는 강화 효과를 획득한다. 다니카의 형태에 따른 효과:\n<color=#FFD780FF>하녀·호위자</color> 형태: 파티 내 모든 캐릭터의 공격력이 다니카의 공격력에 기반해 증가한다.\n<color=#FFD780FF>하녀·소탕자</color> 형태: 다니카의 {LINK#N11470001}<color=#FFD780FF>청결</color>{/LINK}을 최대치까지 누적하고, 특수 원소전투 스킬 {LINK#N11470003}<color=#FFD780FF>소탕의 의지</color>{/LINK}가 더 높은 피해를 준다.\n<color=#FFD780FF>하녀 형태</color> 종료 시, 상응하는 강화 효과가 제거된다",
       "SpecialEnergyType": 0,
       "Icon": "Skill_E_Danica_01",
-      "CdTime": 0
+      "CdTime": 18
     },
     "Inherents": [
       {
@@ -962,7 +965,8 @@
                 0.14
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1472301,
         "Name": "별빛 축복·완벽한 솜씨",
@@ -983,7 +987,8 @@
                 0.1
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1472501,
         "Name": "고고한 자태",
@@ -1048,7 +1053,7 @@
     "BirthDay": 9,
     "VisionBefore": "번개",
     "VisionOverrideLocked": "별의 쐐기",
-    "VisionOverrideUnlocked": "별의 쐐기",
+    "VisionOverrideUnlocked": "신의 눈",
     "ConstellationBefore": "범고래자리",
     "CvChinese": "朱婧",
     "CvJapanese": "Hara Yumi",
@@ -1422,9 +1427,9 @@
     113088
   ],
   "NameCard": {
-    "Name": "다니카·정박",
-    "Description": "명함 스킨.\n지금의 다니카는 바다와 별다른 인연이 없다. 하지만… 선조들의 얼음 바다가 그녀의 혈관 속에서 요동칠까? 수메르의 붉은 모래 바다가 그녀에게 갈증을 안겨 줄까? 폰타인의 바닷바람이 그녀의 앞머리를 적실까? 끝없이 밀려드는 인파가 그녀의 발길을 붙잡을까?",
     "Icon": "UI_NameCardIcon_Danica",
-    "PicturePrefix": "UI_NameCardPic_Danica"
+    "PicturePrefix": "UI_NameCardPic_Danica",
+    "Name": "다니카·정박",
+    "Description": "명함 스킨.\n지금의 다니카는 바다와 별다른 인연이 없다. 하지만… 선조들의 얼음 바다가 그녀의 혈관 속에서 요동칠까? 수메르의 붉은 모래 바다가 그녀에게 갈증을 안겨 줄까? 폰타인의 바닷바람이 그녀의 앞머리를 적실까? 끝없이 밀려드는 인파가 그녀의 발길을 붙잡을까?"
   }
 }

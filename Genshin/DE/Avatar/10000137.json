@@ -335,7 +335,8 @@
                 4.27041
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 30601,
         "Name": "Verteidigende Kampfkunst – Schild und Schwert",
@@ -519,14 +520,15 @@
                 10
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 30602,
         "Name": "Offensive Abwehr – Festungsvorstoß",
         "Description": "#Erhebt den Schild, rennt nach vorn, verursacht <color=#FFACFFFF>Elektro-Flächenschaden</color>, erhält 40 Pkt. <color=#FFD780FF>{LINK#N11370003}Impulsenergie{/LINK}</color> und errichtet einen Blitzladungs-Schild.\nDie Schildstärke des Blitzladungs-Schilds wird anhand von Valeriys ANG berechnet und hält bei <color=#FFACFFFF>Elektro-SCH</color> 250{NON_BREAK_SPACE}% ab.",
         "SpecialEnergyType": 0,
         "Icon": "Skill_S_Valeriy_01",
-        "CdTime": 0
+        "CdTime": 10
       }
     ],
     "EnergySkill": {
@@ -705,14 +707,15 @@
               60
             ]
           }
-        ]
+        ],
+        "Display": 0
       },
       "Id": 30605,
       "Name": "Fokusfeuer – Blitz- und Schrotangriff",
       "Description": "Fügt Gegnern in der Nähe <color=#FFACFFFF>Elektro-Flächenschaden</color> zu und feuert eine <color=#FFD780FF>schwere Blitz-Schrot-Granate</color> hoch in die Luft. Die <color=#FFD780FF>schwere Blitz-Schrot-Granate</color> teilt sich in eine Vielzahl von Geschossen auf, die auf den Boden stürzen und Gegnern in der Nähe <color=#FFACFFFF>Elektro-Flächenschaden</color> zufügen.",
       "SpecialEnergyType": 0,
       "Icon": "Skill_E_Valeriy_01",
-      "CdTime": 0
+      "CdTime": 15
     },
     "Inherents": [
       {
@@ -769,7 +772,8 @@
               "Level": 1,
               "Parameters": []
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1372301,
         "Name": "Permafrost-Trägheit",
@@ -787,7 +791,8 @@
               "Level": 1,
               "Parameters": []
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1372501,
         "Name": "Infos zur Eiswüstenoperation",
@@ -1220,9 +1225,9 @@
     113087
   ],
   "NameCard": {
-    "Name": "Valeriy – Dienstgrad",
-    "Description": "Ein Motiv für Namenskärtchen.\nDer ranghöchste Offizier, den man auf dem Schlachtfeld sehen kann, ist ein Major. Das ist einer der Gründe, warum Valeriy nie befördert wurde. Ein anderer Grund ist, dass er sich mit der Musik und den Trinkgelagen der feinen Gesellschaft nicht so gut auskennt.",
     "Icon": "UI_NameCardIcon_Valeriy",
-    "PicturePrefix": "UI_NameCardPic_Valeriy"
+    "PicturePrefix": "UI_NameCardPic_Valeriy",
+    "Name": "Valeriy – Dienstgrad",
+    "Description": "Ein Motiv für Namenskärtchen.\nDer ranghöchste Offizier, den man auf dem Schlachtfeld sehen kann, ist ein Major. Das ist einer der Gründe, warum Valeriy nie befördert wurde. Ein anderer Grund ist, dass er sich mit der Musik und den Trinkgelagen der feinen Gesellschaft nicht so gut auskennt."
   }
 }

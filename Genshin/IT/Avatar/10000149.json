@@ -287,7 +287,8 @@
                 3.79592
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11491,
         "Name": "L'alba dopo l'inverno eterno",
@@ -754,14 +755,15 @@
                 15
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11492,
         "Name": "Giudizio divino dell'Astro polare",
         "Description": "#Rivela l'autentica natura della Trascendenza e infligge <color=#99FFFFFF>DAN da Cryo ad area</color>, scatenando il suo potere in vari modi e ottenendo diverse {LINK#N11490001}<color=#FFD780FF>Benedizioni</color>{/LINK} in base alla diversa pressione dell'abilità.\n\n<color=#FFD780FF>{LAYOUT_MOBILE#Tocco}{LAYOUT_PC#Pressione}{LAYOUT_PS#Pressione}</color>\nOttiene la Benedizione dell'<color=#FFD780FF>Amore</color> ed evoca la <color=#FFD780FF>Corona della Candida Stella</color>, un cimelio della corte imperiale.\nLa <color=#FFD780FF>Corona della Candida Stella</color> segue il personaggio attivo e infligge 2 iterazioni di <color=#99FFFFFF>DAN da Cryo ad area</color> agli avversari vicini ogni 2{NON_BREAK_SPACE}s.\nNello stato di {LINK#N11500004}<color=#FFD780FF>Splendore: Barlume astrale</color>{/LINK}, i DAN inflitti dalla seconda iterazione di ogni attacco della <color=#FFD780FF>Corona della Candida Stella</color> diventano <color=#99FFFFFF>DAN da Cryo ad area</color> considerati DAN da reazione di Barlume astrale corrispondente.\n\n<color=#FFD780FF>Pressione prolungata</color>\nOttiene la Benedizione dell'<color=#FFD780FF>Onore</color> e dimostra la suprema abilità con le armi tramandata dalla corte imperiale.\nIn questa modalità, gli attacchi normali di Anastasya vengono sostituiti da una sequenza di massimo 5 attacchi con la <color=#FFD780FF>Lancia benedetta: Dolgomernoye</color>, che infliggono <color=#99FFFFFF>DAN da Cryo ad area</color> non influenzabili da altre infusioni elementali. In questa modalità non può eseguire attacchi caricati, la sua resistenza all'interruzione aumenta e può muoversi sull'acqua.\nNello stato di <color=#FFD780FF>Splendore: Barlume astrale</color>, i DAN dell'ultima iterazione di ciascun attacco normale effettuato con la <color=#FFD780FF>Lancia benedetta</color> diventano <color=#99FFFFFF>DAN da Cryo ad area</color> considerati DAN della reazione di Barlume astrale corrispondente.",
         "SpecialEnergyType": 0,
         "Icon": "Skill_S_Anastasya_01",
-        "CdTime": 0
+        "CdTime": 15
       }
     ],
     "EnergySkill": {
@@ -1158,14 +1160,15 @@
               50
             ]
           }
-        ]
+        ],
+        "Display": 0
       },
       "Id": 11495,
       "Name": "Verso il nuovo mondo",
       "Description": "La {LINK#N11490001}<color=#FFD780FF>Benedizione</color>{/LINK} attuale di Anastasya determina quale Tripudio elementale può utilizzare e come esercita il potere del {LINK#N11490002}<color=#FFD780FF>Sigillo</color>{/LINK}.\n\n<color=#FFD780FF>Verso il nuovo mondo</color>\nPuò essere utilizzato mentre Anastasya possiede la Benedizione dell'<color=#FFD780FF>Amore</color>. Infligge <color=#99FFFFFF>DAN da Cryo ad area</color> e mette in pausa la durata residua della Corona della Candida Stella.\nDurante questo periodo di tempo, tutti i membri del gruppo nelle vicinanze infliggono DAN aumentati con le reazioni di Barlume astrale, mentre la Corona della Candida Stella infligge 1 iterazione aggiuntiva di <color=#99FFFFFF>DAN da Cryo ad area</color>, considerati DAN da reazione di Astroconduzione con ogni attacco. Inoltre, Anastasya applica il <color=#FFD780FF>Sigillo</color> su sé stessa quando esce dal campo durante questo periodo di tempo. Al termine del <color=#FFD780FF>Sigillo</color>, può utilizzare l'abilità elementale speciale di rimozione del Sigillo {LINK#N11490003}<color=#FFD780FF>Editto della Candida Stella: Trionfo</color>{/LINK}.\n\n<color=#FFD780FF>La notte eterna cede all'alba</color>\nPuò essere utilizzato mentre Anastasya possiede la Benedizione dell'<color=#FFD780FF>Onore</color>. Scatena il potere della <color=#FFD780FF>Lancia benedetta</color>, infliggendo <color=#99FFFFFF>DAN da Cryo ad area</color> considerati DAN da reazione di Astroconduzione, e mette in pausa la durata residua della Benedizione.\nInoltre, Anastasya applica il <color=#FFD780FF>Sigillo</color> su un massimo di 3 altri membri del gruppo. Al termine del Sigillo, Anastasya può utilizzare l'abilità elementale speciale di rimozione del Sigillo {LINK#N11490004}<color=#FFD780FF>Editto della Candida Stella: Rovina</color>{/LINK}.\n\nNello stato di <color=#FFD780FF>Splendore: Barlume astrale</color>, tutti i DAN da reazione di Astroconduzione sopracitati vengono invece inflitti come <color=#99FFFFFF>DAN da Cryo ad area</color> considerati DAN della reazione di Barlume astrale corrispondente.",
       "SpecialEnergyType": 0,
       "Icon": "Skill_E_Anastasya_01",
-      "CdTime": 0
+      "CdTime": 18
     },
     "Inherents": [
       {
@@ -1227,7 +1230,8 @@
                 0.14
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1492301,
         "Name": "Giubileo astrale: Ritorno immacolato",
@@ -1247,7 +1251,8 @@
                 0.05
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1492501,
         "Name": "Grazia nevosa",
@@ -1312,7 +1317,7 @@
     "BirthDay": 22,
     "VisionBefore": "Cryo",
     "VisionAfter": "Cryo",
-    "VisionOverrideUnlocked": "Gnosi",
+    "VisionOverrideUnlocked": "Visione",
     "ConstellationBefore": "Autocratrix Anastasis",
     "ConstellationAfter": "Autocratrix Anastasis",
     "CvChinese": "Liu Xiaoyu",
@@ -1511,7 +1516,7 @@
         "Context": "#Se prendi spesso il caffè con gli snezhnayani, probabilmente saprai già che sono soliti aggiungervi generose cucchiaiate di Acquafuoco e smetana per scaldarsi quando nevica. Io, invece, preferisco non aggiungere nulla. Il gusto amaro e puro ti tiene abbastanza sveglio da ricordare esattamente cosa hai ingerito. Naturalmente, se non ci sei {F#abituata}{M#abituato}, la zuccheriera è proprio qui a portata di mano. Prego, serviti pure."
       },
       {
-        "Title": "Altro su Anastasia (3)",
+        "Title": "Altro su Anastasya (3)",
         "Context": "Penso che i vuoti discorsi sull'amore siano privi di significato. Tutte le parole eleganti del mondo non possono celare un'anima arida. Chi parla più d'amore probabilmente non ha mai amato davvero nessuno: è semplicemente inebriato dalle proprie fantasie romantiche, pensate solo per appagare il proprio ego.\nIl vero amore deve posarsi sulla terra come neve, sulle spalle di ogni essere umano. Che si tratti di amare la persona che portiamo nel cuore o il mondo intero, l'amore vissuto è sempre molto più difficile dell'amore immaginato."
       },
       {
@@ -1767,9 +1772,9 @@
     113095
   ],
   "NameCard": {
-    "Name": "Anastasya: Miracolo",
-    "Description": "Stile per la carta giocatore.\nIl suo nome è un miracolo di partenza e ritorno. Eppure, proprio come benedizione e maledizione sono due facce della stessa medaglia, \"infrangere le regole\" non è che una metafora per compiere un miracolo.",
     "Icon": "UI_NameCardIcon_Anastasya",
-    "PicturePrefix": "UI_NameCardPic_Anastasya"
+    "PicturePrefix": "UI_NameCardPic_Anastasya",
+    "Name": "Anastasya: Miracolo",
+    "Description": "Stile per la carta giocatore.\nIl suo nome è un miracolo di partenza e ritorno. Eppure, proprio come benedizione e maledizione sono due facce della stessa medaglia, \"infrangere le regole\" non è che una metafora per compiere un miracolo."
   }
 }

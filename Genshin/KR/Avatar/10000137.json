@@ -335,7 +335,8 @@
                 4.27041
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 30601,
         "Name": "근위 전술·검과 방패",
@@ -519,14 +520,15 @@
                 10
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 30602,
         "Name": "공세 방어·방패 돌격",
         "Description": "방패를 들고 전방을 향해 대시해 <color=#FFACFFFF>번개 원소 범위 피해</color>를 주고, <color=#FFD780FF>{LINK#N11370003}대포 에너지{/LINK}</color>를 40pt 획득하며 번개 방패 보호막을 펼친다.\n번개 방패 보호막의 피해 흡수량은 발레리의 공격력에 기반하며, <color=#FFACFFFF>번개 원소 피해</color>에 대해 250%의 흡수 효과가 있다",
         "SpecialEnergyType": 0,
         "Icon": "Skill_S_Valeriy_01",
-        "CdTime": 0
+        "CdTime": 10
       }
     ],
     "EnergySkill": {
@@ -705,14 +707,15 @@
               60
             ]
           }
-        ]
+        ],
+        "Display": 0
       },
       "Id": 30605,
       "Name": "화력 집중·번개 포격",
       "Description": "주변의 적에게 <color=#FFACFFFF>번개 원소 범위 피해</color>를 주고, 상공으로 <color=#FFD780FF>번개 확산탄</color>을 발사한다. <color=#FFD780FF>번개 확산탄</color>은 수많은 탄막으로 분산되어 지면으로 떨어지며, 주변의 적에게 <color=#FFACFFFF>번개 원소 범위 피해</color>를 준다",
       "SpecialEnergyType": 0,
       "Icon": "Skill_E_Valeriy_01",
-      "CdTime": 0
+      "CdTime": 15
     },
     "Inherents": [
       {
@@ -769,7 +772,8 @@
               "Level": 1,
               "Parameters": []
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1372301,
         "Name": "극지 적응력",
@@ -787,7 +791,8 @@
               "Level": 1,
               "Parameters": []
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1372501,
         "Name": "설원 작전 정보",
@@ -1220,9 +1225,9 @@
     113087
   ],
   "NameCard": {
-    "Name": "발레리·훈장",
-    "Description": "명함 스킨.\n전장에서 직접 활동하는 장교 중 최고 계급은 소령이다. 이는 발레리가 여태 진급하지 않은 이유 중 하나다. 또 다른 이유는 상류층과 어울리는 데 필요한 음악적 소양이나 술자리에서의 호방함이 부족하기 때문이다",
     "Icon": "UI_NameCardIcon_Valeriy",
-    "PicturePrefix": "UI_NameCardPic_Valeriy"
+    "PicturePrefix": "UI_NameCardPic_Valeriy",
+    "Name": "발레리·훈장",
+    "Description": "명함 스킨.\n전장에서 직접 활동하는 장교 중 최고 계급은 소령이다. 이는 발레리가 여태 진급하지 않은 이유 중 하나다. 또 다른 이유는 상류층과 어울리는 데 필요한 음악적 소양이나 술자리에서의 호방함이 부족하기 때문이다"
   }
 }

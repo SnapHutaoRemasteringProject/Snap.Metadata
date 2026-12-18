@@ -287,7 +287,8 @@
                 3.79592
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11491,
         "Name": "L'aube au-delà de l'hiver éternel",
@@ -754,14 +755,15 @@
                 15
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11492,
         "Name": "Le jugement divin de l'étoile polaire",
         "Description": "Anastasya révèle la véritable nature de la transcendance, infligeant des <color=#99FFFFFF>DGT Cryo de zone</color>, libérant sa puissance de différentes manières selon la méthode de déclenchement et obtenant différentes {LINK#N11490001}<color=#FFD780FF>bénédictions</color>{/LINK}.\n\n<color=#FFD780FF>Appui simple</color>\nAccorde la bénédiction de l'<color=#FFD780FF>amour</color> et projette la <color=#FFD780FF>couronne de l'étoile pâle</color>, un héritage de la cour impériale.\nLa <color=#FFD780FF>couronne de l'étoile pâle</color> suit le personnage déployé et inflige deux fois des <color=#99FFFFFF>DGT Cryo de zone</color> aux ennemis proches toutes les 2 s.\n{LINK#N11500004}<color=#FFD780FF>Radiance astrale</color>{/LINK} : les DGT infligés lors du 2e coup de la <color=#FFD780FF>couronne de l'étoile pâle</color> sont convertis en <color=#99FFFFFF>DGT Cryo de zone</color> considérés comme des DGT de réaction astrale correspondante.\n\n<color=#FFD780FF>Appui long</color>\nAccorde la bénédiction de l'<color=#FFD780FF>honneur</color> et déploie une maîtrise exceptionnelle des armes héritée de la cour impériale.\nDans cet état, les attaques normales d'Anastasya sont converties en un enchaînement de 5 coups avec la <color=#FFD780FF>lance bénie « Dolgomernoye »</color>, infligeant des <color=#99FFFFFF>DGT Cryo de zone</color> ne pouvant pas être enchantés, elle ne peut pas utiliser d'attaques chargées, sa RÉS à l'interruption augmente et elle peut se déplacer sur l'eau.\n<color=#FFD780FF>Radiance astrale</color> : les derniers DGT infligés par chaque coup d'une attaque normale avec la <color=#FFD780FF>lance bénie</color> sont convertis en <color=#99FFFFFF>DGT Cryo de zone</color> considérés comme des DGT de réaction astrale correspondante.",
         "SpecialEnergyType": 0,
         "Icon": "Skill_S_Anastasya_01",
-        "CdTime": 0
+        "CdTime": 15
       }
     ],
     "EnergySkill": {
@@ -1158,14 +1160,15 @@
               50
             ]
           }
-        ]
+        ],
+        "Display": 0
       },
       "Id": 11495,
       "Name": "Au nouveau monde",
       "Description": "La {LINK#N11490001}<color=#FFD780FF>bénédiction</color>{/LINK} actuelle d'Anastasya détermine quel déchaînement élémentaire elle peut utiliser et comment elle manie le pouvoir du {LINK#N11490002}<color=#FFD780FF>scellement</color>{/LINK}.\n\n<color=#FFD780FF>Au nouveau monde</color>\nDisponible lorsque Anastasya bénéficie de la bénédiction de l'<color=#FFD780FF>amour</color>, cette attaque inflige des <color=#99FFFFFF>DGT Cryo de zone</color> et met en pause la durée de la couronne de l'étoile pâle.\nPendant ce temps, les DGT de réaction astrale infligés par tous les personnages de l'équipe à proximité augmentent et l'attaque de la couronne de l'étoile pâle inflige une instance supplémentaire de <color=#99FFFFFF>DGT Cryo de zone</color> considérés comme des DGT de réaction d'Astroconduction. De plus, Anastasya se <color=#FFD780FF>scelle</color> lorsqu'elle n'est plus déployée pendant ce temps et, à la fin du <color=#FFD780FF>scellement</color>, peut utiliser sa compétence élémentaire de descellement spéciale {LINK#N11490003}<color=#FFD780FF>Édit de l'étoile pâle : Triomphe</color>{/LINK}.\n\n<color=#FFD780FF>Nuit éternelle cédant devant l'aube</color>\nDisponible lorsque Anastasya bénéficie de la bénédiction de l'<color=#FFD780FF>honneur</color>, cette attaque libère la puissance de la <color=#FFD780FF>lance bénie</color> pour infliger des <color=#99FFFFFF>DGT Cryo de zone</color> considérés comme des DGT de réaction d'Astroconduction et met en pause la durée de la bénédiction.\nDe plus, Anastasya <color=#FFD780FF>scelle</color> un maximum de 3 autres personnages dans l'équipe et, à la fin du <color=#FFD780FF>scellement</color>, peut utiliser sa compétence élémentaire de descellement spéciale {LINK#N11490004}<color=#FFD780FF>Édit de l'étoile pâle : Annihilation</color>{/LINK}.\n\n<color=#FFD780FF>Radiance astrale</color> : tous ces DGT de réaction d'Astroconduction sont convertis en <color=#99FFFFFF>DGT Cryo de zone</color> considérés comme des DGT de réaction astrale correspondante.",
       "SpecialEnergyType": 0,
       "Icon": "Skill_E_Anastasya_01",
-      "CdTime": 0
+      "CdTime": 18
     },
     "Inherents": [
       {
@@ -1227,7 +1230,8 @@
                 0.14
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1492301,
         "Name": "Jubilé stellaire : Retour immaculé",
@@ -1247,7 +1251,8 @@
                 0.05
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1492501,
         "Name": "Faveur de la neige tombante",
@@ -1312,7 +1317,7 @@
     "BirthDay": 22,
     "VisionBefore": "Cryo",
     "VisionAfter": "Cryo",
-    "VisionOverrideUnlocked": "Gnosis",
+    "VisionOverrideUnlocked": "Œil divin",
     "ConstellationBefore": "Autocratrix Anastasis",
     "ConstellationAfter": "Autocratrix Anastasis",
     "CvChinese": "刘校妤",
@@ -1767,9 +1772,9 @@
     113095
   ],
   "NameCard": {
-    "Name": "Anastasya - Miracle",
-    "Description": "Thème.\nSon nom est un miracle de départ et de retour. Pourtant, tout comme la bénédiction et la malédiction sont les deux faces d'une même pièce, un miracle n'est, en somme, qu'une figure de style pour désigner une « transgression des règles ».",
     "Icon": "UI_NameCardIcon_Anastasya",
-    "PicturePrefix": "UI_NameCardPic_Anastasya"
+    "PicturePrefix": "UI_NameCardPic_Anastasya",
+    "Name": "Anastasya - Miracle",
+    "Description": "Thème.\nSon nom est un miracle de départ et de retour. Pourtant, tout comme la bénédiction et la malédiction sont les deux faces d'une même pièce, un miracle n'est, en somme, qu'une figure de style pour désigner une « transgression des règles »."
   }
 }

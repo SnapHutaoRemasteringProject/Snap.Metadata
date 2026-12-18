@@ -287,7 +287,8 @@
                 3.79592
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11491,
         "Name": "Morgendämmerung nach langem Winter",
@@ -754,14 +755,15 @@
                 15
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11492,
         "Name": "Heilige Vollstreckung des Polarsterns",
-        "Description": "#Enthüllt das Wesen von „Übertreffen“, verursacht <color=#99FFFFFF>Kryo-Flächenschaden</color>, entfesselt die Macht auf unterschiedliche Art und Weise, je nachdem, ob die Taste gedrückt oder gedrückt gehalten wird, und verleiht unterschiedliche Arten von {LINK#N11490001}<color=#FFD780FF>Schutz</color>{/LINK}.\n\n<color=#FFD780FF>Drücken</color>\nGewährt den Schutz durch <color=#FFD780FF>Barmherzigkeit</color> und wirft die vom Königshof überlieferte <color=#FFD780FF>Heilige Bleichsternkrone</color>.\nDie <color=#FFD780FF>Heilige Bleichsternkrone</color> folgt der aktuellen Figur und fügt Gegnern in der Nähe alle 2{NON_BREAK_SPACE}s zweimal <color=#99FFFFFF>Kryo-Flächenschaden</color> zu.\n{LINK#N11500004}<color=#FFD780FF>Leuchten – Stellarfunkeln</color>{/LINK}: Wertet den zweiten Schaden, den die <color=#FFD780FF>Heilige Bleichsternkrone</color> bei jedem Angriff verursacht, als <color=#99FFFFFF>Kryo-Flächenschaden</color> der entsprechenden Stellarfunkeln-Reaktion.\n\n<color=#FFD780FF>Gedrückthalten</color>\nGewährt den Schutz durch <color=#FFD780FF>Ehre</color> und zeigt die meisterhafte Speertechnik des Königshofs.\nWandelt in diesem Modus Anastasyas Standardangriff in bis zu fünf aufeinanderfolgende Angriffe mit der <color=#FFD780FF>Heiligen Lanze – Dolgomernoye</color> um, die <color=#99FFFFFF>Kryo-Flächenschaden</color> verursachen, der nicht von anderen Elementen überdeckt werden kann. Das Ausführen heftiger Schläge ist dabei nicht möglich. Erhöht zudem Anastasyas Unterbrechungs-WDS und ermöglicht ihr, auf dem Wasser zu laufen.\n<color=#FFD780FF>Leuchten – Stellarfunkeln</color>: Wertet den letzten Schaden bei jedem Standardangriff mit der <color=#FFD780FF>Heiligen Lanze</color> als <color=#99FFFFFF>Kryo-Flächenschaden</color> der entsprechenden Stellarfunkeln-Reaktion.",
+        "Description": "#Enthüllt das Wesen von „Übertreffen“, verursacht <color=#99FFFFFF>Kryo-Flächenschaden</color>, entfesselt die Macht auf unterschiedliche Art und Weise, je nachdem, ob die Taste gedrückt oder gedrückt gehalten wird, und verleiht unterschiedliche Arten von {LINK#N11490001}<color=#FFD780FF>Schutz</color>{/LINK}.\n\n<color=#FFD780FF>Drücken</color>\nGewährt den Schutz durch <color=#FFD780FF>Barmherzigkeit</color> und wirft die vom Königshof überlieferte <color=#FFD780FF>Heilige Bleichsternkrone</color>.\nDie <color=#FFD780FF>Heilige Bleichsternkrone</color> folgt der aktuellen Figur und fügt Gegnern in der Nähe alle 2{NON_BREAK_SPACE}s zweimal <color=#99FFFFFF>Kryo-Flächenschaden</color> zu.\n{LINK#N11500004}<color=#FFD780FF>Leuchten – Stellarfunkeln</color>{/LINK}: Wertet den zweiten Schaden, den die <color=#FFD780FF>Heilige Bleichsternkrone</color> bei jedem Angriff verursacht, als <color=#99FFFFFF>Kryo-Flächenschaden</color> der entsprechenden Stellarfunkeln-Reaktion.\n\n<color=#FFD780FF>Gedrückthalten</color>\nGewährt den Schutz durch <color=#FFD780FF>Ehre</color> und zeigt die meisterhafte Speertechnik des Königshofs.\nWandelt in diesem Modus Anastasyas Standardangriff in bis zu fünf aufeinanderfolgende Angriffe mit der <color=#FFD780FF>Heiligen Lanze – Dolgomernoye</color> um, die <color=#99FFFFFF>Kryo-Flächenschaden</color> verursachen, der nicht von anderen Elementen überdeckt werden kann. Das Ausführen heftiger Schläge ist dabei nicht möglich. Erhöht zudem Anastasyas Unterbrechungs-WDS und ermöglicht ihr, auf dem Wasser zu laufen.\n<color=#FFD780FF>Leuchten – Stellarfunkeln</color>: Wertet den letzten Schaden bei jeder Phase des Standardangriffs mit der <color=#FFD780FF>Heiligen Lanze</color> als <color=#99FFFFFF>Kryo-Flächenschaden</color> der entsprechenden Stellarfunkeln-Reaktion.",
         "SpecialEnergyType": 0,
         "Icon": "Skill_S_Anastasya_01",
-        "CdTime": 0
+        "CdTime": 15
       }
     ],
     "EnergySkill": {
@@ -1158,14 +1160,15 @@
               50
             ]
           }
-        ]
+        ],
+        "Display": 0
       },
       "Id": 11495,
       "Name": "Für eine neue Welt",
       "Description": "Ermöglicht Anastasya basierend auf ihrem {LINK#N11490001}<color=#FFD780FF>Schutz</color>{/LINK} das Anwenden der entsprechenden Spezialfähigkeit, um die Macht der {LINK#N11490002}<color=#FFD780FF>Versiegelung</color>{/LINK} auf unterschiedliche Weise zu nutzen.\n\n<color=#FFD780FF>Für eine neue Welt</color>\nKann angewendet werden, wenn der Schutz durch <color=#FFD780FF>Barmherzigkeit</color> vorhanden ist. Verursacht <color=#99FFFFFF>Kryo-Flächenschaden</color> und stoppt den Countdown der „Heiligen Bleichsternkrone“ vorübergehend.\nErhöht währenddessen den Schaden durch die Stellarfunkeln-Reaktionen aller Truppenmitglieder in der Nähe, und verursacht bei Angriffen mit der „Heiligen Bleichsternkrone“ zusätzlich einmal <color=#99FFFFFF>Kryo-Flächenschaden</color>, der als Schaden durch die Reaktion Stellar-Supraleiter gewertet wird. <color=#FFD780FF>Versiegelt</color> sich selbst, wenn Anastasya inaktiv wird. Nach dem Ende der Versiegelung kann die besondere entsiegelte Elementarfähigkeit {LINK#N11490003}<color=#FFD780FF>Edikt des Bleichsterns – Triumph</color>{/LINK} angewendet werden.\n\n<color=#FFD780FF>Ewige Nacht weicht der Morgendämmerung</color>\nKann angewendet werden, wenn der Schutz durch <color=#FFD780FF>Ehre</color> vorhanden ist. Entfesselt die Kraft der <color=#FFD780FF>Heiligen Lanze</color>, verursacht <color=#99FFFFFF>Kryo-Flächenschaden</color>, der als Schaden durch die Reaktion Stellar-Supraleiter gewertet wird, und stoppt den Countdown des Schutzes vorübergehend.\nErmöglicht es Anastasya, zusätzlich bis zu drei andere Truppenmitglieder zu <color=#FFD780FF>versiegeln</color>, wobei sie nach dem Ende der Versiegelung die besondere entsiegelte Elementarfähigkeit {LINK#N11490004}<color=#FFD780FF>Edikt des Bleichsterns – Vernichtung</color>{/LINK} anwenden kann.\n\n<color=#FFD780FF>Leuchten – Stellarfunkeln</color>: Wandelt den gesamten oben genannten Schaden durch die Reaktion Stellar-Supraleiter in <color=#99FFFFFF>Kryo-Flächenschaden</color> um, der als Schaden durch die entsprechende Stellarfunkeln-Reaktion gewertet wird.",
       "SpecialEnergyType": 0,
       "Icon": "Skill_E_Anastasya_01",
-      "CdTime": 0
+      "CdTime": 18
     },
     "Inherents": [
       {
@@ -1227,7 +1230,8 @@
                 0.14
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1492301,
         "Name": "Sternensegnung – Wiederkehr der Reinheit",
@@ -1247,7 +1251,8 @@
                 0.05
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1492501,
         "Name": "Gunst des fallenden Schnees",
@@ -1281,7 +1286,7 @@
       },
       {
         "Id": 1494,
-        "Name": "Für die Tyrannen: Singt das Lied des Widerstands",
+        "Name": "Singt dem Tyrannen ein Rebellenlied",
         "Description": "#Verstärkt <color=#FFD780FF>{LINK#P1492101}Ruhm{/LINK}{LINK#T1491}{/LINK}</color>: Erhöht den Bonus für Kritischen Schaden, ANG und die Elementarkunde auf 130{NON_BREAK_SPACE}% des ursprünglichen Werts.",
         "Icon": "UI_Talent_S_Anastasya_03"
       },
@@ -1312,7 +1317,7 @@
     "BirthDay": 22,
     "VisionBefore": "Kryo",
     "VisionAfter": "Kryo",
-    "VisionOverrideUnlocked": "Göttliches Herz",
+    "VisionOverrideUnlocked": "Göttliches Auge",
     "ConstellationBefore": "Autocratrix Anastasis",
     "ConstellationAfter": "Autocratrix Anastasis",
     "CvChinese": "刘校妤",
@@ -1767,9 +1772,9 @@
     113095
   ],
   "NameCard": {
-    "Name": "Anastasya – Wunder",
-    "Description": "Ein Motiv für Namenskärtchen.\nIhr Name steht für das Wunder der „Wiederkehr“. Doch so wie Segen und Fluch zwei Seiten derselben Medaille sind, ist auch ein Wunder letztlich nur eine andere Umschreibung dafür, „die Regeln zu brechen“.",
     "Icon": "UI_NameCardIcon_Anastasya",
-    "PicturePrefix": "UI_NameCardPic_Anastasya"
+    "PicturePrefix": "UI_NameCardPic_Anastasya",
+    "Name": "Anastasya – Wunder",
+    "Description": "Ein Motiv für Namenskärtchen.\nIhr Name steht für das Wunder der „Wiederkehr“. Doch so wie Segen und Fluch zwei Seiten derselben Medaille sind, ist auch ein Wunder letztlich nur eine andere Umschreibung dafür, „die Regeln zu brechen“."
   }
 }

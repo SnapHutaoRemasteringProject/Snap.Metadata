@@ -335,7 +335,8 @@
                 4.27041
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 30601,
         "Name": "Guard Tactics: Sword and Shield",
@@ -519,14 +520,15 @@
                 10
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 30602,
         "Name": "Active Defense: Bastion Charge",
         "Description": "ยกโล่ขึ้นและพุ่งตัวไปข้างหน้า สร้าง<color=#FFACFFFF>ความเสียหายไฟฟ้าวงกว้าง</color> และได้รับ <color=#FFD780FF>{LINK#N11370003}Impact Momentum{/LINK}</color> 40 หน่วย พร้อมทั้งกางโล่รวมอสนี\nปริมาณการดูดซับความเสียหายของโล่รวมอสนีจะขึ้นอยู่กับพลังโจมตีของ Valeriy และมีเอฟเฟกต์ดูดซับ<color=#FFACFFFF>ความเสียหายไฟฟ้า</color> 250%",
         "SpecialEnergyType": 0,
         "Icon": "Skill_S_Valeriy_01",
-        "CdTime": 0
+        "CdTime": 10
       }
     ],
     "EnergySkill": {
@@ -705,14 +707,15 @@
               60
             ]
           }
-        ]
+        ],
+        "Display": 0
       },
       "Id": 30605,
       "Name": "Focused Fire: Lightning Salvo",
       "Description": "สร้าง<color=#FFACFFFF>ความเสียหายไฟฟ้าวงกว้าง</color>แก่ศัตรูที่อยู่ใกล้เคียง พร้อมยิง<color=#FFD780FF>กระสุนลูกปรายใหญ่อสนี</color>ขึ้นฟ้า โดย<color=#FFD780FF>กระสุนลูกปรายใหญ่อสนี</color>จะกระจายเป็นห่ากระสุนจำนวนมากตกลงสู่พื้น สร้าง<color=#FFACFFFF>ความเสียหายไฟฟ้าวงกว้าง</color>แก่ศัตรูที่อยู่ใกล้เคียง",
       "SpecialEnergyType": 0,
       "Icon": "Skill_E_Valeriy_01",
-      "CdTime": 0
+      "CdTime": 15
     },
     "Inherents": [
       {
@@ -769,7 +772,8 @@
               "Level": 1,
               "Parameters": []
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1372301,
         "Name": "Subzero Conditioning",
@@ -787,7 +791,8 @@
               "Level": 1,
               "Parameters": []
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1372501,
         "Name": "Tundra Operational Intelligence",
@@ -1220,9 +1225,9 @@
     113087
   ],
   "NameCard": {
-    "Name": "Valeriy - ยศตำแหน่ง",
-    "Description": "ลายนามบัตร\nยศตำแหน่งสูงสุดที่คุณจะพบเห็นได้บนสนามรบก็คือพันตรี และนี่คือหนึ่งในเหตุผลที่ Valeriy ไม่ได้รับการเลื่อนยศเสียที ส่วนอีกเหตุผลหนึ่งก็คือ เขาไม่ค่อยสันทัดเรื่องดนตรี และการดื่มเหล้า ซึ่งนั่นเป็นสิ่งจำเป็นสำหรับการเข้าสังคมชั้นสูง",
     "Icon": "UI_NameCardIcon_Valeriy",
-    "PicturePrefix": "UI_NameCardPic_Valeriy"
+    "PicturePrefix": "UI_NameCardPic_Valeriy",
+    "Name": "Valeriy - ยศตำแหน่ง",
+    "Description": "ลายนามบัตร\nยศตำแหน่งสูงสุดที่คุณจะพบเห็นได้บนสนามรบก็คือพันตรี และนี่คือหนึ่งในเหตุผลที่ Valeriy ไม่ได้รับการเลื่อนยศเสียที ส่วนอีกเหตุผลหนึ่งก็คือ เขาไม่ค่อยสันทัดเรื่องดนตรี และการดื่มเหล้า ซึ่งนั่นเป็นสิ่งจำเป็นสำหรับการเข้าสังคมชั้นสูง"
   }
 }

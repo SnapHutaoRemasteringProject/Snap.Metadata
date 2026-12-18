@@ -287,7 +287,8 @@
                 5.32
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11361,
         "Name": "連鎖反応",
@@ -504,14 +505,15 @@
                 18
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 11362,
         "Name": "定律・変数検知",
         "Description": "理論上比較的安全な当量で、理論上比較的安全な実験を適度に行い、<color=#FFACFFFF>雷元素範囲ダメージ</color>を与える。さらに、一回押しと長押しによって異なる方法で<color=#FFD780FF>{LINK#N11360002}検知コア{/LINK}</color>を生成する。\n\n元素スキル<color=#FFD780FF>定律・変数検知</color>を発動してから6秒以内に再度元素スキルを一回押しすると、<color=#FFD780FF>検知コア</color>の状態を切り替えることができる。この方法で状態を切り替えることができるのは、1.5秒ごとに1回のみ。",
         "SpecialEnergyType": 0,
         "Icon": "Skill_S_Mitya_01",
-        "CdTime": 0
+        "CdTime": 18
       }
     ],
     "EnergySkill": {
@@ -689,14 +691,15 @@
               60
             ]
           }
-        ]
+        ],
+        "Display": 0
       },
       "Id": 11364,
       "Name": "解析・変化ノ理",
       "Description": "元素をインスピレーションのように爆発させよう！<color=#FFACFFFF>雷元素範囲ダメージ</color>を与え、<color=#FFD780FF>{LINK#N11360001}変形ビーコン{/LINK}</color>を3つ生成する。",
       "SpecialEnergyType": 0,
       "Icon": "Skill_E_Mitya_01",
-      "CdTime": 0
+      "CdTime": 15
     },
     "Inherents": [
       {
@@ -754,7 +757,8 @@
                 0.14
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1362301,
         "Name": "星光の祝福・極秘プロトコル",
@@ -774,7 +778,8 @@
                 0.2
               ]
             }
-          ]
+          ],
+          "Display": 0
         },
         "Id": 1362501,
         "Name": "エネルギー活性触媒",
@@ -839,7 +844,7 @@
     "BirthDay": 8,
     "VisionBefore": "雷",
     "VisionOverrideLocked": "星の楔",
-    "VisionOverrideUnlocked": "星の楔",
+    "VisionOverrideUnlocked": "神の目",
     "ConstellationBefore": "ゴルディアスの結び目座",
     "CvChinese": "苏尚卿",
     "CvJapanese": "小林裕介",
@@ -1195,9 +1200,9 @@
     113081
   ],
   "NameCard": {
-    "Name": "ミティヤ・マフラー",
-    "Description": "名刺の飾り紋。\nミティヤの友達であるマフラーは、普通のマフラーにはない、数多くの素晴らしい品格と機能を備えている。たとえば、より丈夫で、より暖かく、より見栄えが良く、さらには独自の知性まで持っている。もし一輪の薔薇があらゆる薔薇よりも薔薇らしいのだとしたら、その名は間違いなく「薔薇」だろう。ゆえに、友達であるマフラーの名前も「マフラー」なのだ。",
     "Icon": "UI_NameCardIcon_Mitya",
-    "PicturePrefix": "UI_NameCardPic_Mitya"
+    "PicturePrefix": "UI_NameCardPic_Mitya",
+    "Name": "ミティヤ・マフラー",
+    "Description": "名刺の飾り紋。\nミティヤの友達であるマフラーは、普通のマフラーにはない、数多くの素晴らしい品格と機能を備えている。たとえば、より丈夫で、より暖かく、より見栄えが良く、さらには独自の知性まで持っている。もし一輪の薔薇があらゆる薔薇よりも薔薇らしいのだとしたら、その名は間違いなく「薔薇」だろう。ゆえに、友達であるマフラーの名前も「マフラー」なのだ。"
   }
 }
