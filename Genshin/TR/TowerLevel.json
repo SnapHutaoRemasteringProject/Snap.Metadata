@@ -28696,13 +28696,35 @@
     "FirstWaves": [
       {
         "Type": 0,
-        "Monsters": []
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 51337,
+            "Count": 1
+          },
+          {
+            "AttackMonolith": false,
+            "Id": 51336,
+            "Count": 1
+          },
+          {
+            "AttackMonolith": false,
+            "Id": 40302,
+            "Count": 1
+          }
+        ]
       }
     ],
     "SecondWaves": [
       {
         "Type": 0,
-        "Monsters": []
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 21401,
+            "Count": 1
+          }
+        ]
       }
     ]
   },
@@ -28716,13 +28738,40 @@
     "FirstWaves": [
       {
         "Type": 0,
-        "Monsters": []
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 51370,
+            "Count": 1
+          },
+          {
+            "AttackMonolith": false,
+            "Id": 63108,
+            "Count": 1
+          },
+          {
+            "AttackMonolith": false,
+            "Id": 51380,
+            "Count": 1
+          },
+          {
+            "AttackMonolith": false,
+            "Id": 63107,
+            "Count": 1
+          }
+        ]
       }
     ],
     "SecondWaves": [
       {
         "Type": 0,
-        "Monsters": []
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 63004,
+            "Count": 1
+          }
+        ]
       }
     ]
   },
@@ -28736,13 +28785,25 @@
     "FirstWaves": [
       {
         "Type": 0,
-        "Monsters": []
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 901,
+            "Count": 1
+          }
+        ]
       }
     ],
     "SecondWaves": [
       {
         "Type": 0,
-        "Monsters": []
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 21310,
+            "Count": 1
+          }
+        ]
       }
     ]
   },
@@ -28791,7 +28852,7 @@
         "Monsters": [
           {
             "AttackMonolith": false,
-            "Id": 811,
+            "Id": 810,
             "Count": 1
           }
         ]
@@ -28852,6 +28913,233 @@
     "FirstWaves": [
       {
         "Type": 0,
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 51337,
+            "Count": 1
+          },
+          {
+            "AttackMonolith": false,
+            "Id": 51336,
+            "Count": 1
+          }
+        ]
+      }
+    ],
+    "SecondWaves": [
+      {
+        "Type": 0,
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 30791,
+            "Count": 1
+          },
+          {
+            "AttackMonolith": false,
+            "Id": 30701,
+            "Count": 1
+          },
+          {
+            "AttackMonolith": false,
+            "Id": 30793,
+            "Count": 1
+          },
+          {
+            "AttackMonolith": false,
+            "Id": 30731,
+            "Count": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 431,
+    "GroupId": 144,
+    "Index": 2,
+    "MonsterLevel": 89,
+    "Goal": 0,
+    "FirstMonsters": [],
+    "FirstWaves": [
+      {
+        "Type": 0,
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 801,
+            "Count": 1
+          }
+        ]
+      }
+    ],
+    "SecondWaves": [
+      {
+        "Type": 0,
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 61001,
+            "Count": 1
+          },
+          {
+            "AttackMonolith": false,
+            "Id": 61004,
+            "Count": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 432,
+    "GroupId": 144,
+    "Index": 3,
+    "MonsterLevel": 91,
+    "Goal": 0,
+    "FirstMonsters": [],
+    "FirstWaves": [
+      {
+        "Type": 0,
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 40662,
+            "Count": 1
+          },
+          {
+            "AttackMonolith": false,
+            "Id": 40302,
+            "Count": 1
+          }
+        ]
+      }
+    ],
+    "SecondWaves": [
+      {
+        "Type": 0,
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 514,
+            "Count": 1
+          },
+          {
+            "AttackMonolith": false,
+            "Id": 515,
+            "Count": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 433,
+    "GroupId": 145,
+    "Index": 1,
+    "MonsterLevel": 94,
+    "Goal": 0,
+    "FirstMonsters": [],
+    "FirstWaves": [
+      {
+        "Type": 0,
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 63105,
+            "Count": 1
+          }
+        ]
+      }
+    ],
+    "SecondWaves": [
+      {
+        "Type": 0,
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 41111,
+            "Count": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 434,
+    "GroupId": 145,
+    "Index": 2,
+    "MonsterLevel": 97,
+    "Goal": 0,
+    "FirstMonsters": [],
+    "FirstWaves": [
+      {
+        "Type": 0,
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 51401,
+            "Count": 1
+          }
+        ]
+      }
+    ],
+    "SecondWaves": [
+      {
+        "Type": 0,
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 63005,
+            "Count": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 435,
+    "GroupId": 145,
+    "Index": 3,
+    "MonsterLevel": 99,
+    "Goal": 0,
+    "FirstMonsters": [],
+    "FirstWaves": [
+      {
+        "Type": 0,
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 51338,
+            "Count": 1
+          }
+        ]
+      }
+    ],
+    "SecondWaves": [
+      {
+        "Type": 0,
+        "Monsters": [
+          {
+            "AttackMonolith": false,
+            "Id": 60503,
+            "Count": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 436,
+    "GroupId": 146,
+    "Index": 1,
+    "MonsterLevel": 87,
+    "Goal": 0,
+    "FirstMonsters": [],
+    "FirstWaves": [
+      {
+        "Type": 0,
         "Monsters": []
       }
     ],
@@ -28863,8 +29151,8 @@
     ]
   },
   {
-    "Id": 431,
-    "GroupId": 144,
+    "Id": 437,
+    "GroupId": 146,
     "Index": 2,
     "MonsterLevel": 89,
     "Goal": 0,
@@ -28883,8 +29171,8 @@
     ]
   },
   {
-    "Id": 432,
-    "GroupId": 144,
+    "Id": 438,
+    "GroupId": 146,
     "Index": 3,
     "MonsterLevel": 91,
     "Goal": 0,
@@ -28903,8 +29191,8 @@
     ]
   },
   {
-    "Id": 433,
-    "GroupId": 145,
+    "Id": 439,
+    "GroupId": 147,
     "Index": 1,
     "MonsterLevel": 94,
     "Goal": 0,
@@ -28923,8 +29211,8 @@
     ]
   },
   {
-    "Id": 434,
-    "GroupId": 145,
+    "Id": 440,
+    "GroupId": 147,
     "Index": 2,
     "MonsterLevel": 97,
     "Goal": 0,
@@ -28943,8 +29231,8 @@
     ]
   },
   {
-    "Id": 435,
-    "GroupId": 145,
+    "Id": 441,
+    "GroupId": 147,
     "Index": 3,
     "MonsterLevel": 99,
     "Goal": 0,
